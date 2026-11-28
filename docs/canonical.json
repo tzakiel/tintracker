@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-28T17:06:02.967783+00:00",
+  "generated": "2026-11-28T18:14:44.234208+00:00",
   "stats": {
-    "total_listings": 10947,
-    "excluded_multipacks": 2741,
+    "total_listings": 11016,
+    "excluded_multipacks": 2744,
     "total_tins": 1315,
     "multi_member_tins": 672,
     "listings_in_groups": 3571,
@@ -1710,7 +1710,7 @@
             {
               "name": "Ashton Type 3 in a 50g tin – Year 1999",
               "source": "pipestud.com",
-              "url": "https://www.pipestud.com/product/tobacco-tins/ashton-type-3-in-a-50g-tin-year-1999/",
+              "url": "https://www.pipestud.com/product/tobacco-tins/ashton-type-3-in-a-50g-tin-year-1999-2/",
               "price": "$65.00",
               "last_updated": "2026-08-08T17:13:45.731929+00:00",
               "first_seen": "2026-08-08T17:13:45.731929+00:00",
@@ -78817,14 +78817,18 @@
               "name": "McClelland’s Frog Morton On the Town 50g tin – Year 2017",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-frog-morton-on-the-town-50g-tin-year-2017/",
-              "price": "$65.00",
-              "last_updated": "2026-08-01T17:13:47.061174+00:00",
+              "price": "$60.00",
+              "last_updated": "2026-11-28T18:13:32.588253+00:00",
               "first_seen": "2026-08-01T17:13:47.061174+00:00",
               "year": "2017",
               "price_history": [
                 {
                   "price": "$65.00",
                   "date": "2026-08-01T17:13:47.061174+00:00"
+                },
+                {
+                  "price": "$60.00",
+                  "date": "2026-11-28T18:13:32.588253+00:00"
                 }
               ]
             }
@@ -83833,14 +83837,18 @@
               "name": "McClelland’s Syr. Latakia Super Balkan 50g tin -Year 2004",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-syr-latakia-super-balkan-50g-tin-year-2004/",
-              "price": "$95.00",
-              "last_updated": "2026-07-25T17:13:37.916898+00:00",
+              "price": "$85.00",
+              "last_updated": "2026-11-28T18:13:32.588253+00:00",
               "first_seen": "2026-07-25T17:13:37.916898+00:00",
               "year": "2004",
               "price_history": [
                 {
                   "price": "$95.00",
                   "date": "2026-07-25T17:13:37.916898+00:00"
+                },
+                {
+                  "price": "$85.00",
+                  "date": "2026-11-28T18:13:32.588253+00:00"
                 }
               ]
             },
@@ -119954,6 +119962,8 @@
     }
   ],
   "name_to_id": {
+    "McClelland’s Frog Morton On the Town 50g tin – Year 2017": "mcclelland|frogmortononthetown",
+    "McClelland’s Syr. Latakia Super Balkan 50g tin -Year 2004": "mcclelland|syriansuperbalkan",
     "G.L Pease Limited Edition Stonehenge Flake 2oz tins – Year 2017": "glpease|stonehengeflake",
     "McClelland’s Blakeney’s Best Tawny Flake 50g tin – Year 2006": "mcclelland|blakeneysbesttawnyflake",
     "G.L. Pease Classic Collection Stratford 2oz tin – First Year 2003 Production": "glpease|stratford",
@@ -120125,7 +120135,6 @@
     "McClelland’s Syr. Latakia Orient 996 in 50g tins – Year 2007": "mcclelland|syrianlatakiaorientalno996",
     "Germain’s Esoterica Pembroke 2oz tin – Year 2007": "esoterica|pembroke",
     "Germain’s Balkan Sobranie 50g tin – Year 2012 – Second Year Production": "jfgermain|balkansobranie",
-    "McClelland’s Frog Morton On the Town 50g tin – Year 2017": "mcclelland|frogmortononthetown",
     "McClelland’s Ashton Revival Series Old Dog 50g tin – Year 2010": "ashton|olddog",
     "McClelland’s Balkan Beauty 50g tin -Year 2017": "mcclelland|balkanbeauty",
     "Dunhill Murray’s era My Mixture 965 in 50g tins – Year 2002": "dunhill|mymixtureno965",
@@ -120217,7 +120226,6 @@
     "McClelland’s 40th Anniversary 100g tins – Year 2017 (Lot #2)": "mcclelland|40thanniversary",
     "McClelland’s Syr. Latakia Samovar 50g tin – Year 2010": "pcca|samovar",
     "McClelland’s Frog Morton Across the Pond – Year 2004 (Lot #2)": "mcclelland|frogmortonacrossthepond",
-    "McClelland’s Syr. Latakia Super Balkan 50g tin -Year 2004": "mcclelland|syriansuperbalkan",
     "Ashton Syr. Latakia Celebrated Sovereign 50g tin – Year 1998 & Made by McClelland’s": "ashton|celebratedsovereign",
     "McClelland’s No. 24 Matured Virginia 100g tins – Year 2016": "mcclelland|no24maturedvirginia",
     "McClelland’s Christmas Cheer 100g tin – Year 2006": "mcclelland|christmascheer",
