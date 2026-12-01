@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-30T20:16:15.620092+00:00",
+  "generated": "2026-12-01T05:11:49.369147+00:00",
   "stats": {
-    "total_listings": 11128,
-    "excluded_multipacks": 2762,
+    "total_listings": 11153,
+    "excluded_multipacks": 2763,
     "total_tins": 1315,
     "multi_member_tins": 672,
     "listings_in_groups": 3571,
@@ -30727,9 +30727,9 @@
             {
               "name": "Esoterica Dorchester",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/241652/",
-              "price": "$400.00",
-              "last_updated": "2026-10-21T16:00:27.718535+00:00",
+              "url": "https://tinbids.com/auction/255810/",
+              "price": "$197.01",
+              "last_updated": "2026-12-01T05:00:29.080407+00:00",
               "first_seen": "2026-07-31T18:51:54+00:00",
               "year": "",
               "price_history": [
@@ -30748,6 +30748,10 @@
                 {
                   "price": "$400.00",
                   "date": "2026-10-21T16:00:27.718535+00:00"
+                },
+                {
+                  "price": "$197.01",
+                  "date": "2026-12-01T05:00:29.080407+00:00"
                 }
               ]
             },
@@ -120661,6 +120665,7 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Esoterica Dorchester": "esoterica|dorchester",
     "Excellent Sealed 2019 Wellauer & Co. Latakia Mixture 50g. Tin": "wellauerco|latakiamixture",
     "Very Nice Sealed 2021 Hearth & Home Black House 10 Year Anniversary 50g. Tin": "hearthhome|blackhouse10thanniversary",
     "Very Nice Sealed 2018 Dunhill De Luxe Navy Rolls 50g. Tin": "dunhill|deluxenavyrolls",
@@ -120711,7 +120716,6 @@
     "2020 MAC BAREN HH RUSTICA 3.5 oz. tin": "macbaren|hhrustica",
     "Cringle Flake 2023 (12 year old Virginias & 22 Year Old Perique)": "sutliff|cringleflake",
     "McClelland Blakeney’s Best: Tawny Flake 2005 NR": "mcclelland|blakeneysbesttawnyflake",
-    "Esoterica Dorchester": "esoterica|dorchester",
     "Esoterica Margate - 1 Tin NR BIN $100": "esoterica|margate",
     "2017 Mac Baren HH Vintage Syrian - 1 Tin NR BIN $125": "macbaren|hhvintagesyrian",
     "Balkan Sobranie": "jfgermain|balkansobranie",
