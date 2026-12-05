@@ -1,6 +1,140 @@
 {
   "products": [
     {
+      "name": "2016 Dunhill Elizabethan Mixture",
+      "price": "$50.00",
+      "url": "https://tinbids.com/auction/258376/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-11-30T02:22:50+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$42.00",
+          "date": "2026-11-30T02:22:50+00:00"
+        },
+        {
+          "price": "$50.00",
+          "date": "2026-12-05T05:00:26.154148+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2008 Dunhill London Mixture",
+      "price": "$54.00",
+      "url": "https://tinbids.com/auction/258378/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-11-30T02:23:43+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$56.00",
+          "date": "2026-11-30T02:23:43+00:00"
+        },
+        {
+          "price": "$54.00",
+          "date": "2026-12-05T05:00:26.154148+00:00"
+        }
+      ]
+    },
+    {
+      "name": "R series Esoterica Stonehaven 8oz sealed; 5D NR BID999  BIN1249",
+      "price": "$1190.00",
+      "url": "https://tinbids.com/auction/257968/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-04T18:29:46+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$1190.00",
+          "date": "2026-12-04T18:29:46+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1Lbs of #403 Newminister",
+      "price": "$92.00",
+      "url": "https://tinbids.com/auction/257182/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-04T21:18:14+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$92.00",
+          "date": "2026-12-04T21:18:14+00:00"
+        }
+      ]
+    },
+    {
+      "name": "(Out of production) H&H Louisiana Red 2018 - 8.8oz",
+      "price": "$150.00",
+      "url": "https://tinbids.com/auction/258228/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-04T23:56:15+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$150.00",
+          "date": "2026-12-04T23:56:15+00:00"
+        }
+      ]
+    },
+    {
+      "name": "L399 Sutliff Cringle Flake 50gr 2@ 2019, 2020 & 1@ 2019",
+      "price": "$182.00",
+      "url": "https://tinbids.com/auction/257271/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-05T02:45:00+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$182.00",
+          "date": "2026-12-05T02:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "name": "L401 Dunhill 50gr 2016, Davidoff 50gr 2020 & Doblane d' Oro 100gr 2014 & 2018",
+      "price": "$164.00",
+      "url": "https://tinbids.com/auction/257277/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-05T02:52:30+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$164.00",
+          "date": "2026-12-05T02:52:30+00:00"
+        }
+      ]
+    },
+    {
+      "name": "L402 Orlik 50gr 2-Dark Strong Kentucky, Golden Sliced & 1-Racing Green",
+      "price": "$125.00",
+      "url": "https://tinbids.com/auction/257284/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-05T02:57:17+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$125.00",
+          "date": "2026-12-05T02:57:17+00:00"
+        }
+      ]
+    },
+    {
+      "name": "L403 Russ Ouellette Perique Blends 50gr 4 different Tins",
+      "price": "$154.00",
+      "url": "https://tinbids.com/auction/257287/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-05T03:02:55+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$154.00",
+          "date": "2026-12-05T03:02:55+00:00"
+        }
+      ]
+    },
+    {
       "name": "Thanksgiving Day - 4 oz. Cake",
       "price": "$99.00",
       "url": "https://tinbids.com/auction/259642/",
@@ -3042,20 +3176,6 @@
       ]
     },
     {
-      "name": "2016 Dunhill Elizabethan Mixture",
-      "price": "$42.00",
-      "url": "https://tinbids.com/auction/255472/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-11-30T02:22:50+00:00",
-      "last_updated": "2026-11-30T05:00:31.907686+00:00",
-      "price_history": [
-        {
-          "price": "$42.00",
-          "date": "2026-11-30T02:22:50+00:00"
-        }
-      ]
-    },
-    {
       "name": "2016 Dunhill Three Year Matured Virginia",
       "price": "$41.00",
       "url": "https://tinbids.com/auction/255473/",
@@ -3066,20 +3186,6 @@
         {
           "price": "$41.00",
           "date": "2026-11-30T02:23:17+00:00"
-        }
-      ]
-    },
-    {
-      "name": "2008 Dunhill London Mixture",
-      "price": "$56.00",
-      "url": "https://tinbids.com/auction/255474/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-11-30T02:23:43+00:00",
-      "last_updated": "2026-11-30T05:00:31.907686+00:00",
-      "price_history": [
-        {
-          "price": "$56.00",
-          "date": "2026-11-30T02:23:43+00:00"
         }
       ]
     },
@@ -93480,8 +93586,142 @@
       ]
     }
   ],
-  "last_scraped": "2026-12-04T17:00:35.241274+00:00",
+  "last_scraped": "2026-12-05T05:00:26.154148+00:00",
   "latest_scrape": [
+    {
+      "name": "2016 Dunhill Elizabethan Mixture",
+      "price": "$50.00",
+      "url": "https://tinbids.com/auction/258376/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-11-30T02:22:50+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$42.00",
+          "date": "2026-11-30T02:22:50+00:00"
+        },
+        {
+          "price": "$50.00",
+          "date": "2026-12-05T05:00:26.154148+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2008 Dunhill London Mixture",
+      "price": "$54.00",
+      "url": "https://tinbids.com/auction/258378/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-11-30T02:23:43+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$56.00",
+          "date": "2026-11-30T02:23:43+00:00"
+        },
+        {
+          "price": "$54.00",
+          "date": "2026-12-05T05:00:26.154148+00:00"
+        }
+      ]
+    },
+    {
+      "name": "R series Esoterica Stonehaven 8oz sealed; 5D NR BID999  BIN1249",
+      "price": "$1190.00",
+      "url": "https://tinbids.com/auction/257968/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-04T18:29:46+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$1190.00",
+          "date": "2026-12-04T18:29:46+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1Lbs of #403 Newminister",
+      "price": "$92.00",
+      "url": "https://tinbids.com/auction/257182/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-04T21:18:14+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$92.00",
+          "date": "2026-12-04T21:18:14+00:00"
+        }
+      ]
+    },
+    {
+      "name": "(Out of production) H&H Louisiana Red 2018 - 8.8oz",
+      "price": "$150.00",
+      "url": "https://tinbids.com/auction/258228/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-04T23:56:15+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$150.00",
+          "date": "2026-12-04T23:56:15+00:00"
+        }
+      ]
+    },
+    {
+      "name": "L399 Sutliff Cringle Flake 50gr 2@ 2019, 2020 & 1@ 2019",
+      "price": "$182.00",
+      "url": "https://tinbids.com/auction/257271/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-05T02:45:00+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$182.00",
+          "date": "2026-12-05T02:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "name": "L401 Dunhill 50gr 2016, Davidoff 50gr 2020 & Doblane d' Oro 100gr 2014 & 2018",
+      "price": "$164.00",
+      "url": "https://tinbids.com/auction/257277/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-05T02:52:30+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$164.00",
+          "date": "2026-12-05T02:52:30+00:00"
+        }
+      ]
+    },
+    {
+      "name": "L402 Orlik 50gr 2-Dark Strong Kentucky, Golden Sliced & 1-Racing Green",
+      "price": "$125.00",
+      "url": "https://tinbids.com/auction/257284/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-05T02:57:17+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$125.00",
+          "date": "2026-12-05T02:57:17+00:00"
+        }
+      ]
+    },
+    {
+      "name": "L403 Russ Ouellette Perique Blends 50gr 4 different Tins",
+      "price": "$154.00",
+      "url": "https://tinbids.com/auction/257287/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-05T03:02:55+00:00",
+      "last_updated": "2026-12-05T05:00:26.154148+00:00",
+      "price_history": [
+        {
+          "price": "$154.00",
+          "date": "2026-12-05T03:02:55+00:00"
+        }
+      ]
+    },
     {
       "name": "Thanksgiving Day - 4 oz. Cake",
       "price": "$99.00",
@@ -96524,20 +96764,6 @@
       ]
     },
     {
-      "name": "2016 Dunhill Elizabethan Mixture",
-      "price": "$42.00",
-      "url": "https://tinbids.com/auction/255472/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-11-30T02:22:50+00:00",
-      "last_updated": "2026-11-30T05:00:31.907686+00:00",
-      "price_history": [
-        {
-          "price": "$42.00",
-          "date": "2026-11-30T02:22:50+00:00"
-        }
-      ]
-    },
-    {
       "name": "2016 Dunhill Three Year Matured Virginia",
       "price": "$41.00",
       "url": "https://tinbids.com/auction/255473/",
@@ -96548,20 +96774,6 @@
         {
           "price": "$41.00",
           "date": "2026-11-30T02:23:17+00:00"
-        }
-      ]
-    },
-    {
-      "name": "2008 Dunhill London Mixture",
-      "price": "$56.00",
-      "url": "https://tinbids.com/auction/255474/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-11-30T02:23:43+00:00",
-      "last_updated": "2026-11-30T05:00:31.907686+00:00",
-      "price_history": [
-        {
-          "price": "$56.00",
-          "date": "2026-11-30T02:23:43+00:00"
         }
       ]
     },
@@ -187074,146 +187286,6 @@
       "date_end": "2026-12-07 02:29:26"
     },
     {
-      "url": "https://tinbids.com/auction/257167/",
-      "name": "Plum Pudding Seattle Pipe Club Christmas Spirit",
-      "date_end": "2026-12-04 18:07:54"
-    },
-    {
-      "url": "https://tinbids.com/auction/257170/",
-      "name": "Mac Baren - Stockton Roll Cake - 100g",
-      "date_end": "2026-12-04 18:25:51"
-    },
-    {
-      "url": "https://tinbids.com/auction/257171/",
-      "name": "HU Geniet Moment - 100g - German Market not available in US",
-      "date_end": "2026-12-04 18:26:22"
-    },
-    {
-      "url": "https://tinbids.com/auction/257173/",
-      "name": "Robert McConnell Black Parrot Special Cut - 100g - German Market not available in US",
-      "date_end": "2026-12-04 18:26:49"
-    },
-    {
-      "url": "https://tinbids.com/auction/257174/",
-      "name": "HU The Swan 100g - German Market not available in US",
-      "date_end": "2026-12-04 18:27:21"
-    },
-    {
-      "url": "https://tinbids.com/auction/257175/",
-      "name": "HU Blenders Pride Casablanca Feeling 100g - German Market not available in US",
-      "date_end": "2026-12-04 18:27:45"
-    },
-    {
-      "url": "https://tinbids.com/auction/257176/",
-      "name": "Lot of 2 - Esoterica Margate (2x50g)",
-      "date_end": "2026-12-04 18:28:14"
-    },
-    {
-      "url": "https://tinbids.com/auction/257178/",
-      "name": "2026 HU TOBACCO DIRECTOR'S CUT",
-      "date_end": "2026-12-04 18:58:26"
-    },
-    {
-      "url": "https://tinbids.com/auction/257182/",
-      "name": "1Lbs of #403 Newminister",
-      "date_end": "2026-12-04 21:18:14"
-    },
-    {
-      "url": "https://tinbids.com/auction/257186/",
-      "name": "SPC Plum Pudding Special reserve",
-      "date_end": "2026-12-04 21:20:15"
-    },
-    {
-      "url": "https://tinbids.com/auction/257187/",
-      "name": "Peter Hienrichs Dark Strong Flake",
-      "date_end": "2026-12-04 21:20:39"
-    },
-    {
-      "url": "https://tinbids.com/auction/257188/",
-      "name": "Mac Baren Dark Twist!!",
-      "date_end": "2026-12-04 21:21:04"
-    },
-    {
-      "url": "https://tinbids.com/auction/257189/",
-      "name": "Sutliff Crumble Kake",
-      "date_end": "2026-12-04 21:21:26"
-    },
-    {
-      "url": "https://tinbids.com/auction/257190/",
-      "name": "Mac Baren Roll Cake",
-      "date_end": "2026-12-04 21:21:45"
-    },
-    {
-      "url": "https://tinbids.com/auction/257191/",
-      "name": "Mac Baren Latakia Flake",
-      "date_end": "2026-12-04 21:22:01"
-    },
-    {
-      "url": "https://tinbids.com/auction/257199/",
-      "name": "Black House and White Knight *N.R.*",
-      "date_end": "2026-12-04 21:25:39"
-    },
-    {
-      "url": "https://tinbids.com/auction/257245/",
-      "name": "2018 SAMUEL GAWITH 1792 FLAKE",
-      "date_end": "2026-12-05 00:02:19"
-    },
-    {
-      "url": "https://tinbids.com/auction/257268/",
-      "name": "RARE! The 2019 CPCC Cornell & Diehl Virginia Oriental show blend tin 2 oz",
-      "date_end": "2026-12-05 01:49:48"
-    },
-    {
-      "url": "https://tinbids.com/auction/257270/",
-      "name": "5x Dunhill Durbar 2017",
-      "date_end": "2026-12-05 02:18:57"
-    },
-    {
-      "url": "https://tinbids.com/auction/257271/",
-      "name": "L399 Sutliff Cringle Flake 50gr 2@ 2019, 2020 & 1@ 2019",
-      "date_end": "2026-12-05 02:45:00"
-    },
-    {
-      "url": "https://tinbids.com/auction/257274/",
-      "name": "L400 Signature Series by Per George Jensen 50gr 5 different Tins",
-      "date_end": "2026-12-05 02:48:27"
-    },
-    {
-      "url": "https://tinbids.com/auction/257277/",
-      "name": "L401 Dunhill 50gr 2016, Davidoff 50gr 2020 & Doblane d' Oro 100gr 2014 & 2018",
-      "date_end": "2026-12-05 02:52:30"
-    },
-    {
-      "url": "https://tinbids.com/auction/257284/",
-      "name": "L402 Orlik 50gr 2-Dark Strong Kentucky, Golden Sliced & 1-Racing Green",
-      "date_end": "2026-12-05 02:57:17"
-    },
-    {
-      "url": "https://tinbids.com/auction/257287/",
-      "name": "L403 Russ Ouellette Perique Blends 50gr 4 different Tins",
-      "date_end": "2026-12-05 03:02:55"
-    },
-    {
-      "url": "https://tinbids.com/auction/257300/",
-      "name": "Per Jensen Birds of a Feather Series - Whimsical - 50g",
-      "date_end": "2026-12-05 04:06:37"
-    },
-    {
-      "url": "https://tinbids.com/auction/257301/",
-      "name": "Per Jensen Birds of a Feather Series - Eccentric - 50g",
-      "date_end": "2026-12-05 04:06:59"
-    },
-    {
-      "url": "https://tinbids.com/auction/257302/",
-      "name": "Per Jensen Birds of a Feather Series - Anomalous - 50g",
-      "date_end": "2026-12-05 04:07:23"
-    },
-    {
-      "url": "https://tinbids.com/auction/257303/",
-      "name": "Lot of 2 - Low Country Carolina Christmas 2024/2025",
-      "date_end": "2026-12-05 04:08:02"
-    },
-    {
       "url": "https://tinbids.com/auction/257269/",
       "name": "7yrs Old! 2019- Hearth & Home Marquee  El Nino by Russ Ouellette  1.5oz",
       "date_end": "2026-12-08 01:50:34"
@@ -187832,76 +187904,6 @@
       "url": "https://tinbids.com/auction/257837/",
       "name": "Cornell & Diehl Mad Fiddler Flake 9/3/21",
       "date_end": "2026-12-06 17:03:01"
-    },
-    {
-      "url": "https://tinbids.com/auction/257886/",
-      "name": "2016 G.L. Pease Meridian 2 oz slightly puffy can 5D NR BID 37",
-      "date_end": "2026-12-04 17:54:17"
-    },
-    {
-      "url": "https://tinbids.com/auction/257889/",
-      "name": "2016 G.L. Pease Sextant 2 oz slightly puffy can 5D NR BID 37",
-      "date_end": "2026-12-04 17:55:37"
-    },
-    {
-      "url": "https://tinbids.com/auction/257890/",
-      "name": "2017 G.L. Pease Piccadilly 2 oz slightly puffy can 5D NR BID 37  BIN 65",
-      "date_end": "2026-12-04 18:00:07"
-    },
-    {
-      "url": "https://tinbids.com/auction/257893/",
-      "name": "2015 G.L. Pease Barbary Coast, 2 oz slightly puffy can 5D NR 30 BIN",
-      "date_end": "2026-12-04 18:05:32"
-    },
-    {
-      "url": "https://tinbids.com/auction/257912/",
-      "name": "2- 2016 G.L. Pease Embarcadaro, 2 oz slightly puffy can 5D NR BID 65 BIN 70",
-      "date_end": "2026-12-04 18:14:00"
-    },
-    {
-      "url": "https://tinbids.com/auction/257968/",
-      "name": "R series Esoterica Stonehaven 8oz sealed; 5D NR BID999  BIN1249",
-      "date_end": "2026-12-04 18:29:46"
-    },
-    {
-      "url": "https://tinbids.com/auction/257983/",
-      "name": "Pair Germain's 2020 &2024  Esoterica King Charles 5D NR BID 155 BIN165",
-      "date_end": "2026-12-04 18:47:20"
-    },
-    {
-      "url": "https://tinbids.com/auction/258104/",
-      "name": "Extremely Rare Sweated By Sutliff Signed By Jeremy McKenna",
-      "date_end": "2026-12-04 21:36:06"
-    },
-    {
-      "url": "https://tinbids.com/auction/258228/",
-      "name": "(Out of production) H&H Louisiana Red 2018 - 8.8oz",
-      "date_end": "2026-12-04 23:56:15"
-    },
-    {
-      "url": "https://tinbids.com/auction/258231/",
-      "name": "(Out of production) H&H Louisiana Red 2018 - 8.3oz",
-      "date_end": "2026-12-04 23:57:34"
-    },
-    {
-      "url": "https://tinbids.com/auction/258260/",
-      "name": "Lot of 2 - 2019 Per Jensen Bird Blends - Anomalous",
-      "date_end": "2026-12-05 00:12:07"
-    },
-    {
-      "url": "https://tinbids.com/auction/258376/",
-      "name": "2016 Dunhill Elizabethan Mixture",
-      "date_end": "2026-12-05 02:55:16"
-    },
-    {
-      "url": "https://tinbids.com/auction/258377/",
-      "name": "2016 Dunhill Three Year Matured Virginia",
-      "date_end": "2026-12-05 02:55:33"
-    },
-    {
-      "url": "https://tinbids.com/auction/258378/",
-      "name": "2008 Dunhill London Mixture",
-      "date_end": "2026-12-05 02:55:52"
     },
     {
       "url": "https://tinbids.com/auction/257845/",
@@ -189192,51 +189194,6 @@
       "url": "https://tinbids.com/auction/258936/",
       "name": "Rattray's Winter Edition 2014",
       "date_end": "2026-12-11 15:34:10"
-    },
-    {
-      "url": "https://tinbids.com/auction/259054/",
-      "name": "Esoterica Dunbar 2020",
-      "date_end": "2026-12-04 21:34:56"
-    },
-    {
-      "url": "https://tinbids.com/auction/259058/",
-      "name": "McClelland Mixture 14 Wax Sealed 4oz Tin",
-      "date_end": "2026-12-04 21:40:49"
-    },
-    {
-      "url": "https://tinbids.com/auction/259136/",
-      "name": "SUTLIFF - HOLIDAY EDITION 2023: CRINGLE FLAKE - 1.5oz TIN",
-      "date_end": "2026-12-05 00:26:57"
-    },
-    {
-      "url": "https://tinbids.com/auction/259146/",
-      "name": "Lot of 2 - Chacom No. 2, 50g factory sealed tins - rare",
-      "date_end": "2026-12-05 00:53:17"
-    },
-    {
-      "url": "https://tinbids.com/auction/259147/",
-      "name": "Lot of 2 - Chacom No. 3, 50g factory sealed tins - rare",
-      "date_end": "2026-12-05 00:53:34"
-    },
-    {
-      "url": "https://tinbids.com/auction/259272/",
-      "name": "McClelland 2040 Cyprian mixture 6 oz aged 22 years",
-      "date_end": "2026-12-05 04:08:02"
-    },
-    {
-      "url": "https://tinbids.com/auction/259273/",
-      "name": "Wilke 524 6.8 oz aged 22years",
-      "date_end": "2026-12-05 04:09:17"
-    },
-    {
-      "url": "https://tinbids.com/auction/259274/",
-      "name": "Carolina Red Flake 2026",
-      "date_end": "2026-12-05 04:52:01"
-    },
-    {
-      "url": "https://tinbids.com/auction/259275/",
-      "name": "Carolina Red Flake 2026 X4",
-      "date_end": "2026-12-05 04:52:31"
     },
     {
       "url": "https://tinbids.com/auction/258948/",
@@ -190862,41 +190819,6 @@
       "url": "https://tinbids.com/auction/259735/",
       "name": "Cornell & Diehl Easy Times 2oz (2005) - Aged 21 Yrs (40+ Year-Old Fire-Cured Kentucky Leaf!) Sealed NR",
       "date_end": "2026-12-13 15:25:01"
-    },
-    {
-      "url": "https://tinbids.com/auction/259869/",
-      "name": "2 Tins C&D Bijou ( 2019 ) ( BIN 70 )",
-      "date_end": "2026-12-04 20:13:15"
-    },
-    {
-      "url": "https://tinbids.com/auction/259930/",
-      "name": "(2) - 100g Tins of Orlik Golden Sliced - Aged Since November 2023",
-      "date_end": "2026-12-04 23:54:18"
-    },
-    {
-      "url": "https://tinbids.com/auction/259931/",
-      "name": "100g Tin of Orlik Golden Sliced - Aged Since November 2023",
-      "date_end": "2026-12-04 23:54:38"
-    },
-    {
-      "url": "https://tinbids.com/auction/259984/",
-      "name": "1 Tin C&D Sun Bear Bourbon Cask - (BIN-$40)",
-      "date_end": "2026-12-05 00:57:10"
-    },
-    {
-      "url": "https://tinbids.com/auction/259985/",
-      "name": "Cornell & Diehl Small Batch Sun Bear Bourbon Cask- 2 Tins - (BIN-$80)",
-      "date_end": "2026-12-05 00:57:25"
-    },
-    {
-      "url": "https://tinbids.com/auction/259986/",
-      "name": "2 Tins: Eight State Burley ( 2022 ) ( BIN 75 )",
-      "date_end": "2026-12-05 00:57:59"
-    },
-    {
-      "url": "https://tinbids.com/auction/259987/",
-      "name": "2 Tins: Eight State Burley ( 2021 ) ( BIN 80 )",
-      "date_end": "2026-12-05 00:58:30"
     },
     {
       "url": "https://tinbids.com/auction/259747/",
@@ -192597,6 +192519,1351 @@
       "url": "https://tinbids.com/auction/260426/",
       "name": "2oz of Sun Bear Small Batch",
       "date_end": "2026-12-14 16:11:50"
+    },
+    {
+      "url": "https://tinbids.com/auction/260445/",
+      "name": "2 Tins C&D Eight State Burley ( 26 ) (BIN 65 )",
+      "date_end": "2026-12-05 18:30:56"
+    },
+    {
+      "url": "https://tinbids.com/auction/260461/",
+      "name": "Straus Tobacco Wenceslas 2025 7.7oz",
+      "date_end": "2026-12-05 19:38:32"
+    },
+    {
+      "url": "https://tinbids.com/auction/260462/",
+      "name": "Low Country Carolina Christmas 2oz 2 tins",
+      "date_end": "2026-12-05 19:38:50"
+    },
+    {
+      "url": "https://tinbids.com/auction/260541/",
+      "name": "100g Tin of Orlik Golden Sliced - Aged Since November 2023",
+      "date_end": "2026-12-05 23:57:22"
+    },
+    {
+      "url": "https://tinbids.com/auction/260542/",
+      "name": "(2) - 100g Tins of Orlik Golden Sliced - Aged Since November 2023",
+      "date_end": "2026-12-05 23:57:38"
+    },
+    {
+      "url": "https://tinbids.com/auction/260453/",
+      "name": "2023 (2024 RE-RELEASE) - MAC BAREN: BURLEY LONDON BLEND - 100g - FINAL ISSUE",
+      "date_end": "2026-12-07 18:56:42"
+    },
+    {
+      "url": "https://tinbids.com/auction/260454/",
+      "name": "2025 LIMITED★EDITION - CORNELL & DIEHL: FROM BEYOND - 2oz PIPE TOBACCO",
+      "date_end": "2026-12-07 18:56:56"
+    },
+    {
+      "url": "https://tinbids.com/auction/260455/",
+      "name": "2025 LIMITED★EDITION - CORNELL & DIEHL: RESERVE XXV - DUSK - 2oz TIN - SMOKING PIPES 25TH ANNIVERSARY",
+      "date_end": "2026-12-07 18:57:18"
+    },
+    {
+      "url": "https://tinbids.com/auction/260457/",
+      "name": "PRESBYTERIAN MIXTURE - 1.75oz TIN! (2022) - PRE-STG ACQUISITION",
+      "date_end": "2026-12-07 18:57:42"
+    },
+    {
+      "url": "https://tinbids.com/auction/260738/",
+      "name": "2017 McClelland’s Frog Morton On the Town - 1 Tin NR BIN $225",
+      "date_end": "2026-12-08 02:58:15"
+    },
+    {
+      "url": "https://tinbids.com/auction/260743/",
+      "name": "Cornell & Diehl Steamworks Small Batch - 3 Tins BIN $120",
+      "date_end": "2026-12-08 02:59:05"
+    },
+    {
+      "url": "https://tinbids.com/auction/260795/",
+      "name": "RAVENWOOD - Twilight Reverie mellowed oriental",
+      "date_end": "2026-12-08 03:11:04"
+    },
+    {
+      "url": "https://tinbids.com/auction/260796/",
+      "name": "RAVENWOOD - Eleventh Day of Christmas 2026~ 50g",
+      "date_end": "2026-12-08 03:11:18"
+    },
+    {
+      "url": "https://tinbids.com/auction/260797/",
+      "name": "RAVENWOOD - Yipee-Ki-Yay ~ 50g sealed",
+      "date_end": "2026-12-08 03:11:40"
+    },
+    {
+      "url": "https://tinbids.com/auction/260799/",
+      "name": "RAVENWOOD - The Grail ~ 50g sealed tin",
+      "date_end": "2026-12-08 03:11:57"
+    },
+    {
+      "url": "https://tinbids.com/auction/260919/",
+      "name": "McClelland 2040 Cyprian mixture 6 oz aged 22 years",
+      "date_end": "2026-12-08 04:20:26"
+    },
+    {
+      "url": "https://tinbids.com/auction/260920/",
+      "name": "Wilke 524 6.8 oz aged 22years",
+      "date_end": "2026-12-08 04:21:20"
+    },
+    {
+      "url": "https://tinbids.com/auction/260483/",
+      "name": "Pair Germain's 2020 &2024  Esoterica King Charles 5D NR BID 145 BIN155",
+      "date_end": "2026-12-09 20:28:05"
+    },
+    {
+      "url": "https://tinbids.com/auction/260487/",
+      "name": "2- 2016 G.L. Pease Embarcadaro, 2 oz slightly puffy can 5D NR BID 60 BIN 65",
+      "date_end": "2026-12-09 20:29:59"
+    },
+    {
+      "url": "https://tinbids.com/auction/260488/",
+      "name": "2015 G.L. Pease Barbary Coast, 2 oz slightly puffy can 5D NR 27 BIN",
+      "date_end": "2026-12-09 20:32:07"
+    },
+    {
+      "url": "https://tinbids.com/auction/260489/",
+      "name": "2017 G.L. Pease Piccadilly 2 oz slightly puffy can 5D NR BID 35  BIN 60",
+      "date_end": "2026-12-09 20:33:38"
+    },
+    {
+      "url": "https://tinbids.com/auction/260494/",
+      "name": "2016 G.L. Pease Sextant 2 oz slightly puffy can 5D NR BID 35",
+      "date_end": "2026-12-09 20:35:05"
+    },
+    {
+      "url": "https://tinbids.com/auction/260497/",
+      "name": "Nice Boswell Maple Leaf Tobacco 4oz. Tin",
+      "date_end": "2026-12-09 20:35:34"
+    },
+    {
+      "url": "https://tinbids.com/auction/260501/",
+      "name": "2016 G.L. Pease Meridian 2 oz slightly puffy can 5D NR BID 35",
+      "date_end": "2026-12-09 20:36:10"
+    },
+    {
+      "url": "https://tinbids.com/auction/260502/",
+      "name": "2016 G.L. Pease Cumberland 2 oz slightly puffy can 5D NR BIN 27",
+      "date_end": "2026-12-09 20:38:42"
+    },
+    {
+      "url": "https://tinbids.com/auction/260503/",
+      "name": "D series-2019- Esoterica St. Ives 8oz sealed; 5D NR BID 450",
+      "date_end": "2026-12-09 21:08:47"
+    },
+    {
+      "url": "https://tinbids.com/auction/260506/",
+      "name": "Pre Letter  series-Pre 2016?-  Esoterica Woodbridge  8oz sealed; 5D NR BID 450",
+      "date_end": "2026-12-09 21:25:18"
+    },
+    {
+      "url": "https://tinbids.com/auction/260510/",
+      "name": "M series- 2024?- Esoterica Dorchester 8oz sealed; 5D NR BID 450",
+      "date_end": "2026-12-09 21:33:18"
+    },
+    {
+      "url": "https://tinbids.com/auction/260515/",
+      "name": "R series-2026?- Esoterica DUNBAR 8oz sealed; 5D NR BID 450",
+      "date_end": "2026-12-09 21:46:49"
+    },
+    {
+      "url": "https://tinbids.com/auction/260518/",
+      "name": "B series-2017- Esoterica Ramsgate 8oz sealed; in mylar 5D NR BID 450",
+      "date_end": "2026-12-09 22:02:49"
+    },
+    {
+      "url": "https://tinbids.com/auction/260521/",
+      "name": "Pre Letter series-Pre 2016?- Esoterica Stonehaven 2oz sealed; 5D NR BID 250",
+      "date_end": "2026-12-09 22:14:30"
+    },
+    {
+      "url": "https://tinbids.com/auction/260536/",
+      "name": "Reiner Reiner Blend 71 Long Golden Flake 100g Paint Can Tin",
+      "date_end": "2026-12-09 23:44:03"
+    },
+    {
+      "url": "https://tinbids.com/auction/260543/",
+      "name": "HH Rustica - 2021 Release Sealed 3.5 oz",
+      "date_end": "2026-12-09 23:59:00"
+    },
+    {
+      "url": "https://tinbids.com/auction/260547/",
+      "name": "McClelland Frog Morton on the Bayou 50g Sealed Tin",
+      "date_end": "2026-12-10 00:09:05"
+    },
+    {
+      "url": "https://tinbids.com/auction/260555/",
+      "name": "Dunhill Nightcap - 50g tin",
+      "date_end": "2026-12-10 00:37:11"
+    },
+    {
+      "url": "https://tinbids.com/auction/260594/",
+      "name": "Aged Dunhill Early Morning Pipe - 50g sealed tin",
+      "date_end": "2026-12-10 02:01:59"
+    },
+    {
+      "url": "https://tinbids.com/auction/260605/",
+      "name": "Dunhill My Mixture 965 - Aged & sealed 50g tin",
+      "date_end": "2026-12-10 02:05:49"
+    },
+    {
+      "url": "https://tinbids.com/auction/260609/",
+      "name": "Rare Pair of C&D Carolina Red Flake w/ Perique - 2023 & 2025",
+      "date_end": "2026-12-10 02:15:40"
+    },
+    {
+      "url": "https://tinbids.com/auction/260645/",
+      "name": "War Horse Green",
+      "date_end": "2026-12-10 02:32:36"
+    },
+    {
+      "url": "https://tinbids.com/auction/260432/",
+      "name": "Lot of 2 - Wessex Gold Bricks Virginia Plug (2x100g)",
+      "date_end": "2026-12-11 17:37:06"
+    },
+    {
+      "url": "https://tinbids.com/auction/260433/",
+      "name": "Wessex Gold Brick Virginia Plug - 100g",
+      "date_end": "2026-12-11 17:37:45"
+    },
+    {
+      "url": "https://tinbids.com/auction/260441/",
+      "name": "2 Peterson Sherlock Holmes 2000",
+      "date_end": "2026-12-11 18:29:11"
+    },
+    {
+      "url": "https://tinbids.com/auction/260446/",
+      "name": "Mac Baren - Stockton Roll Cake - 100g",
+      "date_end": "2026-12-11 18:51:40"
+    },
+    {
+      "url": "https://tinbids.com/auction/260447/",
+      "name": "HU Geniet Moment - 100g - German Market not available in US",
+      "date_end": "2026-12-11 18:52:26"
+    },
+    {
+      "url": "https://tinbids.com/auction/260448/",
+      "name": "Robert McConnell Black Parrot Special Cut - 100g - German Market not available in US",
+      "date_end": "2026-12-11 18:53:03"
+    },
+    {
+      "url": "https://tinbids.com/auction/260449/",
+      "name": "HU The Swan 100g - German Market not available in US",
+      "date_end": "2026-12-11 18:53:58"
+    },
+    {
+      "url": "https://tinbids.com/auction/260450/",
+      "name": "HU Blenders Pride Casablanca Feeling 100g - German Market not available in US",
+      "date_end": "2026-12-11 18:54:24"
+    },
+    {
+      "url": "https://tinbids.com/auction/260451/",
+      "name": "Lot of 2 - Esoterica Margate (2x50g)",
+      "date_end": "2026-12-11 18:54:57"
+    },
+    {
+      "url": "https://tinbids.com/auction/260458/",
+      "name": "Esoterica - 2 Margate Tins",
+      "date_end": "2026-12-11 18:59:13"
+    },
+    {
+      "url": "https://tinbids.com/auction/260466/",
+      "name": "2 Sutliff Crumble Kake English #1 - 50g",
+      "date_end": "2026-12-11 20:14:22"
+    },
+    {
+      "url": "https://tinbids.com/auction/260467/",
+      "name": "Sutliff: CRUMBLE CAKE VA PERIQUE 1.5oz 2019",
+      "date_end": "2026-12-11 20:15:28"
+    },
+    {
+      "url": "https://tinbids.com/auction/260468/",
+      "name": "Fribourg & Treyer: VINTAGE FLAKE 50g 2004",
+      "date_end": "2026-12-11 20:16:15"
+    },
+    {
+      "url": "https://tinbids.com/auction/260469/",
+      "name": "Wessex Red Virginia Flake 50g 2005",
+      "date_end": "2026-12-11 20:16:47"
+    },
+    {
+      "url": "https://tinbids.com/auction/260470/",
+      "name": "MacBaren Latakia 1999",
+      "date_end": "2026-12-11 20:17:22"
+    },
+    {
+      "url": "https://tinbids.com/auction/260473/",
+      "name": "Fribourg & Treyer Wingate Mixture 2004",
+      "date_end": "2026-12-11 20:18:49"
+    },
+    {
+      "url": "https://tinbids.com/auction/260474/",
+      "name": "Norman Rockwell Portrait",
+      "date_end": "2026-12-11 20:19:25"
+    },
+    {
+      "url": "https://tinbids.com/auction/260475/",
+      "name": "Mac Baren Navy Flake 2001",
+      "date_end": "2026-12-11 20:20:00"
+    },
+    {
+      "url": "https://tinbids.com/auction/260477/",
+      "name": "Cornell & Diehl: PENNINGTON GAP 50g 1999",
+      "date_end": "2026-12-11 20:21:45"
+    },
+    {
+      "url": "https://tinbids.com/auction/260480/",
+      "name": "Robert McConnell: SCOTTISH FLAKE 50g 2004",
+      "date_end": "2026-12-11 20:23:42"
+    },
+    {
+      "url": "https://tinbids.com/auction/260481/",
+      "name": "2 Cornell & diehl plantation evening 2005",
+      "date_end": "2026-12-11 20:25:32"
+    },
+    {
+      "url": "https://tinbids.com/auction/260482/",
+      "name": "2 Cornell & Diehl Star of the East 2005",
+      "date_end": "2026-12-11 20:26:24"
+    },
+    {
+      "url": "https://tinbids.com/auction/260484/",
+      "name": "2 cornnell & diehl Bayou night 2005",
+      "date_end": "2026-12-11 20:27:02"
+    },
+    {
+      "url": "https://tinbids.com/auction/260485/",
+      "name": "2 Cornell & Diehl Bailey's Front Porch 2005",
+      "date_end": "2026-12-11 20:27:39"
+    },
+    {
+      "url": "https://tinbids.com/auction/260486/",
+      "name": "2 Cornell & diehl yale mixture 2005",
+      "date_end": "2026-12-11 20:28:05"
+    },
+    {
+      "url": "https://tinbids.com/auction/260509/",
+      "name": "2026 HU TOBACCO DIRECTOR'S CUT",
+      "date_end": "2026-12-11 21:32:40"
+    },
+    {
+      "url": "https://tinbids.com/auction/260551/",
+      "name": "Bengal Slices White - 2 x 50g Tins - DISCONTINUED",
+      "date_end": "2026-12-12 00:30:38"
+    },
+    {
+      "url": "https://tinbids.com/auction/260559/",
+      "name": "Sam's Flake - Samuel Gawith - Aged 5 Years",
+      "date_end": "2026-12-12 00:39:36"
+    },
+    {
+      "url": "https://tinbids.com/auction/260563/",
+      "name": "2018 McCLELLAND No. 2000 FRAGRANT MATURED CAKE BULK 1.5 oz jarred",
+      "date_end": "2026-12-12 00:45:11"
+    },
+    {
+      "url": "https://tinbids.com/auction/260567/",
+      "name": "2018 McCLELLAND No. 2010 CLASSIC VIRGINIA BULK 2.12 oz jarred",
+      "date_end": "2026-12-12 00:49:24"
+    },
+    {
+      "url": "https://tinbids.com/auction/260571/",
+      "name": "2018 McCLELLAND No. 925 NINE 2 FIVE BULK 2.14 oz jarred",
+      "date_end": "2026-12-12 00:53:21"
+    },
+    {
+      "url": "https://tinbids.com/auction/260575/",
+      "name": "Speakeasy from Cornell & Diehl - AGED 5 Years",
+      "date_end": "2026-12-12 01:08:24"
+    },
+    {
+      "url": "https://tinbids.com/auction/260578/",
+      "name": "Escudo - Aged -2021",
+      "date_end": "2026-12-12 01:17:45"
+    },
+    {
+      "url": "https://tinbids.com/auction/260581/",
+      "name": "Mac Baren Club Blend - DISCONTINUED -Roll Cake",
+      "date_end": "2026-12-12 01:29:22"
+    },
+    {
+      "url": "https://tinbids.com/auction/260584/",
+      "name": "PCCA Pipe Collectors Club of America Latakia 1996 - 50g Sealed Tin (McClelland-Made)",
+      "date_end": "2026-12-12 01:30:04"
+    },
+    {
+      "url": "https://tinbids.com/auction/260589/",
+      "name": "2 Tins of 2026 Small Batch / Limited Release of Warped Scarecrow Tobacco 2oz/ea.",
+      "date_end": "2026-12-12 02:00:01"
+    },
+    {
+      "url": "https://tinbids.com/auction/260590/",
+      "name": "2 Tins of 2026 Jolly Old Saint Nicholas Tobacco 2oz/ea.",
+      "date_end": "2026-12-12 02:00:32"
+    },
+    {
+      "url": "https://tinbids.com/auction/260591/",
+      "name": "Salty Dogs : A VaPer 50g",
+      "date_end": "2026-12-12 02:00:57"
+    },
+    {
+      "url": "https://tinbids.com/auction/260592/",
+      "name": "New Unopened 2026 Cornell & Diehl Sun Bear Bourbon Cask 2oz Tin",
+      "date_end": "2026-12-12 02:01:15"
+    },
+    {
+      "url": "https://tinbids.com/auction/260593/",
+      "name": "2 Tins of 2026 Cornell & Diehl Carolina Red Flake tobacco 2oz/ea.",
+      "date_end": "2026-12-12 02:01:33"
+    },
+    {
+      "url": "https://tinbids.com/auction/260596/",
+      "name": "2 Tins of 2026 Cornell & Diehl Sun Bear Bourbon Cask Tobacco 2oz/ea.",
+      "date_end": "2026-12-12 02:01:49"
+    },
+    {
+      "url": "https://tinbids.com/auction/260601/",
+      "name": "Maestro Puccini 2oz Pipe Tobacco / Buy It Now $65",
+      "date_end": "2026-12-12 02:03:04"
+    },
+    {
+      "url": "https://tinbids.com/auction/260602/",
+      "name": "Rattray’s Sterling Flake : 50g / 1.76oz",
+      "date_end": "2026-12-12 02:03:32"
+    },
+    {
+      "url": "https://tinbids.com/auction/260604/",
+      "name": "New Unopened Cornell & Diehl Summer 2026 Pirate Kake 2026 2oz Tin",
+      "date_end": "2026-12-12 02:04:09"
+    },
+    {
+      "url": "https://tinbids.com/auction/260614/",
+      "name": "Aged 7 years! Gawith and Hoggarth - 12.8oz of Brown Bogie Rope loose in jar",
+      "date_end": "2026-12-12 02:17:52"
+    },
+    {
+      "url": "https://tinbids.com/auction/260616/",
+      "name": "Aged 6 years! Gawith and Hoggarth - Black Irish X 2oz. Jar",
+      "date_end": "2026-12-12 02:21:21"
+    },
+    {
+      "url": "https://tinbids.com/auction/260618/",
+      "name": "Aged 6 years! Gawith and Hoggarth - Brown Irish X 2oz. Jar",
+      "date_end": "2026-12-12 02:23:46"
+    },
+    {
+      "url": "https://tinbids.com/auction/260620/",
+      "name": "Aged 6 years! Gawith and Hoggarth - Brown Irish X 2oz. Jar",
+      "date_end": "2026-12-12 02:23:47"
+    },
+    {
+      "url": "https://tinbids.com/auction/260625/",
+      "name": "Black House and White Knight *N.R.*",
+      "date_end": "2026-12-12 02:30:56"
+    },
+    {
+      "url": "https://tinbids.com/auction/260627/",
+      "name": "Aged Samuel Gawith Full Virginia Flake Burnt Ends - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:31:10"
+    },
+    {
+      "url": "https://tinbids.com/auction/260629/",
+      "name": "Aged Samuel Gawith Full Virginia Flake Burnt Ends - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:31:11"
+    },
+    {
+      "url": "https://tinbids.com/auction/260633/",
+      "name": "Mac Baren Latakia Flake",
+      "date_end": "2026-12-12 02:31:13"
+    },
+    {
+      "url": "https://tinbids.com/auction/260631/",
+      "name": "Aged Samuel Gawith Full Virginia Flake Burnt Ends - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:31:14"
+    },
+    {
+      "url": "https://tinbids.com/auction/260634/",
+      "name": "Aged Samuel Gawith Full Virginia Flake Burnt Ends - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:31:16"
+    },
+    {
+      "url": "https://tinbids.com/auction/260636/",
+      "name": "Aged Samuel Gawith Full Virginia Flake Burnt Ends - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:31:17"
+    },
+    {
+      "url": "https://tinbids.com/auction/260638/",
+      "name": "Aged Samuel Gawith Full Virginia Flake Burnt Ends - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:31:20"
+    },
+    {
+      "url": "https://tinbids.com/auction/260641/",
+      "name": "Sutliff Crumble Kake",
+      "date_end": "2026-12-12 02:31:42"
+    },
+    {
+      "url": "https://tinbids.com/auction/260642/",
+      "name": "Mac Baren Dark Twist!!",
+      "date_end": "2026-12-12 02:31:55"
+    },
+    {
+      "url": "https://tinbids.com/auction/260643/",
+      "name": "Peter Hienrichs Dark Strong Flake",
+      "date_end": "2026-12-12 02:32:05"
+    },
+    {
+      "url": "https://tinbids.com/auction/260644/",
+      "name": "SPC Plum Pudding Special reserve",
+      "date_end": "2026-12-12 02:32:21"
+    },
+    {
+      "url": "https://tinbids.com/auction/260646/",
+      "name": "Aged Samuel Gawith St. James Flake - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:35:35"
+    },
+    {
+      "url": "https://tinbids.com/auction/260648/",
+      "name": "Aged Samuel Gawith St. James Flake - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:35:49"
+    },
+    {
+      "url": "https://tinbids.com/auction/260650/",
+      "name": "Aged Samuel Gawith St. James Flake - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:35:56"
+    },
+    {
+      "url": "https://tinbids.com/auction/260651/",
+      "name": "Aged Samuel Gawith St. James Flake - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:35:57"
+    },
+    {
+      "url": "https://tinbids.com/auction/260657/",
+      "name": "Aged Samuel Gawith 1792 Flake - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:38:44"
+    },
+    {
+      "url": "https://tinbids.com/auction/260659/",
+      "name": "Aged Samuel Gawith 1792 Flake - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:38:45"
+    },
+    {
+      "url": "https://tinbids.com/auction/260661/",
+      "name": "Aged Samuel Gawith 1792 Flake - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:38:48"
+    },
+    {
+      "url": "https://tinbids.com/auction/260663/",
+      "name": "Aged Samuel Gawith 1792 Flake - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:38:50"
+    },
+    {
+      "url": "https://tinbids.com/auction/260665/",
+      "name": "Aged Samuel Gawith Fire Dance Flake - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:41:55"
+    },
+    {
+      "url": "https://tinbids.com/auction/260667/",
+      "name": "Aged Samuel Gawith Fire Dance Flake - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:41:57"
+    },
+    {
+      "url": "https://tinbids.com/auction/260669/",
+      "name": "Aged Samuel Gawith Fire Dance Flake - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:42:00"
+    },
+    {
+      "url": "https://tinbids.com/auction/260671/",
+      "name": "Aged Samuel Gawith Fire Dance Flake - Full 8oz Box packed in Labelled Jar",
+      "date_end": "2026-12-12 02:42:02"
+    },
+    {
+      "url": "https://tinbids.com/auction/260678/",
+      "name": "G.L. Pease Union Square 2oz. (2014)",
+      "date_end": "2026-12-12 02:55:02"
+    },
+    {
+      "url": "https://tinbids.com/auction/260683/",
+      "name": "G.L. Pease Telegraph Hill 2oz. (2014)",
+      "date_end": "2026-12-12 02:55:27"
+    },
+    {
+      "url": "https://tinbids.com/auction/260688/",
+      "name": "Cornell and Diehl: Briar Fox - Original 2025 Winter Fox Edition",
+      "date_end": "2026-12-12 02:55:45"
+    },
+    {
+      "url": "https://tinbids.com/auction/260691/",
+      "name": "Cornell and Diehl: Briar Fox - Original 2025 Winter Fox Edition",
+      "date_end": "2026-12-12 02:55:48"
+    },
+    {
+      "url": "https://tinbids.com/auction/260694/",
+      "name": "Cornell and Diehl: Briar Fox - Original 2025 Winter Fox Edition",
+      "date_end": "2026-12-12 02:55:51"
+    },
+    {
+      "url": "https://tinbids.com/auction/260698/",
+      "name": "Cornell and Diehl: Briar Fox - Original 2025 Winter Fox Edition",
+      "date_end": "2026-12-12 02:56:01"
+    },
+    {
+      "url": "https://tinbids.com/auction/260690/",
+      "name": "G.L. Pease Montgomery 2oz. (2013)",
+      "date_end": "2026-12-12 02:56:02"
+    },
+    {
+      "url": "https://tinbids.com/auction/260701/",
+      "name": "Cornell and Diehl: Briar Fox - Original 2025 Winter Fox Edition",
+      "date_end": "2026-12-12 02:56:03"
+    },
+    {
+      "url": "https://tinbids.com/auction/260703/",
+      "name": "Cornell and Diehl: Briar Fox - Original 2025 Winter Fox Edition",
+      "date_end": "2026-12-12 02:56:04"
+    },
+    {
+      "url": "https://tinbids.com/auction/260705/",
+      "name": "Cornell and Diehl: Briar Fox - Original 2025 Winter Fox Edition",
+      "date_end": "2026-12-12 02:56:10"
+    },
+    {
+      "url": "https://tinbids.com/auction/260707/",
+      "name": "Cornell and Diehl: Briar Fox - Original 2025 Winter Fox Edition",
+      "date_end": "2026-12-12 02:56:15"
+    },
+    {
+      "url": "https://tinbids.com/auction/260708/",
+      "name": "Cornell and Diehl: Briar Fox - Original 2025 Winter Fox Edition",
+      "date_end": "2026-12-12 02:56:16"
+    },
+    {
+      "url": "https://tinbids.com/auction/260711/",
+      "name": "Cornell and Diehl: Briar Fox - Original 2025 Winter Fox Edition",
+      "date_end": "2026-12-12 02:56:25"
+    },
+    {
+      "url": "https://tinbids.com/auction/260713/",
+      "name": "Cornell and Diehl: Briar Fox - Original 2025 Winter Fox Edition",
+      "date_end": "2026-12-12 02:56:28"
+    },
+    {
+      "url": "https://tinbids.com/auction/260715/",
+      "name": "Cornell and Diehl: Briar Fox - Original 2025 Winter Fox Edition",
+      "date_end": "2026-12-12 02:56:28"
+    },
+    {
+      "url": "https://tinbids.com/auction/260719/",
+      "name": "Cornell and Diehl: Briar Fox - Original 2025 Winter Fox Edition",
+      "date_end": "2026-12-12 02:56:28"
+    },
+    {
+      "url": "https://tinbids.com/auction/260721/",
+      "name": "Cornell and Diehl: Briar Fox - Original 2025 Winter Fox Edition",
+      "date_end": "2026-12-12 02:56:29"
+    },
+    {
+      "url": "https://tinbids.com/auction/260723/",
+      "name": "Cornell and Diehl: Briar Fox - Original 2025 Winter Fox Edition",
+      "date_end": "2026-12-12 02:56:31"
+    },
+    {
+      "url": "https://tinbids.com/auction/260714/",
+      "name": "G.L. Pease Cumberland 2oz. (2014)",
+      "date_end": "2026-12-12 02:56:34"
+    },
+    {
+      "url": "https://tinbids.com/auction/260728/",
+      "name": "Rattray's Marlin Flake 100g (2011)",
+      "date_end": "2026-12-12 02:57:36"
+    },
+    {
+      "url": "https://tinbids.com/auction/260734/",
+      "name": "Rattray's Hal O' The Wynd 100g (2012)",
+      "date_end": "2026-12-12 02:58:15"
+    },
+    {
+      "url": "https://tinbids.com/auction/260745/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:04:31"
+    },
+    {
+      "url": "https://tinbids.com/auction/260747/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:04:41"
+    },
+    {
+      "url": "https://tinbids.com/auction/260746/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:04:44"
+    },
+    {
+      "url": "https://tinbids.com/auction/260751/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:04:44"
+    },
+    {
+      "url": "https://tinbids.com/auction/260752/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:04:44"
+    },
+    {
+      "url": "https://tinbids.com/auction/260755/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:04:46"
+    },
+    {
+      "url": "https://tinbids.com/auction/260757/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:04:48"
+    },
+    {
+      "url": "https://tinbids.com/auction/260759/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:04:50"
+    },
+    {
+      "url": "https://tinbids.com/auction/260761/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:04:55"
+    },
+    {
+      "url": "https://tinbids.com/auction/260763/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:04:56"
+    },
+    {
+      "url": "https://tinbids.com/auction/260764/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:05:01"
+    },
+    {
+      "url": "https://tinbids.com/auction/260766/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:05:02"
+    },
+    {
+      "url": "https://tinbids.com/auction/260767/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:05:02"
+    },
+    {
+      "url": "https://tinbids.com/auction/260770/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:05:02"
+    },
+    {
+      "url": "https://tinbids.com/auction/260773/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:05:11"
+    },
+    {
+      "url": "https://tinbids.com/auction/260774/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:05:11"
+    },
+    {
+      "url": "https://tinbids.com/auction/260777/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:05:13"
+    },
+    {
+      "url": "https://tinbids.com/auction/260778/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:05:13"
+    },
+    {
+      "url": "https://tinbids.com/auction/260781/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:05:25"
+    },
+    {
+      "url": "https://tinbids.com/auction/260783/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:05:31"
+    },
+    {
+      "url": "https://tinbids.com/auction/260786/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:05:40"
+    },
+    {
+      "url": "https://tinbids.com/auction/260789/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:05:40"
+    },
+    {
+      "url": "https://tinbids.com/auction/260790/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:05:41"
+    },
+    {
+      "url": "https://tinbids.com/auction/260793/",
+      "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+      "date_end": "2026-12-12 03:05:41"
+    },
+    {
+      "url": "https://tinbids.com/auction/260800/",
+      "name": "L439 McClelland 50gr Tudor Castle 2012 & Beacon Extra 2016",
+      "date_end": "2026-12-12 03:23:40"
+    },
+    {
+      "url": "https://tinbids.com/auction/260803/",
+      "name": "L440 McClelland 50gr Rose of Latakia 2015 & Sovereign 2014",
+      "date_end": "2026-12-12 03:27:35"
+    },
+    {
+      "url": "https://tinbids.com/auction/260806/",
+      "name": "L441 McClelland 50gr CPCC New Century 2011 & Black Shag 221B Series 2017",
+      "date_end": "2026-12-12 03:32:49"
+    },
+    {
+      "url": "https://tinbids.com/auction/260809/",
+      "name": "L442 McClelland 50gr Stoved Age Virginia 35 Flake 2017 & Blakey's Best Tawry Flake 2006",
+      "date_end": "2026-12-12 03:36:29"
+    },
+    {
+      "url": "https://tinbids.com/auction/260813/",
+      "name": "L443 McClelland 50gr Smyrna No.1 2015 & Holiday Spirit 2016",
+      "date_end": "2026-12-12 03:39:46"
+    },
+    {
+      "url": "https://tinbids.com/auction/260816/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:41:40"
+    },
+    {
+      "url": "https://tinbids.com/auction/260818/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:41:42"
+    },
+    {
+      "url": "https://tinbids.com/auction/260820/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:41:46"
+    },
+    {
+      "url": "https://tinbids.com/auction/260822/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:42:03"
+    },
+    {
+      "url": "https://tinbids.com/auction/260824/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:42:18"
+    },
+    {
+      "url": "https://tinbids.com/auction/260826/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:42:38"
+    },
+    {
+      "url": "https://tinbids.com/auction/260828/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:42:47"
+    },
+    {
+      "url": "https://tinbids.com/auction/260829/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:42:55"
+    },
+    {
+      "url": "https://tinbids.com/auction/260834/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:42:55"
+    },
+    {
+      "url": "https://tinbids.com/auction/260836/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:43:01"
+    },
+    {
+      "url": "https://tinbids.com/auction/260831/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:43:01"
+    },
+    {
+      "url": "https://tinbids.com/auction/260838/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:43:12"
+    },
+    {
+      "url": "https://tinbids.com/auction/260840/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:43:16"
+    },
+    {
+      "url": "https://tinbids.com/auction/260842/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:43:18"
+    },
+    {
+      "url": "https://tinbids.com/auction/260843/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:43:19"
+    },
+    {
+      "url": "https://tinbids.com/auction/260848/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:43:36"
+    },
+    {
+      "url": "https://tinbids.com/auction/260850/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:43:36"
+    },
+    {
+      "url": "https://tinbids.com/auction/260847/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:43:39"
+    },
+    {
+      "url": "https://tinbids.com/auction/260846/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:43:40"
+    },
+    {
+      "url": "https://tinbids.com/auction/260849/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:43:43"
+    },
+    {
+      "url": "https://tinbids.com/auction/260852/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:43:43"
+    },
+    {
+      "url": "https://tinbids.com/auction/260853/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:43:44"
+    },
+    {
+      "url": "https://tinbids.com/auction/260855/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:43:45"
+    },
+    {
+      "url": "https://tinbids.com/auction/260851/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:43:47"
+    },
+    {
+      "url": "https://tinbids.com/auction/260854/",
+      "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+      "date_end": "2026-12-12 03:43:47"
+    },
+    {
+      "url": "https://tinbids.com/auction/260866/",
+      "name": "L444 McClelland 100gr Dominican Glory 2013 & Mixture No. 14 2017",
+      "date_end": "2026-12-12 03:43:50"
+    },
+    {
+      "url": "https://tinbids.com/auction/260869/",
+      "name": "Cornell and Diehl 1996/2026 2-Tin Pairing",
+      "date_end": "2026-12-12 03:49:46"
+    },
+    {
+      "url": "https://tinbids.com/auction/260871/",
+      "name": "Cornell and Diehl 1996/2026 2-Tin Pairing",
+      "date_end": "2026-12-12 03:49:48"
+    },
+    {
+      "url": "https://tinbids.com/auction/260873/",
+      "name": "Cornell and Diehl 1996/2026 2-Tin Pairing",
+      "date_end": "2026-12-12 03:49:51"
+    },
+    {
+      "url": "https://tinbids.com/auction/260875/",
+      "name": "Cornell and Diehl 1996/2026 2-Tin Pairing",
+      "date_end": "2026-12-12 03:49:52"
+    },
+    {
+      "url": "https://tinbids.com/auction/260877/",
+      "name": "Cornell and Diehl 1996/2026 2-Tin Pairing",
+      "date_end": "2026-12-12 03:49:55"
+    },
+    {
+      "url": "https://tinbids.com/auction/260879/",
+      "name": "Cornell and Diehl 1996/2026 2-Tin Pairing",
+      "date_end": "2026-12-12 03:49:57"
+    },
+    {
+      "url": "https://tinbids.com/auction/260881/",
+      "name": "Cornell and Diehl 1996/2026 2-Tin Pairing",
+      "date_end": "2026-12-12 03:49:59"
+    },
+    {
+      "url": "https://tinbids.com/auction/260883/",
+      "name": "Cornell and Diehl 1996/2026 2-Tin Pairing",
+      "date_end": "2026-12-12 03:50:02"
+    },
+    {
+      "url": "https://tinbids.com/auction/260885/",
+      "name": "Cornell and Diehl 1996/2026 2-Tin Pairing",
+      "date_end": "2026-12-12 03:50:04"
+    },
+    {
+      "url": "https://tinbids.com/auction/260887/",
+      "name": "Cornell and Diehl 1996/2026 2-Tin Pairing",
+      "date_end": "2026-12-12 03:50:16"
+    },
+    {
+      "url": "https://tinbids.com/auction/260889/",
+      "name": "Lot of 2: Cornell & Diehl Small Batch Firebird Flake, Original Release (Packed Dec 2024), Sealed 2oz Tins",
+      "date_end": "2026-12-12 03:52:29"
+    },
+    {
+      "url": "https://tinbids.com/auction/260890/",
+      "name": "Lot of 6: 2024 Seattle Pipe Club Hogshead Bourbon Barrel Aged, Sealed 2oz Tins, Sutliff-Era Production",
+      "date_end": "2026-12-12 03:52:56"
+    },
+    {
+      "url": "https://tinbids.com/auction/260891/",
+      "name": "Cornell and Diehl: Small Batch Sun Bear - Navy Cask",
+      "date_end": "2026-12-12 03:55:59"
+    },
+    {
+      "url": "https://tinbids.com/auction/260893/",
+      "name": "Cornell and Diehl: Small Batch Sun Bear - Navy Cask",
+      "date_end": "2026-12-12 03:56:01"
+    },
+    {
+      "url": "https://tinbids.com/auction/260895/",
+      "name": "Cornell and Diehl: Small Batch Sun Bear - Navy Cask",
+      "date_end": "2026-12-12 03:56:02"
+    },
+    {
+      "url": "https://tinbids.com/auction/260897/",
+      "name": "Cornell and Diehl: Small Batch Sun Bear - Navy Cask",
+      "date_end": "2026-12-12 03:56:06"
+    },
+    {
+      "url": "https://tinbids.com/auction/260899/",
+      "name": "Cornell and Diehl: Small Batch Sun Bear - Navy Cask",
+      "date_end": "2026-12-12 03:56:19"
+    },
+    {
+      "url": "https://tinbids.com/auction/260901/",
+      "name": "Cornell and Diehl: Small Batch Sun Bear - Navy Cask",
+      "date_end": "2026-12-12 03:56:31"
+    },
+    {
+      "url": "https://tinbids.com/auction/260909/",
+      "name": "Cornell and Diehl - Dusk(x2) and Dawn - 3 Tin Bundle",
+      "date_end": "2026-12-12 04:00:30"
+    },
+    {
+      "url": "https://tinbids.com/auction/260913/",
+      "name": "Cornell and Diehl - Dusk(x2) and Dawn - 3 Tin Bundle",
+      "date_end": "2026-12-12 04:00:36"
+    },
+    {
+      "url": "https://tinbids.com/auction/260915/",
+      "name": "Cornell and Diehl - Dusk(x2) and Dawn - 3 Tin Bundle",
+      "date_end": "2026-12-12 04:00:41"
+    },
+    {
+      "url": "https://tinbids.com/auction/260921/",
+      "name": "Cornell and Diehl: Small Batch Firebird 2026",
+      "date_end": "2026-12-12 04:33:13"
+    },
+    {
+      "url": "https://tinbids.com/auction/260923/",
+      "name": "Cornell and Diehl: Small Batch Firebird 2026",
+      "date_end": "2026-12-12 04:33:21"
+    },
+    {
+      "url": "https://tinbids.com/auction/260925/",
+      "name": "Cornell and Diehl: Small Batch Firebird 2026",
+      "date_end": "2026-12-12 04:33:39"
+    },
+    {
+      "url": "https://tinbids.com/auction/260927/",
+      "name": "Cornell and Diehl: Small Batch Firebird 2026",
+      "date_end": "2026-12-12 04:33:41"
+    },
+    {
+      "url": "https://tinbids.com/auction/260929/",
+      "name": "Cornell and Diehl: Small Batch Firebird 2026",
+      "date_end": "2026-12-12 04:33:53"
+    },
+    {
+      "url": "https://tinbids.com/auction/260933/",
+      "name": "Cornell and Diehl: Small Batch Firebird 2026",
+      "date_end": "2026-12-12 04:34:11"
+    },
+    {
+      "url": "https://tinbids.com/auction/260935/",
+      "name": "Cornell and Diehl: Small Batch Firebird 2026",
+      "date_end": "2026-12-12 04:34:24"
+    },
+    {
+      "url": "https://tinbids.com/auction/260937/",
+      "name": "Cornell and Diehl: Small Batch Firebird 2026",
+      "date_end": "2026-12-12 04:34:44"
+    },
+    {
+      "url": "https://tinbids.com/auction/260939/",
+      "name": "Cornell and Diehl: Small Batch Firebird 2026",
+      "date_end": "2026-12-12 04:34:48"
+    },
+    {
+      "url": "https://tinbids.com/auction/260941/",
+      "name": "Cornell and Diehl: Small Batch Firebird 2026",
+      "date_end": "2026-12-12 04:34:53"
+    },
+    {
+      "url": "https://tinbids.com/auction/260943/",
+      "name": "Cornell and Diehl: Small Batch Firebird 2026",
+      "date_end": "2026-12-12 04:35:01"
+    },
+    {
+      "url": "https://tinbids.com/auction/260945/",
+      "name": "Cornell and Diehl: Small Batch Firebird 2026",
+      "date_end": "2026-12-12 04:35:17"
+    },
+    {
+      "url": "https://tinbids.com/auction/260947/",
+      "name": "Cornell and Diehl: Small Batch Firebird 2026",
+      "date_end": "2026-12-12 04:35:22"
+    },
+    {
+      "url": "https://tinbids.com/auction/260949/",
+      "name": "Cornell and Diehl: Small Batch Firebird 2026",
+      "date_end": "2026-12-12 04:35:32"
+    },
+    {
+      "url": "https://tinbids.com/auction/260951/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
+      "date_end": "2026-12-12 04:42:47"
+    },
+    {
+      "url": "https://tinbids.com/auction/260953/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
+      "date_end": "2026-12-12 04:42:56"
+    },
+    {
+      "url": "https://tinbids.com/auction/260955/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
+      "date_end": "2026-12-12 04:42:59"
+    },
+    {
+      "url": "https://tinbids.com/auction/260957/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
+      "date_end": "2026-12-12 04:42:59"
+    },
+    {
+      "url": "https://tinbids.com/auction/260959/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
+      "date_end": "2026-12-12 04:43:02"
+    },
+    {
+      "url": "https://tinbids.com/auction/260960/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
+      "date_end": "2026-12-12 04:43:02"
+    },
+    {
+      "url": "https://tinbids.com/auction/260963/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
+      "date_end": "2026-12-12 04:43:04"
+    },
+    {
+      "url": "https://tinbids.com/auction/260965/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
+      "date_end": "2026-12-12 04:43:11"
+    },
+    {
+      "url": "https://tinbids.com/auction/260967/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
+      "date_end": "2026-12-12 04:43:15"
+    },
+    {
+      "url": "https://tinbids.com/auction/260969/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
+      "date_end": "2026-12-12 04:43:17"
+    },
+    {
+      "url": "https://tinbids.com/auction/260972/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
+      "date_end": "2026-12-12 04:43:18"
+    },
+    {
+      "url": "https://tinbids.com/auction/260975/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
+      "date_end": "2026-12-12 04:43:20"
+    },
+    {
+      "url": "https://tinbids.com/auction/260971/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
+      "date_end": "2026-12-12 04:43:20"
+    },
+    {
+      "url": "https://tinbids.com/auction/260977/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
+      "date_end": "2026-12-12 04:43:21"
+    },
+    {
+      "url": "https://tinbids.com/auction/260979/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
+      "date_end": "2026-12-12 04:43:23"
+    },
+    {
+      "url": "https://tinbids.com/auction/260983/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2024",
+      "date_end": "2026-12-12 04:50:18"
+    },
+    {
+      "url": "https://tinbids.com/auction/260981/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2024",
+      "date_end": "2026-12-12 04:50:24"
+    },
+    {
+      "url": "https://tinbids.com/auction/260987/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2024",
+      "date_end": "2026-12-12 04:50:29"
+    },
+    {
+      "url": "https://tinbids.com/auction/260985/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2024",
+      "date_end": "2026-12-12 04:50:31"
+    },
+    {
+      "url": "https://tinbids.com/auction/260989/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2024",
+      "date_end": "2026-12-12 04:50:35"
+    },
+    {
+      "url": "https://tinbids.com/auction/260990/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2024",
+      "date_end": "2026-12-12 04:50:36"
+    },
+    {
+      "url": "https://tinbids.com/auction/260991/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2024",
+      "date_end": "2026-12-12 04:50:36"
+    },
+    {
+      "url": "https://tinbids.com/auction/260992/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2024",
+      "date_end": "2026-12-12 04:50:37"
+    },
+    {
+      "url": "https://tinbids.com/auction/260998/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2024",
+      "date_end": "2026-12-12 04:50:58"
+    },
+    {
+      "url": "https://tinbids.com/auction/261005/",
+      "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2022",
+      "date_end": "2026-12-12 04:53:05"
+    },
+    {
+      "url": "https://tinbids.com/auction/261013/",
+      "name": "WARPED - The Haunting 2025",
+      "date_end": "2026-12-12 04:56:44"
+    },
+    {
+      "url": "https://tinbids.com/auction/261015/",
+      "name": "WARPED - The Haunting 2025",
+      "date_end": "2026-12-12 04:56:47"
+    },
+    {
+      "url": "https://tinbids.com/auction/261017/",
+      "name": "WARPED - The Haunting 2025",
+      "date_end": "2026-12-12 04:56:48"
+    },
+    {
+      "url": "https://tinbids.com/auction/261019/",
+      "name": "WARPED - The Haunting 2025",
+      "date_end": "2026-12-12 04:56:49"
+    },
+    {
+      "url": "https://tinbids.com/auction/261023/",
+      "name": "WARPED - The Haunting 2020",
+      "date_end": "2026-12-12 04:58:54"
+    },
+    {
+      "url": "https://tinbids.com/auction/261025/",
+      "name": "WARPED - The Haunting 2020",
+      "date_end": "2026-12-12 04:58:55"
+    },
+    {
+      "url": "https://tinbids.com/auction/261027/",
+      "name": "Jolly Old Saint Nicholas 2026",
+      "date_end": "2026-12-12 05:04:06"
+    },
+    {
+      "url": "https://tinbids.com/auction/261029/",
+      "name": "Jolly Old Saint Nicholas 2026",
+      "date_end": "2026-12-12 05:04:06"
+    },
+    {
+      "url": "https://tinbids.com/auction/261031/",
+      "name": "Jolly Old Saint Nicholas 2026",
+      "date_end": "2026-12-12 05:04:25"
+    },
+    {
+      "url": "https://tinbids.com/auction/261035/",
+      "name": "Jolly Old Saint Nicholas 2026",
+      "date_end": "2026-12-12 05:04:27"
+    },
+    {
+      "url": "https://tinbids.com/auction/261032/",
+      "name": "Jolly Old Saint Nicholas 2026",
+      "date_end": "2026-12-12 05:04:30"
+    },
+    {
+      "url": "https://tinbids.com/auction/261037/",
+      "name": "Jolly Old Saint Nicholas 2026",
+      "date_end": "2026-12-12 05:04:33"
+    },
+    {
+      "url": "https://tinbids.com/auction/261039/",
+      "name": "Cornell and Diehl Silent Spire",
+      "date_end": "2026-12-12 05:06:53"
+    },
+    {
+      "url": "https://tinbids.com/auction/261041/",
+      "name": "Cornell and Diehl Silent Spire",
+      "date_end": "2026-12-12 05:06:53"
+    },
+    {
+      "url": "https://tinbids.com/auction/261043/",
+      "name": "Cornell and Diehl Silent Spire",
+      "date_end": "2026-12-12 05:07:00"
+    },
+    {
+      "url": "https://tinbids.com/auction/261048/",
+      "name": "Cornell and Diehl Silent Spire",
+      "date_end": "2026-12-12 05:07:10"
+    },
+    {
+      "url": "https://tinbids.com/auction/261045/",
+      "name": "Cornell and Diehl Silent Spire",
+      "date_end": "2026-12-12 05:07:11"
+    },
+    {
+      "url": "https://tinbids.com/auction/261047/",
+      "name": "Cornell and Diehl Silent Spire",
+      "date_end": "2026-12-12 05:07:11"
+    },
+    {
+      "url": "https://tinbids.com/auction/261051/",
+      "name": "Per Jensen Birds of a Feather Series - Whimsical - 50g",
+      "date_end": "2026-12-12 05:07:44"
+    },
+    {
+      "url": "https://tinbids.com/auction/261053/",
+      "name": "Per Jensen Birds of a Feather Series - Eccentric - 50g",
+      "date_end": "2026-12-12 05:08:10"
+    },
+    {
+      "url": "https://tinbids.com/auction/261054/",
+      "name": "Per Jensen Birds of a Feather Series - Anomalous - 50g",
+      "date_end": "2026-12-12 05:08:35"
+    },
+    {
+      "url": "https://tinbids.com/auction/261055/",
+      "name": "Lot of 2 - Low Country Carolina Christmas 2024/2025",
+      "date_end": "2026-12-12 05:09:07"
     }
   ],
   "scrape_history": [
@@ -194909,6 +196176,13 @@
       "added": 10,
       "price_changed": 3,
       "total": 6332
+    },
+    {
+      "date": "2026-12-05T05:00:26.154148+00:00",
+      "found": 9,
+      "added": 7,
+      "price_changed": 2,
+      "total": 6339
     }
   ]
 }
