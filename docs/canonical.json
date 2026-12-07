@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-07T07:38:38.951228+00:00",
+  "generated": "2026-12-07T17:21:49.976989+00:00",
   "stats": {
-    "total_listings": 11402,
-    "excluded_multipacks": 2809,
+    "total_listings": 11406,
+    "excluded_multipacks": 2810,
     "total_tins": 1315,
     "multi_member_tins": 672,
     "listings_in_groups": 3571,
@@ -73462,34 +73462,11 @@
           "quantity": "",
           "members": [
             {
-              "name": "McClelland Balkan Blue",
-              "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/251030/",
-              "price": "$131.00",
-              "last_updated": "2026-11-14T17:00:27.708883+00:00",
-              "first_seen": "2026-08-04T22:27:46+00:00",
-              "year": "",
-              "price_history": [
-                {
-                  "price": "$92.00",
-                  "date": "2026-08-04T22:27:46+00:00"
-                },
-                {
-                  "price": "$101.00",
-                  "date": "2026-11-07T05:00:24.455605+00:00"
-                },
-                {
-                  "price": "$131.00",
-                  "date": "2026-11-14T17:00:27.708883+00:00"
-                }
-              ]
-            },
-            {
               "name": "McCLELLAND BALKAN BLUE",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/245389/",
-              "price": "$100.00",
-              "last_updated": "2026-11-01T04:00:27.901359+00:00",
+              "url": "https://tinbids.com/auction/259356/",
+              "price": "$106.00",
+              "last_updated": "2026-12-07T17:00:32.671424+00:00",
               "first_seen": "2026-07-13T23:47:58+00:00",
               "year": "",
               "price_history": [
@@ -73520,6 +73497,33 @@
                 {
                   "price": "$100.00",
                   "date": "2026-11-01T04:00:27.901359+00:00"
+                },
+                {
+                  "price": "$106.00",
+                  "date": "2026-12-07T17:00:32.671424+00:00"
+                }
+              ]
+            },
+            {
+              "name": "McClelland Balkan Blue",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/251030/",
+              "price": "$131.00",
+              "last_updated": "2026-11-14T17:00:27.708883+00:00",
+              "first_seen": "2026-08-04T22:27:46+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$92.00",
+                  "date": "2026-08-04T22:27:46+00:00"
+                },
+                {
+                  "price": "$101.00",
+                  "date": "2026-11-07T05:00:24.455605+00:00"
+                },
+                {
+                  "price": "$131.00",
+                  "date": "2026-11-14T17:00:27.708883+00:00"
                 }
               ]
             },
@@ -100302,15 +100306,19 @@
             {
               "name": "Gawith Full Virginia Flake-Burnt Ends \"Caramelized Virginia Flake\" (8 oz sealed box) BIN Available! Extraordinary tobacco caramalized by the heat pressing process!",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/218111/",
-              "price": "$169.61",
-              "last_updated": "2026-08-20T16:00:23.674966+00:00",
+              "url": "https://tinbids.com/auction/258489/",
+              "price": "$193.91",
+              "last_updated": "2026-12-07T17:00:32.671424+00:00",
               "first_seen": "2026-08-20T15:24:24+00:00",
               "year": "",
               "price_history": [
                 {
                   "price": "$169.61",
                   "date": "2026-08-20T15:24:24+00:00"
+                },
+                {
+                  "price": "$193.91",
+                  "date": "2026-12-07T17:00:32.671424+00:00"
                 }
               ]
             },
@@ -110845,7 +110853,7 @@
             {
               "name": "Sutliff-Eastfarthing (Discontinued) Similar to Frog Morton Cellar-No longer in production.",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/251934/",
+              "url": "https://tinbids.com/auction/258556/",
               "price": "$69.96",
               "last_updated": "2026-11-19T17:00:42.099530+00:00",
               "first_seen": "2026-06-30T17:43:45+00:00",
@@ -120825,6 +120833,8 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "McCLELLAND BALKAN BLUE": "mcclelland|balkanblue",
+    "Gawith Full Virginia Flake-Burnt Ends \"Caramelized Virginia Flake\" (8 oz sealed box) BIN Available! Extraordinary tobacco caramalized by the heat pressing process!": "samuelgawith|fullvirginiaflakeburntends",
     "McClelland, Syrian Full Balkan Reserve PCCA (2000). 50 gr sealed tin": "pcca|fullbalkanreserve",
     "Very Nice Sealed 2018 Dunhill My Mixture 965 50g. Tin": "dunhill|mymixtureno965",
     "Cornell & Diehl Palmetto Balkan - 1 Tin BIN $100": "cornelldiehl|palmettobalkan",
@@ -120859,7 +120869,6 @@
     "Midnight Orchard": "cornelldiehl|midnightorchard",
     "Carolina Red Flake": "cornelldiehl|carolinaredflake",
     "Excellent Sealed 2005 RARE Balkan Sobranie Original Smoking Mixture 50g. Pack": "jfgermain|balkansobranie",
-    "McCLELLAND BALKAN BLUE": "mcclelland|balkanblue",
     "Sun Bear": "cornelldiehl|sunbear",
     "Escudo Navy De Luxe 50g Tin (2011)": "stg|escudonavydeluxe",
     "Sutliff Cringle Flake 2020 (No Reserve)": "sutliff|cringleflake",
@@ -121072,7 +121081,6 @@
     "2018 Orlik Dark Strong Kentucky": "orlik|darkstrongkentucky",
     "Metropolitan Tabac No. 536 Blend -WELL AGED-": "natsherman|536",
     "2014 McClellands Blackwoods Flake Tin 100g": "mcclelland|blackwoodsflake",
-    "Gawith Full Virginia Flake-Burnt Ends \"Caramelized Virginia Flake\" (8 oz sealed box) BIN Available! Extraordinary tobacco caramalized by the heat pressing process!": "samuelgawith|fullvirginiaflakeburntends",
     "Esoterica Pembroke 8oz Pipe Tobacco": "esoterica|pembroke",
     "Esoterica Pembroke - 8oz": "esoterica|pembroke",
     "Per Jensen Pipe Force - Episode 4": "sutliff|pipeforceepisodeiv",
