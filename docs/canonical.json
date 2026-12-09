@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T07:38:43.230441+00:00",
+  "generated": "2026-12-09T17:12:31.778938+00:00",
   "stats": {
-    "total_listings": 11484,
+    "total_listings": 11487,
     "excluded_multipacks": 2821,
     "total_tins": 1315,
     "multi_member_tins": 672,
@@ -14890,7 +14890,7 @@
             {
               "name": "Cornell & Diehl Palmetto Balkan - 1 Tin BIN $100",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/258472/",
+              "url": "https://tinbids.com/auction/261426/",
               "price": "$100.00",
               "last_updated": "2026-12-03T17:00:32.294113+00:00",
               "first_seen": "2026-06-28T13:55:26+00:00",
@@ -30104,9 +30104,9 @@
             {
               "name": "Esoterica Dorchester 2oz Tin Released 2025",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/251097/",
-              "price": "$92.00",
-              "last_updated": "2026-11-17T05:00:30.182475+00:00",
+              "url": "https://tinbids.com/auction/259346/",
+              "price": "$92.01",
+              "last_updated": "2026-12-09T17:00:40.801799+00:00",
               "first_seen": "2026-06-29T13:17:53+00:00",
               "year": "2025",
               "price_history": [
@@ -30121,6 +30121,10 @@
                 {
                   "price": "$92.00",
                   "date": "2026-11-17T05:00:30.182475+00:00"
+                },
+                {
+                  "price": "$92.01",
+                  "date": "2026-12-09T17:00:40.801799+00:00"
                 }
               ]
             }
@@ -32037,9 +32041,9 @@
             {
               "name": "Esoterica Margate 2oz Tin Released 2025",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/239047/",
-              "price": "$84.00",
-              "last_updated": "2026-10-14T04:00:26.193734+00:00",
+              "url": "https://tinbids.com/auction/259343/",
+              "price": "$81.00",
+              "last_updated": "2026-12-09T17:00:40.801799+00:00",
               "first_seen": "2026-06-29T13:18:34+00:00",
               "year": "2025",
               "price_history": [
@@ -32058,6 +32062,14 @@
                 {
                   "price": "$84.00",
                   "date": "2026-10-14T04:00:26.193734+00:00"
+                },
+                {
+                  "price": "$77.00",
+                  "date": "2026-12-09T17:00:40.801799+00:00"
+                },
+                {
+                  "price": "$81.00",
+                  "date": "2026-12-09T17:00:40.801799+00:00"
                 }
               ]
             }
@@ -33744,9 +33756,9 @@
             {
               "name": "Esoterica Pembroke 2oz Tin 2025 Release",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/239059/",
-              "price": "$80.00",
-              "last_updated": "2026-10-14T04:00:26.193734+00:00",
+              "url": "https://tinbids.com/auction/259349/",
+              "price": "$87.00",
+              "last_updated": "2026-12-09T17:00:40.801799+00:00",
               "first_seen": "2026-08-19T13:21:45+00:00",
               "year": "2025",
               "price_history": [
@@ -33757,6 +33769,10 @@
                 {
                   "price": "$80.00",
                   "date": "2026-10-14T04:00:26.193734+00:00"
+                },
+                {
+                  "price": "$87.00",
+                  "date": "2026-12-09T17:00:40.801799+00:00"
                 }
               ]
             }
@@ -34078,7 +34094,7 @@
             {
               "name": "Esoterica Pembroke - 1 Tin NR BIN $100",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/248811/",
+              "url": "https://tinbids.com/auction/261415/",
               "price": "$100.00",
               "last_updated": "2026-11-06T17:00:25.974510+00:00",
               "first_seen": "2026-06-25T12:35:31+00:00",
@@ -120849,6 +120865,9 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Esoterica Dorchester 2oz Tin Released 2025": "esoterica|dorchester",
+    "Esoterica Margate 2oz Tin Released 2025": "esoterica|margate",
+    "Esoterica Pembroke 2oz Tin 2025 Release": "esoterica|pembroke",
     "McCLELLAND BALKAN BLUE": "mcclelland|balkanblue",
     "Gawith Full Virginia Flake-Burnt Ends \"Caramelized Virginia Flake\" (8 oz sealed box) BIN Available! Extraordinary tobacco caramalized by the heat pressing process!": "samuelgawith|fullvirginiaflakeburntends",
     "McClelland, Syrian Full Balkan Reserve PCCA (2000). 50 gr sealed tin": "pcca|fullbalkanreserve",
@@ -120867,7 +120886,6 @@
     "Esoterica Penzance": "esoterica|penzance",
     "Sutliff-Eastfarthing (Discontinued) Similar to Frog Morton Cellar-No longer in production.": "sutliff|eastfarthing",
     "McClelland Christmas Cheer": "mcclelland|christmascheer",
-    "Esoterica Dorchester 2oz Tin Released 2025": "esoterica|dorchester",
     "(2020) Rattray’s Old Gowrie 100g Tin": "rattrays|oldgowrie",
     "(2020) Cornell & Diehl Carolina Red Flake (Small Batch)": "cornelldiehl|smallbatchcarolinaredflake",
     "'23 Esoterica Pembroke": "esoterica|pembroke",
@@ -120909,8 +120927,6 @@
     "CAO Flavours 4-Cherrybomb": "cao|cherrybomb",
     "Sutliff 526 Old Professor - ONE POUND": "sutliff|526oldprofessor",
     "Esoterica Tilbury 2oz Tin Released 2025": "esoterica|tilbury",
-    "Esoterica Margate 2oz Tin Released 2025": "esoterica|margate",
-    "Esoterica Pembroke 2oz Tin 2025 Release": "esoterica|pembroke",
     "Esoterica Dunbar 8oz Bag 2025 Release": "esoterica|dunbar",
     "Excellent Sealed 2016 Our Best Blend by Smokers Haven 2oz. Tin": "smokershaven|ourbestblend",
     "Excellent Sealed Sutliff Cringle Flake Holiday Edition 2022 Tobacco Tin": "sutliff|cringleflake",
