@@ -1626,9 +1626,9 @@
     PAGE = 1;   // any filter/search/sort change returns to the first page
     const q = qEl.value.trim().toLowerCase();
     let list = TINS.filter(tinActive);
-    if (q) list = list.filter(t =>
-      t.display_name.toLowerCase().includes(q) ||
-      (t.sizes || []).flatMap(sz => sz.members || []).some(m => (m.name || "").toLowerCase().includes(q)));
+    // Match on the canonical name only, not individual listing titles: a lot
+    // listing that mentions other blends would otherwise drag in unrelated tins.
+    if (q) list = list.filter(t => t.display_name.toLowerCase().includes(q));
     renderSortableTable(list, tinColumns(), showGroupDetail, q
       ? `${list.length} tin${list.length === 1 ? "" : "s"} for "${qEl.value.trim()}"`
       : "");
