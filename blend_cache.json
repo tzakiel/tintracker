@@ -31086,11 +31086,10 @@
     "source": "llm"
   },
   "Crumble Cake": {
-    "brand": "",
-    "blend": "",
+    "brand": "Sutliff",
+    "blend": "Crumble Kake",
     "is_tin": true,
-    "confidence": 0.2,
-    "source": "llm"
+    "confidence": 0.85
   },
   "Dark Birdseye 4 oz.": {
     "brand": "Gawith, Hoggarth & Co.",
@@ -31220,10 +31219,9 @@
   },
   "Paladin": {
     "brand": "Paladin",
-    "blend": "",
+    "blend": "Black Cherry",
     "is_tin": true,
-    "confidence": 0.3,
-    "source": "llm"
+    "confidence": 0.85
   },
   "Peterson Royal Yacht": {
     "brand": "Peterson",
@@ -42627,5 +42625,1295 @@
     "is_tin": true,
     "confidence": 0.88,
     "source": "llm"
+  },
+  "-Half and Half 7 oz tin": {
+    "brand": "Half and Half",
+    "blend": "Half and Half",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "-Mark Twain (Sutliff blend) 1.5 oz pouches:": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "4th Gen Evening Flake 1.5lb Box (": {
+    "brand": "Erik Stokkebye",
+    "blend": "Evening Flake",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "After securing and smoking some samples of this … it ain’t for me. This box is from the May 2026 drop": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Again, I hate to sell this one. After many years of keeping my PAD under control, I went on a little pipe spending spree, to the tune of over": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Aldo Velani Octagon Freehand": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "All 3 pounds:": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Altinay Bamboo Brandy + Fitted Case": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Altinay Brandy w/ Sterling Silver Rim + Box and Sock": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Altinay Smooth Tomato w/ Rusticated Rim + Box and Sock": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "And lastly an interesting one. Plateau rim chubby apple with a darker stem material and some wild grain leading up to a valley in the plateau on the back of the bowl. Kind of like a mini reverse windshield pipe. Kinda in the middle lengthwise of the other two at around 5.25\"": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Balkan Sobranie 1.75oz": {
+    "brand": "J.F. Germain",
+    "blend": "Balkan Sobranie",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Bennie Joe Freehand Nosewarmer Squat Tomato Morta": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Bones Derry": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Bones Gnarly Sandblasted Oom Paul": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Bones Limerick": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Bones Sandblasted Poker": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Bones Stack Poker": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Brebbia Argento Smooth Bent Pot": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Brebbia Latakia Flake No. 9": {
+    "brand": "Brebbia",
+    "blend": "Latakia Flake No. 9",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Bruno Nuttens Heritage H3": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Buy everything in the first/second pictures as a lot for": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "C&D Carolina Red Flake 2oz x2 (": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "C&D Epiphany": {
+    "brand": "Cornell & Diehl",
+    "blend": "Epiphany",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "CBRM & 1 Elieen's Dream for": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Capstan Original Navy Cut Blue (50g)": {
+    "brand": "Mac Baren",
+    "blend": "Capstan Blue",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Cascadia Pipe Co. Vertical Limit": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Castello \"Collection\" Fiammata K 55": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Castello Sea Rock KKK 19": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Castello shape 24F Sea Rock Briar Bent Prince": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Castello “Castello” G Smooth Zulu Dublin": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Comoy’s The Guildhall Smooth Bulldog": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Cornell & Deihl - Carolina Red Flake w/ Perique - 2025 - Have a bunch jarred so letting a tin go - unopened": {
+    "brand": "Cornell & Diehl",
+    "blend": "Carolina Red Flake with Perique",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Cornell & Deihl - Sun Bear Bourbon Cask 2026 - Opened - single bowl smoked": {
+    "brand": "Cornell & Diehl",
+    "blend": "Sun Bear Bourbon Cask",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Cornell & Deihl - Toscano Maestro Puccini - Unopened": {
+    "brand": "Toscano",
+    "blend": "Maestro Puccini",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Cornell & Diehl Midnight Orchard": {
+    "brand": "Cornell & Diehl",
+    "blend": "Midnight Orchard",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Cowboy Coffee 2025 OG blend - 7.3oz": {
+    "brand": "Country Squire",
+    "blend": "Cowboy Coffee",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "DNR x5": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Dagner Pipes Green CWA Devil Anse": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Dan Tobacco Old Ironsides": {
+    "brand": "Dan Tobacco",
+    "blend": "Old Ironsides",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Dan Tobacco Tordenskjold Virginia Slices": {
+    "brand": "Dan Tobacco",
+    "blend": "Tordenskjold Virginia Slices",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Dunhill Bulldog": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Dunhill Early Morning Pipe": {
+    "brand": "Dunhill",
+    "blend": "Early Morning Pipe",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Dunhill Elizabethan Mixture": {
+    "brand": "Dunhill",
+    "blend": "Elizabethan Mixture",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Dunhill My Mixture 965": {
+    "brand": "Dunhill",
+    "blend": "My Mixture No. 965",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Dunhill Nightcap": {
+    "brand": "Dunhill",
+    "blend": "Nightcap",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Dunhill Shell Briar Group 5": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Edit: Black Dot goes around": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Eileen’s Dream & 1 Cult Blood Red Moon": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Eltang Basic Smooth": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Ennerdale flake": {
+    "brand": "Gawith, Hoggarth & Co.",
+    "blend": "Ennerdale Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Esoterica And So To Bed (2 oz)": {
+    "brand": "Esoterica",
+    "blend": "And So To Bed",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Esoterica Dorchester (2 oz)": {
+    "brand": "Esoterica",
+    "blend": "Dorchester",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Finally, I hate to let this one go, but I just don't reach for it anymore.  Another Joe Hinkle, this one was commissioned by me as my first pipe commission, early on when I was looking for a larger pipe.  I have since gravitated to smaller pipes, and this one needs more love.  It's a big, swoopy Danish-style Dublin with magnificent contrast-stained, blasted rings and an absolutely perfect stem.  The rim is smooth showing off the grain, and just a tiny blip of plateau adds interest.  The adornment ring is olive wood.  The narrow, deep bowl is perfect for virginia flake.  Includes a classic Joe Hinkle pipe bag": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Firedance flake": {
+    "brand": "Samuel Gawith",
+    "blend": "Firedance Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "First up, a rusticated Dublin, maybe not quite nosewarmer territory but coming in at 4.5\" it's compact but has a standard size chamber": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Free shipping for": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Fribourg & Treyer Cut Virginia Plug": {
+    "brand": "Fribourg & Treyer",
+    "blend": "Cut Virginia Plug",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease - JackKnife Plug - Unopened": {
+    "brand": "G.L. Pease",
+    "blend": "Jackknife Plug",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease Embarcadero": {
+    "brand": "G.L. Pease",
+    "blend": "Embarcadero",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease Fillmore": {
+    "brand": "G.L. Pease",
+    "blend": "Fillmore",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease Gaslight": {
+    "brand": "G.L. Pease",
+    "blend": "Gaslight",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease Haddo's Delight": {
+    "brand": "G.L. Pease",
+    "blend": "Haddo's Delight",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease JackKnife Plug": {
+    "brand": "G.L. Pease",
+    "blend": "Jackknife Plug",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease Key Largo": {
+    "brand": "G.L. Pease",
+    "blend": "Key Largo",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease Montgomery": {
+    "brand": "G.L. Pease",
+    "blend": "Montgomery",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease Navigator": {
+    "brand": "G.L. Pease",
+    "blend": "Navigator",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease Robusto": {
+    "brand": "G.L. Pease",
+    "blend": "Robusto",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease Sextant": {
+    "brand": "G.L. Pease",
+    "blend": "Sextant",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease Spark Plug": {
+    "brand": "G.L. Pease",
+    "blend": "Spark Plug",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease Telegraph Hill": {
+    "brand": "G.L. Pease",
+    "blend": "Telegraph Hill",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease Temple Bar": {
+    "brand": "G.L. Pease",
+    "blend": "Temple Bar",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease Westminster": {
+    "brand": "G.L. Pease",
+    "blend": "Westminster",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "GH Brown Irish Twist 5.7oz & 5.9oz": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "GL Pease Quiet Night": {
+    "brand": "G.L. Pease",
+    "blend": "Quiet Nights",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Germain Esoterica Pembroke": {
+    "brand": "Esoterica",
+    "blend": "Pembroke",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Germain's 'Bridge Old Brown Flake": {
+    "brand": "J.F. Germain",
+    "blend": "Bridge Old Brown Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Germain's Royal Jersey Cavendish & Virginia": {
+    "brand": "J.F. Germain",
+    "blend": "Royal Jersey Cavendish & Virginia",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Germain's Royal Jersey Dark Cavendish": {
+    "brand": "J.F. Germain",
+    "blend": "Royal Jersey Dark Cavendish",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Germain’s Eighteen Twenty 1.75oz": {
+    "brand": "J.F. Germain",
+    "blend": "Eighteen Twenty",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Germain’s King Charles 1.75oz": {
+    "brand": "J.F. Germain",
+    "blend": "King Charles Mixture",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "HH Pure Va 100g Sleeve": {
+    "brand": "Mac Baren",
+    "blend": "HH Pure Virginia",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "HH Pure Virginia 1lb Box (": {
+    "brand": "Mac Baren",
+    "blend": "HH Pure Virginia",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "HU Haymaker (50g)": {
+    "brand": "HU Tobacco",
+    "blend": "Haymaker",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "HU Moroccan Bazaar (50g)": {
+    "brand": "HU Tobacco",
+    "blend": "Moroccan Bazaar",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Hearth & Home Bright Night": {
+    "brand": "Hearth & Home",
+    "blend": "Bright Night",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Hearth & Home Viprati": {
+    "brand": "Hearth & Home",
+    "blend": "Viprati",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "I also have 1 box of **LEFTOVER** samples for": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "I also have 39 individual pouches of Captain Black White, which I’ll sell for": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "I bought this new from Altinay back in May, original link here, paid over": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "I need to cut down on the physical space my cellar is taking up and cellar-ed pretty deep on Peterson blends so I am offering up four Peterson All-Star Bundles that include 1 tin each of: Nightcap , My Mixture 965 , Early Morning Pipe, Standard Mixture, Elizabethan, and Royal Yacht all for the excellent bro price of": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "I'll do": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "JM Boswell 2025 Swirling Freehand Bridge": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "JWK Acorn": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "JWK Bent egg with brass accent": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "JWK Billiard": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "JWK Dublin with cream accent": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Kaywoodie Billiard, non-stinger": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Ken Byron Ventures Van Gogh": {
+    "brand": "Ken Byron Ventures",
+    "blend": "Van Gogh",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Luigi Viprati \"One Clover\"": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Luigi Viprati Sabbiata Handmade": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Mac B9aren HH Old Dark Fired (50g)": {
+    "brand": "Mac Baren",
+    "blend": "HH Old Dark Fired",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Mac Baren Golden Extra x1": {
+    "brand": "Mac Baren",
+    "blend": "Golden Extra",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Mac Baren Navy Flake 3.5oz (": {
+    "brand": "Mac Baren",
+    "blend": "Navy Flake",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Mac Baren Plumcake": {
+    "brand": "Mac Baren",
+    "blend": "Plumcake",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Maltese Falcon 8oz Tin": {
+    "brand": "G.L. Pease",
+    "blend": "Maltese Falcon",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Match Victorian (8oz) ~": {
+    "brand": "Sutliff",
+    "blend": "Match Victorian",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "McClelland 5100 1oz (": {
+    "brand": "McClelland",
+    "blend": "5100 Red Cake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "McClelland Frog Morton's Cellar": {
+    "brand": "McClelland",
+    "blend": "Frog Morton's Cellar",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland Holiday Spirit": {
+    "brand": "McClelland",
+    "blend": "Holiday Spirit",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Molina Peppino Grey (9mm) ZR Bent Apple": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "G.L. Pease Chelsea Morning": {
+    "brand": "Cornell & Diehl",
+    "blend": "Chelsea Morning",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Mr. Christian's (KBV) Scare O'Matic": {
+    "brand": "Ken Byron Ventures",
+    "blend": "Mr. Christian's Scare-o-matic Licorice Cream",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Orlik Golden Sliced": {
+    "brand": "Orlik",
+    "blend": "Golden Sliced",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Orlik Golden Sliced (50g)": {
+    "brand": "Orlik",
+    "blend": "Golden Sliced",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "PS Luxurey twist flake  2022    22ounces": {
+    "brand": "Peter Stokkebye",
+    "blend": "Luxury Twist Flake",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Per Georg Jensen Signature Series Eccentric": {
+    "brand": "Sutliff",
+    "blend": "Eccentric",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Per Georg Jensen Signature Series Paradoxical": {
+    "brand": "Sutliff",
+    "blend": "Paradoxical",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Reiner Golden Flake (\"R Gold\")": {
+    "brand": "Reiner",
+    "blend": "Long Golden Flake",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Robert McConnell Original Scottish Cake": {
+    "brand": "Robert McConnell",
+    "blend": "Scottish Cake",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Roll Cake 100g": {
+    "brand": "Mac Baren",
+    "blend": "Roll Cake",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "SG Brown #4 6.2oz x1": {
+    "brand": "Samuel Gawith",
+    "blend": "Brown No. 4",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "STG Escudo Navy Deluxe": {
+    "brand": "STG",
+    "blend": "Escudo Navy De Luxe",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Samuel Gawith Balkan Flake": {
+    "brand": "Samuel Gawith",
+    "blend": "Balkan Flake",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Samuel Gawith Cabbie's Mixture (50g)": {
+    "brand": "Samuel Gawith",
+    "blend": "Cabbie's Mixture",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Samuel Gawith Squadron Leader": {
+    "brand": "Samuel Gawith",
+    "blend": "Squadron Leader",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Seattle Pipe Club Plum Pudding": {
+    "brand": "Seattle Pipe Club",
+    "blend": "Plum Pudding",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Solani Blend 633 (50g)": {
+    "brand": "Solani",
+    "blend": "633",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Sutliff 707 x1": {
+    "brand": "Sutliff",
+    "blend": "707S Sweet Virginia",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Sutliff Cringle Flake Holiday Edition 2021 (50g)": {
+    "brand": "Sutliff",
+    "blend": "Cringle Flake Holiday Edition",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Sutliff Cringle Flake Holiday Edition 2023 (50g)": {
+    "brand": "Sutliff",
+    "blend": "Cringle Flake Holiday Edition",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Sutliff Crumble Kake Red Virginia": {
+    "brand": "Sutliff",
+    "blend": "Crumble Kake Red Virginias",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Sutliff Crumble Kake Va Perique": {
+    "brand": "Sutliff",
+    "blend": "Crumble Kake Virginia Perique",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Sutliff Match Balkan Sobranie - 8oz - 2 available @": {
+    "brand": "Sutliff",
+    "blend": "Match Balkan Sobranie",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Sutliff Voodoo Queen - 8oz - 3 available @": {
+    "brand": "Sutliff",
+    "blend": "Voodoo Queen",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Sutliff Voodoo Queen - 8oz - 6 5 4 3 available @": {
+    "brand": "Sutliff",
+    "blend": "Voodoo Queen",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Sutliff Voodoo Queen - 8oz - 6 5 4 available @": {
+    "brand": "Sutliff",
+    "blend": "Voodoo Queen",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "WTS 2015 Penzance, I have 1.4 oz left,": {
+    "brand": "Esoterica",
+    "blend": "Penzance",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Wessex Campaign Dark Flake (50g)": {
+    "brand": "Wessex",
+    "blend": "Brigade Campaign Dark Flake",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Moretti 2022 Straight Grain": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Moretti chimney nose warmer": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "My landed cost was": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Next up is a Joe Hinkle that I've tried to sell before.  It's a beautifully blasted long-shank Dublin with about the best stem/bit work you will find on a pipe.  Stunning blasted grain.  Includes the classic Joe Hinkle pipe bag": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Next up is another Dublin, this time smooth and more standard dimensions at 5.5\"": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Nording Compass": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "One 8oz bag each of Esoterica Pembroke and Esoterica Dorchester,": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Optional": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Otherwise, this is a whole lot of Ser Jacopo for": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Peder Jeppesen 472 IDA GR.3 Smooth Bent Brandy": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Peterson 2017 Christmas Pipe 69 Bent Billiard": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Peterson 606 Donegal Rocky": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Peterson All-Star Bundle | Peterson All-Star Bundle": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Peterson Deluxe System 2s Sandblasted": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Peterson Deluxe System Barley 3s (CP), Charles Peterson Collection": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Peterson Deluxe System PSB 20s": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Peterson Pub Pipe Sandblasted": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Peterson Sherlock Holmes": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Peterson XL315": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Pipe & Cigar rest combo (mahogany with copper rivet)": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Pipe rest (Texas tan with copper rivet & southwest border + cowboy skull)": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Pipe rest (light brown with copper rivet)": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Pipe rest (mahogany with copper rivet)": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Pipe rests with no stamping =": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Pipe rests with stamping =": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Pipes are": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Pipes sorted in descending order of price (from": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Prices do not include the pirate ship price, but if you spend": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Purchased in the Altinok group buy. I think I've smoked it 3 times? I paid": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Radice Autumn 2022": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Radice Rind": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Radice Silk Cut": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Ropp Mid Century Sandblasted 303": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Ropp Mid Century Sandblasted 309 307": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "SOLD: First up is a JL Thompson that I got here on SPEZ a number of years ago.  It was an early pipe of his that he decided to finally finish up and offer up here.  It's small, light, and a great smoker.  The stem is a military mount.  It did not come with a pipe bag but I'll include a random pipe bag for it": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Savinelli 2023 St. Nick 320 KS, lightly smoked": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Savinelli Autograph Sandblasted Bent Dublin (4)": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Selling to verified CONUS members.  Asking": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Ser Jacopo No.1988 S1 Sandblasted Bent Egg": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Ser Jacopo S1 Sandblast": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Sold - And lastly an interesting one. Plateau rim chubby apple with a darker stem material and some wild grain leading up to a valley in the plateau on the back of the bowl. Kind of like a mini reverse windshield pipe. Kinda in the middle lengthwise of the other two at around 5.25\"": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Sold - Next up is another Dublin, this time smooth and more standard dimensions at 5.5\"": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Sold to the possum @georgejones13 - 1963 Dunhill Shell Briar Group 4?": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Southern Roots Cob Pipe": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Stanwell Lovat, made in Denmark": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Sunbear 2026 is": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Sutliff 515 x5": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Take the whole lot for": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "The Bamboo One": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "The Blonde One": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "The French Pipe (Chacom) Shape 12 Sandblasted Black (6mm)": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "The Red One": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "This is handmade by Joe Hinkle.  It's a beautifully blasted long-shank Dublin with about the best stem/bit work you will find on a pipe.  Stunning blasted grain.  Includes the classic Joe Hinkle pipe bag": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Tins for": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Tobacco-prep trays =": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Total Ounces": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Total of 13 pipes sorted in descending order of price (from": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Two Jobeys": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Two Vikings": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Two Wally Franks": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "UPDATE: Putting the 8oz tin for Sale for": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Unknown maker country gent": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Unknown maker stubby with brass casing accent": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Vauen1871 Olaf Smooth (9mm)": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Verified members only,": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "WDC Wellington Wind Cap P-Lip": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Wally Frank Sitter": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Weird, I know, but I've been cleaning out some closets and I found two pairs of brand new, never worn Keen footwear.  Both are men's size 12": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Welp, I make poor life decision, and I am trying to recoup money.  Im asking": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Yoshi's Noob kit 3.0": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "[Sold] Pipe rest (black with brass rivet & Scandinavian border)": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "[Sold] Tobacco tray (black with brass rivets)": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "[Sold]Pipe & Cigar rest combo (mahogany with copper rivet)": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "[Sold]Pipe rest (Texas tan with copper rivet & southwest border + cowboy skull)": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "[Sold]Tobacco tray (mahogany with copper rivets)": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "[gone]Pipe rest (mahogany with copper rivet)": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
   }
 }
