@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-10T19:40:54.289259+00:00",
+  "generated": "2026-12-10T21:01:45.228389+00:00",
   "stats": {
     "total_listings": 11516,
     "excluded_multipacks": 2821,
     "total_tins": 1315,
-    "multi_member_tins": 729,
-    "listings_in_groups": 4218,
-    "cross_source_tins": 574
+    "multi_member_tins": 734,
+    "listings_in_groups": 4265,
+    "cross_source_tins": 580
   },
   "tins": [
     {
@@ -4841,6 +4841,21 @@
           "quantity": "50g",
           "members": [
             {
+              "name": "McClelland’s Butera’s Royal Vintage Golden Cake 50g tin –  First Year 1994 Production",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-buteras-royal-vintage-golden-cake-50g-tin-first-year-1994-production/",
+              "price": "$80.00",
+              "last_updated": "2026-10-17T17:13:45.373780+00:00",
+              "first_seen": "2026-10-17T17:13:45.373780+00:00",
+              "year": "1994",
+              "price_history": [
+                {
+                  "price": "$80.00",
+                  "date": "2026-10-17T17:13:45.373780+00:00"
+                }
+              ]
+            },
+            {
               "name": "McClelland’s Butera’s Royal Vintage Golden Cake 50g tin – Year 2012",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-buteras-royal-vintage-golden-cake-50g-tin-year-2012/",
@@ -4852,6 +4867,21 @@
                 {
                   "price": "$75.00",
                   "date": "2026-06-20T16:28:47.877864+00:00"
+                }
+              ]
+            },
+            {
+              "name": "McClelland’s Butera’s Royal Vintage Golden Cake 50g tin – Year 2017",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-buteras-royal-vintage-golden-cake-50g-tin-year-2017/",
+              "price": "$70.00",
+              "last_updated": "2026-08-29T17:13:41.194929+00:00",
+              "first_seen": "2026-08-29T17:13:41.194929+00:00",
+              "year": "2017",
+              "price_history": [
+                {
+                  "price": "$70.00",
+                  "date": "2026-08-29T17:13:41.194929+00:00"
                 }
               ]
             },
@@ -4894,6 +4924,7 @@
         }
       ],
       "years": [
+        "1994",
         "2012",
         "2017"
       ],
@@ -77210,6 +77241,21 @@
               ]
             },
             {
+              "name": "McClelland’s 221B Series Honeydew 50g tin – First Year 2003 Production",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-221b-series-honeydew-50g-tin-first-year-2003-production-2/",
+              "price": "$70.00",
+              "last_updated": "2026-09-26T17:13:39.192166+00:00",
+              "first_seen": "2026-09-26T17:13:39.192166+00:00",
+              "year": "2003",
+              "price_history": [
+                {
+                  "price": "$70.00",
+                  "date": "2026-09-26T17:13:39.192166+00:00"
+                }
+              ]
+            },
+            {
               "name": "McClelland’s 221B Series Honeydew 50g tins – Years 2015 & 2016",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-221b-series-honeydew-50g-tins-years-2015-2016/",
@@ -77279,6 +77325,7 @@
         }
       ],
       "years": [
+        "2003",
         "2015"
       ],
       "source": "Multiple sources"
@@ -86281,6 +86328,21 @@
           "quantity": "50g",
           "members": [
             {
+              "name": "McClelland’s Grand Oriental Series Black Sea Sokhoum 50g tin – First year 2007 Production",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-grand-oriental-series-black-sea-sokhoum-50g-tin-first-year-2007-production/",
+              "price": "$75.00",
+              "last_updated": "2026-08-22T17:13:37.308857+00:00",
+              "first_seen": "2026-08-22T17:13:37.308857+00:00",
+              "year": "2007",
+              "price_history": [
+                {
+                  "price": "$75.00",
+                  "date": "2026-08-22T17:13:37.308857+00:00"
+                }
+              ]
+            },
+            {
               "name": "McClelland’s Grand Oriental Series Black Sea Sokhoum 50g tin – Year 2008",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-grand-oriental-series-black-sea-sokhoum-50g-tin-year-2008/",
@@ -86356,6 +86418,7 @@
         }
       ],
       "years": [
+        "2007",
         "2008",
         "2011",
         "2013"
@@ -86412,6 +86475,21 @@
                   "date": "2026-07-13T17:28:02+00:00"
                 }
               ]
+            },
+            {
+              "name": "McClelland’s Grand Oriental Series Classic Samsun 50g tin – Year 2016",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-grand-oriental-series-classic-samsun-50g-tin-year-2016/",
+              "price": "$75.00",
+              "last_updated": "2026-10-10T17:13:34.526548+00:00",
+              "first_seen": "2026-10-10T17:13:34.526548+00:00",
+              "year": "2016",
+              "price_history": [
+                {
+                  "price": "$75.00",
+                  "date": "2026-10-10T17:13:34.526548+00:00"
+                }
+              ]
             }
           ],
           "sources": [
@@ -86460,7 +86538,8 @@
       ],
       "years": [
         "2007",
-        "2009"
+        "2009",
+        "2016"
       ],
       "source": "Multiple sources"
     },
@@ -86500,6 +86579,36 @@
         {
           "quantity": "50g",
           "members": [
+            {
+              "name": "McClelland’s Grand Oriental Series Drama Reserve 50g tins – Years 2007 & 2008",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-grand-oriental-series-drama-reserve-50g-tins-years-2007-2008/",
+              "price": "$75.00",
+              "last_updated": "2026-09-12T17:13:35.473848+00:00",
+              "first_seen": "2026-09-12T17:13:35.473848+00:00",
+              "year": "2007",
+              "price_history": [
+                {
+                  "price": "$75.00",
+                  "date": "2026-09-12T17:13:35.473848+00:00"
+                }
+              ]
+            },
+            {
+              "name": "McClelland’s Grand Oriental Series Drama Reserve 50g tin – Year 2008",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-grand-oriental-series-drama-reserve-50g-tin-year-2008/",
+              "price": "$75.00",
+              "last_updated": "2026-09-05T17:14:09.712238+00:00",
+              "first_seen": "2026-09-05T17:14:09.712238+00:00",
+              "year": "2008",
+              "price_history": [
+                {
+                  "price": "$75.00",
+                  "date": "2026-09-05T17:14:09.712238+00:00"
+                }
+              ]
+            },
             {
               "name": "McClelland’s Grand Oriental Series Drama Reserve 50g tins – Year 2008",
               "source": "pipestud.com",
@@ -86557,6 +86666,21 @@
                 {
                   "price": "$75.00",
                   "date": "2026-08-01T17:13:47.061174+00:00"
+                }
+              ]
+            },
+            {
+              "name": "McClelland’s Grand Oriental Series Drama Reserve 50g tin – Year 2015",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-grand-oriental-series-drama-reserve-50g-tin-year-2015/",
+              "price": "$75.00",
+              "last_updated": "2026-10-10T17:13:34.526548+00:00",
+              "first_seen": "2026-10-10T17:13:34.526548+00:00",
+              "year": "2015",
+              "price_history": [
+                {
+                  "price": "$75.00",
+                  "date": "2026-10-10T17:13:34.526548+00:00"
                 }
               ]
             },
@@ -86625,6 +86749,7 @@
         }
       ],
       "years": [
+        "2007",
         "2008",
         "2010",
         "2012",
@@ -86647,6 +86772,21 @@
         {
           "quantity": "50g",
           "members": [
+            {
+              "name": "McClelland’s Grand Oriental Series Katerini Classic 50g tins – First Year 2007 Production",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-grand-oriental-series-katerini-classic-50g-tins-first-year-2007-production/",
+              "price": "$75.00",
+              "last_updated": "2026-09-12T17:13:35.473848+00:00",
+              "first_seen": "2026-09-12T17:13:35.473848+00:00",
+              "year": "2007",
+              "price_history": [
+                {
+                  "price": "$75.00",
+                  "date": "2026-09-12T17:13:35.473848+00:00"
+                }
+              ]
+            },
             {
               "name": "McClelland’s Grand Oriental Series Katerini Classic 50g tin – First Year 2007 Production",
               "source": "pipestud.com",
@@ -86727,6 +86867,21 @@
           "quantity": "50g",
           "members": [
             {
+              "name": "McClelland’s Grand Oriental Series Smyrna No.1 in 50g tins – First Year 2007 Production",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-grand-oriental-series-smyrna-no-1-in-50g-tins-first-year-2007-production/",
+              "price": "$75.00",
+              "last_updated": "2026-09-12T17:13:35.473848+00:00",
+              "first_seen": "2026-09-12T17:13:35.473848+00:00",
+              "year": "2007",
+              "price_history": [
+                {
+                  "price": "$75.00",
+                  "date": "2026-09-12T17:13:35.473848+00:00"
+                }
+              ]
+            },
+            {
               "name": "McClelland’s Grand Oriental Series Smyrna No.1 in a 50g tin – First Year 2007 Production",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-grand-oriental-series-smyrna-no-1-in-a-50g-tin-first-year-2007-production/",
@@ -86738,6 +86893,21 @@
                 {
                   "price": "$75.00",
                   "date": "2026-07-11T17:13:37.793839+00:00"
+                }
+              ]
+            },
+            {
+              "name": "McClelland’s Grand Oriental Series Smyrna No.1 in 50g tins – Year 2011",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-grand-oriental-series-smyrna-no-1-in-50g-tins-year-2011/",
+              "price": "$75.00",
+              "last_updated": "2026-09-19T17:13:30.056012+00:00",
+              "first_seen": "2026-09-19T17:13:30.056012+00:00",
+              "year": "2011",
+              "price_history": [
+                {
+                  "price": "$75.00",
+                  "date": "2026-09-19T17:13:30.056012+00:00"
                 }
               ]
             },
@@ -86820,6 +86990,36 @@
         {
           "quantity": "50g",
           "members": [
+            {
+              "name": "McClelland’s Grand Oriental Series Yenice Agonya 50g tins – First Year 2007 Production (Lot #2)",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-grand-oriental-series-yenice-agonya-50g-tins-first-year-2007-production-lot-2/",
+              "price": "$75.00",
+              "last_updated": "2026-09-19T17:13:30.056012+00:00",
+              "first_seen": "2026-09-19T17:13:30.056012+00:00",
+              "year": "2007",
+              "price_history": [
+                {
+                  "price": "$75.00",
+                  "date": "2026-09-19T17:13:30.056012+00:00"
+                }
+              ]
+            },
+            {
+              "name": "McClelland’s Grand Oriental Series Yenice Agonya 50g tins – First Year 2007 Production",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-grand-oriental-series-yenice-agonya-50g-tins-first-year-2007-production-2/",
+              "price": "$75.00",
+              "last_updated": "2026-08-29T17:13:41.194929+00:00",
+              "first_seen": "2026-08-29T17:13:41.194929+00:00",
+              "year": "2007",
+              "price_history": [
+                {
+                  "price": "$75.00",
+                  "date": "2026-08-29T17:13:41.194929+00:00"
+                }
+              ]
+            },
             {
               "name": "McClelland’s Grand Oriental Series Yenice Agonya 50g tin – First Year 2007 Production",
               "source": "pipestud.com",
@@ -87815,9 +88015,33 @@
       "blend": "No. 2035 Dark Navy Flake",
       "display_name": "McClelland No. 2035 Dark Navy Flake",
       "sources": [
+        "pipestud.com",
         "Speak-Easy.Club"
       ],
       "sizes": [
+        {
+          "quantity": "100g",
+          "members": [
+            {
+              "name": "McClelland’s Official Tinned Version of Bulk Blend 2035 in a 100g tin – Year 2016",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-official-tinned-version-of-bulk-blend-2035-in-a-100g-tin-year-2016/",
+              "price": "$120.00",
+              "last_updated": "2026-10-17T17:13:45.373780+00:00",
+              "first_seen": "2026-10-17T17:13:45.373780+00:00",
+              "year": "2035",
+              "price_history": [
+                {
+                  "price": "$120.00",
+                  "date": "2026-10-17T17:13:45.373780+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "pipestud.com"
+          ]
+        },
         {
           "quantity": "115g",
           "members": [
@@ -87845,7 +88069,7 @@
       "years": [
         "2035"
       ],
-      "source": "Speak-Easy.Club"
+      "source": "Multiple sources"
     },
     {
       "id": "mcclelland|no22maturedvirginia",
@@ -88887,6 +89111,7 @@
       "blend": "Organic Flake",
       "display_name": "McClelland Organic Flake",
       "sources": [
+        "pipestud.com",
         "Speak-Easy.Club"
       ],
       "sizes": [
@@ -88907,15 +89132,33 @@
                   "date": "2026-06-24T02:02:09.029335+00:00"
                 }
               ]
+            },
+            {
+              "name": "McClelland’s Organically Grown Flake 50g tin – Year 2002",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-organically-grown-flake-50g-tin-year-2002-3/",
+              "price": "$145.00",
+              "last_updated": "2026-09-12T17:13:35.473848+00:00",
+              "first_seen": "2026-09-12T17:13:35.473848+00:00",
+              "year": "2002",
+              "price_history": [
+                {
+                  "price": "$145.00",
+                  "date": "2026-09-12T17:13:35.473848+00:00"
+                }
+              ]
             }
           ],
           "sources": [
+            "pipestud.com",
             "Speak-Easy.Club"
           ]
         }
       ],
-      "years": [],
-      "source": "Speak-Easy.Club"
+      "years": [
+        "2002"
+      ],
+      "source": "Multiple sources"
     },
     {
       "id": "mcclelland|orient996",
@@ -89033,6 +89276,7 @@
       "blend": "Oriental Mixture No. 14",
       "display_name": "McClelland Oriental Mixture No. 14",
       "sources": [
+        "pipestud.com",
         "Tinbids Auction (Sold)"
       ],
       "sizes": [
@@ -89081,13 +89325,37 @@
           "sources": [
             "Tinbids Auction (Sold)"
           ]
+        },
+        {
+          "quantity": "100g",
+          "members": [
+            {
+              "name": "McClelland’s No. 14 Oriental Mixture 100g tin – Year 1994",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-no-14-oriental-mixture-100g-tin-year-1994/",
+              "price": "$135.00",
+              "last_updated": "2026-11-28T18:13:32.588253+00:00",
+              "first_seen": "2026-11-28T18:13:32.588253+00:00",
+              "year": "1994",
+              "price_history": [
+                {
+                  "price": "$135.00",
+                  "date": "2026-11-28T18:13:32.588253+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "pipestud.com"
+          ]
         }
       ],
       "years": [
+        "1994",
         "2007",
         "2011"
       ],
-      "source": "Tinbids Auction (Sold)"
+      "source": "Multiple sources"
     },
     {
       "id": "mcclelland|orientalmixtureno8",
@@ -89095,6 +89363,7 @@
       "blend": "Oriental Mixture No. 8",
       "display_name": "McClelland Oriental Mixture No. 8",
       "sources": [
+        "pipestud.com",
         "Tinbids Auction (Sold)"
       ],
       "sizes": [
@@ -89120,12 +89389,36 @@
           "sources": [
             "Tinbids Auction (Sold)"
           ]
+        },
+        {
+          "quantity": "100g",
+          "members": [
+            {
+              "name": "McClelland’s No. 8 Oriental Mixture 100g tins – Year 1992",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-no-8-oriental-mixture-100g-tins-year-1992/",
+              "price": "$140.00",
+              "last_updated": "2026-10-17T17:13:45.373780+00:00",
+              "first_seen": "2026-10-17T17:13:45.373780+00:00",
+              "year": "1992",
+              "price_history": [
+                {
+                  "price": "$140.00",
+                  "date": "2026-10-17T17:13:45.373780+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "pipestud.com"
+          ]
         }
       ],
       "years": [
+        "1992",
         "1999"
       ],
-      "source": "Tinbids Auction (Sold)"
+      "source": "Multiple sources"
     },
     {
       "id": "mcclelland|orientalno12",
@@ -89691,6 +89984,7 @@
       "blend": "Rose of Latakia",
       "display_name": "McClelland Rose of Latakia",
       "sources": [
+        "pipestud.com",
         "Tinbids Auction (Sold)"
       ],
       "sizes": [
@@ -89711,9 +90005,25 @@
                   "date": "2026-06-27T14:45:53+00:00"
                 }
               ]
+            },
+            {
+              "name": "McClelland’s Rose of Syr. Latakia 50g tin – Year 2013",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-rose-of-syr-latakia-50g-tin-year-2013/",
+              "price": "$85.00",
+              "last_updated": "2026-09-12T17:13:35.473848+00:00",
+              "first_seen": "2026-09-12T17:13:35.473848+00:00",
+              "year": "2013",
+              "price_history": [
+                {
+                  "price": "$85.00",
+                  "date": "2026-09-12T17:13:35.473848+00:00"
+                }
+              ]
             }
           ],
           "sources": [
+            "pipestud.com",
             "Tinbids Auction (Sold)"
           ]
         },
@@ -89742,9 +90052,10 @@
         }
       ],
       "years": [
-        "2005"
+        "2005",
+        "2013"
       ],
-      "source": "Tinbids Auction (Sold)"
+      "source": "Multiple sources"
     },
     {
       "id": "mcclelland|royalcajun",
@@ -90666,6 +90977,21 @@
           "quantity": "50g",
           "members": [
             {
+              "name": "McClelland’s Stave-Aged Virginia Ribbon 50g tins – First Year 2012 Production",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-stave-aged-virginia-ribbon-50g-tins-first-year-2012-production/",
+              "price": "$75.00",
+              "last_updated": "2026-10-03T17:13:40.439628+00:00",
+              "first_seen": "2026-10-03T17:13:40.439628+00:00",
+              "year": "2012",
+              "price_history": [
+                {
+                  "price": "$75.00",
+                  "date": "2026-10-03T17:13:40.439628+00:00"
+                }
+              ]
+            },
+            {
               "name": "McClelland’s Stave-Aged Virginia Ribbon 50g tin – First Year 2012 Production",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-stave-aged-virginia-ribbon-50g-tin-first-year-2012-production-2/",
@@ -90812,6 +91138,51 @@
               ]
             },
             {
+              "name": "McClelland’s Syr. Latakia Full Balkan 50g tin – First Year 2004 Production (Dented)",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-syr-latakia-full-balkan-50g-tin-first-year-2004-production-dented/",
+              "price": "$75.00",
+              "last_updated": "2026-11-28T18:13:32.588253+00:00",
+              "first_seen": "2026-11-28T18:13:32.588253+00:00",
+              "year": "2004",
+              "price_history": [
+                {
+                  "price": "$75.00",
+                  "date": "2026-11-28T18:13:32.588253+00:00"
+                }
+              ]
+            },
+            {
+              "name": "McClelland’s Syr. Latakia Full Balkan 50g tins – Years 2004. 2005 & 2008",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-syr-latakia-full-balkan-50g-tins-years-2004-2005-2008/",
+              "price": "$85.00",
+              "last_updated": "2026-11-28T18:13:32.588253+00:00",
+              "first_seen": "2026-11-28T18:13:32.588253+00:00",
+              "year": "2004",
+              "price_history": [
+                {
+                  "price": "$85.00",
+                  "date": "2026-11-28T18:13:32.588253+00:00"
+                }
+              ]
+            },
+            {
+              "name": "McClelland’s Syr. Latakia Full Balkan 50g tins – Year 2004",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-syr-latakia-full-balkan-50g-tins-year-2004/",
+              "price": "$90.00",
+              "last_updated": "2026-11-14T18:13:30.731190+00:00",
+              "first_seen": "2026-11-14T18:13:30.731190+00:00",
+              "year": "2004",
+              "price_history": [
+                {
+                  "price": "$90.00",
+                  "date": "2026-11-14T18:13:30.731190+00:00"
+                }
+              ]
+            },
+            {
               "name": "Very Nice Sealed 2005 McClelland's Syrian Full Balkan 50g. Tin",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/197602/",
@@ -90838,6 +91209,36 @@
                 {
                   "price": "$90.00",
                   "date": "2026-06-27T17:13:32.918058+00:00"
+                }
+              ]
+            },
+            {
+              "name": "McClelland’s Syr. Latakia Full Balkan 50g tins – Years 2013, 2015 & 2016",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-syr-latakia-full-balkan-50g-tins-years-2013-2015-2016/",
+              "price": "$80.00",
+              "last_updated": "2026-11-14T18:13:30.731190+00:00",
+              "first_seen": "2026-11-14T18:13:30.731190+00:00",
+              "year": "2013",
+              "price_history": [
+                {
+                  "price": "$80.00",
+                  "date": "2026-11-14T18:13:30.731190+00:00"
+                }
+              ]
+            },
+            {
+              "name": "McClelland’s Syr. Latakia Full Balkan 50g tins – Year 2013",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-syr-latakia-full-balkan-50g-tins-year-2013/",
+              "price": "$85.00",
+              "last_updated": "2026-11-07T18:13:33.441945+00:00",
+              "first_seen": "2026-11-07T18:13:33.441945+00:00",
+              "year": "2013",
+              "price_history": [
+                {
+                  "price": "$85.00",
+                  "date": "2026-11-07T18:13:33.441945+00:00"
                 }
               ]
             }
@@ -90916,7 +91317,8 @@
       "years": [
         "2004",
         "2005",
-        "2010"
+        "2010",
+        "2013"
       ],
       "source": "Multiple sources"
     },
@@ -91003,6 +91405,21 @@
                 {
                   "price": "$85.00",
                   "date": "2026-11-28T18:13:32.588253+00:00"
+                }
+              ]
+            },
+            {
+              "name": "McClelland’s Syr. Latakia Super Balkan 50g tin -Year 2006",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-syr-latakia-super-balkan-50g-tin-year-2006/",
+              "price": "$90.00",
+              "last_updated": "2026-09-19T17:13:30.056012+00:00",
+              "first_seen": "2026-09-19T17:13:30.056012+00:00",
+              "year": "2006",
+              "price_history": [
+                {
+                  "price": "$90.00",
+                  "date": "2026-09-19T17:13:30.056012+00:00"
                 }
               ]
             },
@@ -92777,12 +93194,28 @@
       "blend": "The Mind Meld Full Latakia",
       "display_name": "Mike & Russ The Mind Meld Full Latakia",
       "sources": [
+        "pipestud.com",
         "Tinbids Auction (Sold)"
       ],
       "sizes": [
         {
           "quantity": "50g",
           "members": [
+            {
+              "name": "McClelland’s The Mind Meld Full Latakia Mixture 50g tins – Year 2017",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-the-mind-meld-full-latakia-mixture-50g-tins-year-2017/",
+              "price": "$60.00",
+              "last_updated": "2026-10-03T17:13:40.439628+00:00",
+              "first_seen": "2026-10-03T17:13:40.439628+00:00",
+              "year": "2017",
+              "price_history": [
+                {
+                  "price": "$60.00",
+                  "date": "2026-10-03T17:13:40.439628+00:00"
+                }
+              ]
+            },
             {
               "name": "2018 Mike and Russ The Mind Meld 50g tin Full Latakia Pipe Tobacco Mixture from 2018",
               "source": "Tinbids Auction (Sold)",
@@ -92800,14 +93233,16 @@
             }
           ],
           "sources": [
+            "pipestud.com",
             "Tinbids Auction (Sold)"
           ]
         }
       ],
       "years": [
+        "2017",
         "2018"
       ],
-      "source": "Tinbids Auction (Sold)"
+      "source": "Multiple sources"
     },
     {
       "id": "mikeruss|themindmeldvirginiaperique",
@@ -94309,9 +94744,25 @@
                   "date": "2026-07-22T16:13:05+00:00"
                 }
               ]
+            },
+            {
+              "name": "Orlik Original Dark Kentucky “Tall Boy” 100g tin – Year 2005",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/orlik-original-dark-kentucky-tall-boy-100g-tin-year-2005/",
+              "price": "$90.00",
+              "last_updated": "2026-08-22T17:13:37.308857+00:00",
+              "first_seen": "2026-08-22T17:13:37.308857+00:00",
+              "year": "2005",
+              "price_history": [
+                {
+                  "price": "$90.00",
+                  "date": "2026-08-22T17:13:37.308857+00:00"
+                }
+              ]
             }
           ],
           "sources": [
+            "pipestud.com",
             "Tinbids Auction (Sold)"
           ]
         },
@@ -94421,6 +94872,7 @@
       ],
       "years": [
         "2004",
+        "2005",
         "2015",
         "2016",
         "2017",
@@ -118131,6 +118583,21 @@
               ]
             },
             {
+              "name": "A&C Petersen’s Bengal Slices 50g tins – Late 1980’s or early 1990’s era (One Tin Per Customer)",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/ac-petersens-bengal-slices-50g-tins-late-1980s-or-early-1990s-era-one-tin-per-customer/",
+              "price": "$275.00",
+              "last_updated": "2026-10-03T17:13:40.439628+00:00",
+              "first_seen": "2026-10-03T17:13:40.439628+00:00",
+              "year": "1980",
+              "price_history": [
+                {
+                  "price": "$275.00",
+                  "date": "2026-10-03T17:13:40.439628+00:00"
+                }
+              ]
+            },
+            {
               "name": "Hearth & Home’s Bengal Slices 50g tin – Year 2016",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/hearth-homes-bengal-slices-50g-tin-year-2016/",
@@ -118195,6 +118662,36 @@
               ]
             },
             {
+              "name": "Hearth & Home’s Bengal Slices 50g tin – Year 2017",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/hearth-homes-bengal-slices-50g-tin-year-2017/",
+              "price": "$50.00",
+              "last_updated": "2026-10-03T17:13:40.439628+00:00",
+              "first_seen": "2026-10-03T17:13:40.439628+00:00",
+              "year": "2017",
+              "price_history": [
+                {
+                  "price": "$50.00",
+                  "date": "2026-10-03T17:13:40.439628+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Hearth & Home Bengal Slices 50g tins – Year 2017",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/hearth-home-bengal-slices-50g-tins-year-2017/",
+              "price": "$40.00",
+              "last_updated": "2026-09-19T17:13:30.056012+00:00",
+              "first_seen": "2026-09-19T17:13:30.056012+00:00",
+              "year": "2017",
+              "price_history": [
+                {
+                  "price": "$40.00",
+                  "date": "2026-09-19T17:13:30.056012+00:00"
+                }
+              ]
+            },
+            {
               "name": "Standard Tobacco Co. Bengal Slices 50g tins – Year 2018",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/standard-tobacco-co-bengal-slices-50g-tins-year-2018/",
@@ -118221,6 +118718,21 @@
                 {
                   "price": "$30.00",
                   "date": "2026-06-30T14:38:16+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Hearth & Home’s Bengal Slices 50g tins – Year 2020",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/hearth-homes-bengal-slices-50g-tins-year-2020/",
+              "price": "$40.00",
+              "last_updated": "2026-11-14T18:13:30.731190+00:00",
+              "first_seen": "2026-11-14T18:13:30.731190+00:00",
+              "year": "2020",
+              "price_history": [
+                {
+                  "price": "$40.00",
+                  "date": "2026-11-14T18:13:30.731190+00:00"
                 }
               ]
             },
@@ -118325,8 +118837,11 @@
         }
       ],
       "years": [
+        "1980",
         "2016",
+        "2017",
         "2018",
+        "2020",
         "2021"
       ],
       "source": "Multiple sources"
@@ -122439,6 +122954,21 @@
           "quantity": "2oz",
           "members": [
             {
+              "name": "Seattle Pipe Club Deception Pass 2oz tins – Years 2015 & 2016",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/seattle-pipe-club-deception-pass-2oz-tins-years-2015-2016/",
+              "price": "$50.00",
+              "last_updated": "2026-11-28T18:13:32.588253+00:00",
+              "first_seen": "2026-11-28T18:13:32.588253+00:00",
+              "year": "2015",
+              "price_history": [
+                {
+                  "price": "$50.00",
+                  "date": "2026-11-28T18:13:32.588253+00:00"
+                }
+              ]
+            },
+            {
               "name": "Seattle Pipe Club Deception Pass 2oz tin – Year 2015",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/seattle-pipe-club-deception-pass-2oz-tin-year-2015/",
@@ -122643,6 +123173,29 @@
       ],
       "sizes": [
         {
+          "quantity": "2oz",
+          "members": [
+            {
+              "name": "Seattle Pipe Club Hogshead 2oz tins – First Year 2022 Production",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/seattle-pipe-club-hogshead-2oz-tins-first-year-2022-production/",
+              "price": "$40.00",
+              "last_updated": "2026-10-10T17:13:34.526548+00:00",
+              "first_seen": "2026-10-10T17:13:34.526548+00:00",
+              "year": "2022",
+              "price_history": [
+                {
+                  "price": "$40.00",
+                  "date": "2026-10-10T17:13:34.526548+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "pipestud.com"
+          ]
+        },
+        {
           "quantity": "4oz",
           "members": [
             {
@@ -122744,10 +123297,34 @@
       "blend": "SPC Mississippi River",
       "display_name": "Sutliff SPC Mississippi River",
       "sources": [
+        "pipestud.com",
         "Tinbids Auction (Sold)",
         "Speak-Easy.Club"
       ],
       "sizes": [
+        {
+          "quantity": "2oz",
+          "members": [
+            {
+              "name": "Seattle Pipe Club Mississippi River 2oz tin – Year 2008",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/seattle-pipe-club-mississippi-river-2oz-tin-year-2008/",
+              "price": "$45.00",
+              "last_updated": "2026-08-29T17:13:41.194929+00:00",
+              "first_seen": "2026-08-29T17:13:41.194929+00:00",
+              "year": "2008",
+              "price_history": [
+                {
+                  "price": "$45.00",
+                  "date": "2026-08-29T17:13:41.194929+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "pipestud.com"
+          ]
+        },
         {
           "quantity": "4oz",
           "members": [
@@ -122895,6 +123472,7 @@
         }
       ],
       "years": [
+        "2008",
         "2016",
         "2018",
         "2019"
@@ -122982,6 +123560,21 @@
                 {
                   "price": "$33.00",
                   "date": "2026-07-01T15:16:52+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Seattle Pipe Club Mississippi River Special Reserve 4oz tin – Year 2018",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/seattle-pipe-club-mississippi-river-special-reserve-4oz-tin-year-2018/",
+              "price": "$50.00",
+              "last_updated": "2026-10-17T17:13:45.373780+00:00",
+              "first_seen": "2026-10-17T17:13:45.373780+00:00",
+              "year": "2018",
+              "price_history": [
+                {
+                  "price": "$50.00",
+                  "date": "2026-10-17T17:13:45.373780+00:00"
                 }
               ]
             },
@@ -123195,6 +123788,21 @@
                   "date": "2026-07-25T17:13:37.916898+00:00"
                 }
               ]
+            },
+            {
+              "name": "Seattle Pipe Club Plum Pudding 2oz tin – Year 2018",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/seattle-pipe-club-plum-pudding-2oz-tin-year-2018/",
+              "price": "$40.00",
+              "last_updated": "2026-10-17T17:13:45.373780+00:00",
+              "first_seen": "2026-10-17T17:13:45.373780+00:00",
+              "year": "2018",
+              "price_history": [
+                {
+                  "price": "$40.00",
+                  "date": "2026-10-17T17:13:45.373780+00:00"
+                }
+              ]
             }
           ],
           "sources": [
@@ -123374,6 +123982,7 @@
       ],
       "years": [
         "2016",
+        "2018",
         "2024"
       ],
       "source": "Multiple sources"
@@ -123404,6 +124013,21 @@
                 {
                   "price": "$35.00",
                   "date": "2026-08-15T17:13:34.289812+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Seattle Pipe Club Plum Pudding Bourbon Barrel Aged 2oz tins – Year 2021",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/seattle-pipe-club-plum-pudding-bourbon-barrel-aged-2oz-tins-year-2021/",
+              "price": "$35.00",
+              "last_updated": "2026-10-10T17:13:34.526548+00:00",
+              "first_seen": "2026-10-10T17:13:34.526548+00:00",
+              "year": "2021",
+              "price_history": [
+                {
+                  "price": "$35.00",
+                  "date": "2026-10-10T17:13:34.526548+00:00"
                 }
               ]
             }
@@ -123563,6 +124187,21 @@
                 {
                   "price": "$50",
                   "date": "2024-12-02T22:21:08+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Seattle Pipe Club Plum Pudding Special Reserve 4oz tins – Year 2017",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/seattle-pipe-club-plum-pudding-special-reserve-4oz-tins-year-2017/",
+              "price": "$50.00",
+              "last_updated": "2026-09-12T17:13:35.473848+00:00",
+              "first_seen": "2026-09-12T17:13:35.473848+00:00",
+              "year": "2017",
+              "price_history": [
+                {
+                  "price": "$50.00",
+                  "date": "2026-09-12T17:13:35.473848+00:00"
                 }
               ]
             },
@@ -123821,6 +124460,21 @@
           "quantity": "2oz",
           "members": [
             {
+              "name": "Seattle Pipe Club Potlatch 2oz tins – First Year 2015 Production",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/seattle-pipe-club-potlatch-2oz-tins-first-year-2015-production/",
+              "price": "$50.00",
+              "last_updated": "2026-11-28T18:13:32.588253+00:00",
+              "first_seen": "2026-11-28T18:13:32.588253+00:00",
+              "year": "2015",
+              "price_history": [
+                {
+                  "price": "$50.00",
+                  "date": "2026-11-28T18:13:32.588253+00:00"
+                }
+              ]
+            },
+            {
               "name": "2015 - SEATTLE PIPE CLUB, POTLATCH 2oz",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/209560/",
@@ -123841,12 +124495,28 @@
             }
           ],
           "sources": [
+            "pipestud.com",
             "Tinbids Auction (Sold)"
           ]
         },
         {
           "quantity": "8oz",
           "members": [
+            {
+              "name": "Seattle Pipe Club Potlatch 8oz tin – First Year 2016 Production",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/seattle-pipe-club-potlatch-8oz-tin-first-year-2016-production/",
+              "price": "$90.00",
+              "last_updated": "2026-09-19T17:13:30.056012+00:00",
+              "first_seen": "2026-09-19T17:13:30.056012+00:00",
+              "year": "2016",
+              "price_history": [
+                {
+                  "price": "$90.00",
+                  "date": "2026-09-19T17:13:30.056012+00:00"
+                }
+              ]
+            },
             {
               "name": "Seattle Pipe Club Potlatch 8oz tins – Year 2016",
               "source": "pipestud.com",
@@ -123988,6 +124658,21 @@
         {
           "quantity": "50g",
           "members": [
+            {
+              "name": "Seattle Pipe Club Seattle Evening 50g tin – First Year 2008 Production",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/seattle-pipe-club-seattle-evening-50g-tin-first-year-2008-production/",
+              "price": "$45.00",
+              "last_updated": "2026-09-26T17:13:39.192166+00:00",
+              "first_seen": "2026-09-26T17:13:39.192166+00:00",
+              "year": "2008",
+              "price_history": [
+                {
+                  "price": "$45.00",
+                  "date": "2026-09-26T17:13:39.192166+00:00"
+                }
+              ]
+            },
             {
               "name": "Seattle Pipe Club’s Seattle Evening 50g tin – Year 2008 & Made by McClelland’s",
               "source": "pipestud.com",
@@ -126498,6 +127183,29 @@
       ],
       "sizes": [
         {
+          "quantity": "25g",
+          "members": [
+            {
+              "name": "Von Eicken’s Black & Gold Traditional Blend 25g tin – 1980’s era",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/von-eickens-black-gold-traditional-blend-25g-tin-1980s-era/",
+              "price": "$45.00",
+              "last_updated": "2026-09-05T17:14:09.712238+00:00",
+              "first_seen": "2026-09-05T17:14:09.712238+00:00",
+              "year": "1980",
+              "price_history": [
+                {
+                  "price": "$45.00",
+                  "date": "2026-09-05T17:14:09.712238+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "pipestud.com"
+          ]
+        },
+        {
           "quantity": "2oz",
           "members": [
             {
@@ -126526,6 +127234,7 @@
         }
       ],
       "years": [
+        "1980",
         "1990"
       ],
       "source": "pipestud.com"
@@ -130493,6 +131202,9 @@
     "McClelland’s Personal Reserve Series Blackwoods Flake 100g tin – Year 2005": "mcclelland|blackwoodsflake",
     "McClelland’s Frog Morton On the Town 50g tin – Year 2017": "mcclelland|frogmortononthetown",
     "McClelland’s Syr. Latakia Super Balkan 50g tin -Year 2004": "mcclelland|syriansuperbalkan",
+    "McClelland’s No. 14 Oriental Mixture 100g tin – Year 1994": "mcclelland|orientalmixtureno14",
+    "McClelland’s Syr. Latakia Full Balkan 50g tin – First Year 2004 Production (Dented)": "mcclelland|syrianfullbalkan",
+    "McClelland’s Syr. Latakia Full Balkan 50g tins – Years 2004. 2005 & 2008": "mcclelland|syrianfullbalkan",
     "McClelland’s Syr. Latakia Orient 996 in 50g tins – Years 2016 & 2017": "mcclelland|orient996",
     "McClelland’s Syr. Latakia Orient 996 in a 50g tin – Year 2009": "mcclelland|orient996",
     "McClelland’s Frog Morton Cellar 100g tins – Year 2016": "mcclelland|frogmortonscellar",
@@ -130521,6 +131233,7 @@
     "Ashton Syr. Latakia Artisan’s Blend 50g tins – Year 2012": "ashton|artisansblend",
     "Murray’s Erinmore Flake 100g tin – Year 2008": "erinmore|flake",
     "Balkan by Brebbia Syr. Latakia 50g tin – Year 2007": "brebbia|balkan",
+    "Seattle Pipe Club Deception Pass 2oz tins – Years 2015 & 2016": "sutliff|spcdeceptionpass",
     "Hearth & Home Fusilier’s Ration 50g tin – Year 2015": "hearthhome|fusiliersration",
     "G.L. Pease Classic Collection Kensington 8oz Mylar Bags – First Year 2002 Production": "glpease|kensington",
     "Hearth & Home White Knight 50g tins – Year 2014": "hearthhome|whiteknight",
@@ -130538,6 +131251,7 @@
     "Dan Tobacco’s Patriot Flake 50g tins – Year 2003": "dantobacco|patriotflake",
     "Theodorus Niemeyer Spinnaker 2oz tin – 1960’s / 1970’s era": "theodorusniemeyer|spinnaker",
     "American Tobacco Co. Half & Half 14oz Key Twist tin – 1950’s / early 1970’s era": "halfandhalf|halfandhalf",
+    "Seattle Pipe Club Potlatch 2oz tins – First Year 2015 Production": "sutliff|spcpotlatch",
     "Davidoff Royalty 50g tins – Years 2013 & 2014": "davidoff|royalty",
     "Mac Baren Golden Extra Ready Rubbed 3-1/2oz tins – Year 2008": "macbaren|goldenextra",
     "McClelland’s Personal Reserve Series Blackwoods Flake 100g tin – Year 2017": "mcclelland|blackwoodsflake",
@@ -130547,7 +131261,10 @@
     "McClelland’s Original Frog Morton 50g tins – Year 2017": "mcclelland|frogmorton",
     "Lane Limited’s Original Medal of Honor 2oz tin – 1990’s era": "lanelimited|medalofhonor",
     "McClelland’s Frog Morton Cellar 100g tins – Years 2013 & 2015": "mcclelland|frogmortonscellar",
+    "McClelland’s Syr. Latakia Full Balkan 50g tins – Year 2004": "mcclelland|syrianfullbalkan",
+    "McClelland’s Syr. Latakia Full Balkan 50g tins – Years 2013, 2015 & 2016": "mcclelland|syrianfullbalkan",
     "Mac Baren’s HH Vintage Syr. Latakia One-Pound Vacuum Sealed Bags – Year 2015": "macbaren|hhvintagesyrian",
+    "Hearth & Home’s Bengal Slices 50g tins – Year 2020": "sutliff|bengalslices",
     "Orlik Golden Sliced 100g tins – Year 2009": "orlik|goldensliced",
     "Dan Tobacco’s Hamborger Veermaster Virginia Flake 50g tins – Year 2010": "dantobacco|hamborgerveermaster",
     "Mac Baren’s Navy Flake 100g tins – Year 2007": "macbaren|navyflake",
@@ -130610,6 +131327,7 @@
     "McClelland’s Frog Morton Cellar 100g tins – Years 2013, 2015 & 2016": "mcclelland|frogmortonscellar",
     "McClelland’s Original Frog Morton 100g tins – Year 2012": "mcclelland|frogmorton",
     "Germain’s Eighteen Twenty Smoking Mixture 50g tin – Year 2009": "jfgermain|eighteentwenty",
+    "McClelland’s Syr. Latakia Full Balkan 50g tins – Year 2013": "mcclelland|syrianfullbalkan",
     "Mac Baren HH Vintage Syr. Latakia 3-1/2oz tins – Year 2014": "macbaren|hhvintagesyrian",
     "Cornell & Diehl’s Briar Fox 16oz Brick – Year 2011": "cornelldiehl|briarfox",
     "McClelland’s No. 27 Matured Virginia 4oz tin – Year 1978 – Made in McClelland’s 2nd Year of Existence!": "mcclelland|no27maturedvirginia",
@@ -130671,6 +131389,7 @@
     "McClelland’s No. 27 Matured Virginia 100g tin – Years 1999 & 2001": "mcclelland|no27maturedvirginia",
     "McClelland’s Navy Cavendish Mature Virginia 100g tins – Year 2001": "mcclelland|navycavendish",
     "McClelland’s Navy Cavendish Mature Virginia 100g tin – Year 1997": "mcclelland|navycavendish",
+    "McClelland’s Butera’s Royal Vintage Golden Cake 50g tin –  First Year 1994 Production": "butera|goldencake",
     "McClelland’s 221B Series Arcadia 50g tins – Years 2000 & 2001": "mcclelland|arcadia",
     "McClelland’s Christmas Cheer 100g tin – Year 2001": "mcclelland|christmascheer",
     "McClelland’s Ashton Black Parrot 100g tins- Year 1995": "ashton|blackparrot",
@@ -130682,6 +131401,8 @@
     "Stokkebye’s 4th Generation Blend 1931 in a 100g tin – Year 2020": "erikstokkebye|4thgeneration1931",
     "Mac Baren’s HH Balkan Blend 50g tin – Year 2018": "macbaren|hhbalkanblend",
     "Sutliff Cringle Flake Holiday Edition 2oz tin – Year 2020": "sutliff|cringleflakeholidayedition",
+    "Seattle Pipe Club Plum Pudding 2oz tin – Year 2018": "sutliff|spcplumpudding",
+    "Seattle Pipe Club Mississippi River Special Reserve 4oz tin – Year 2018": "sutliff|spcmississippiriverspecialreserve",
     "Sutlifff Red Virginia 515 RC-1 in a Factory Sealed One Pound bag – Year 2018": "sutliff|515rc1",
     "Dunhill Nightcap 50g tins – Year 2013": "dunhill|nightcap",
     "Rattray’s Highland Targe 4oz tins – Year 1999 Russell Import era": "rattrays|highlandtarge",
@@ -130697,8 +131418,10 @@
     "A&C Petersen Caledonian Milange No. 421 in a 50g tin – 1980’s era": "acpetersen|caledonianmelangeno421",
     "A&C Petersen Caledonian Milange No. 421 in a 50g tin – 1990’s era": "acpetersen|caledonianmelangeno421",
     "Robert McConnell’s Original Scottish Blend 50g tins – 1980s era & Made by Robert McConnell’s in England": "robertmcconnell|scottishblend",
+    "McClelland’s Official Tinned Version of Bulk Blend 2035 in a 100g tin – Year 2016": "mcclelland|no2035darknavyflake",
     "McClelland’s Dominican Glory 100g tins – Years 1991 & 1993": "mcclelland|dominicanglory",
     "McClelland’s Virginia Woods 100g tins – Years 1997 & 1999": "mcclelland|virginiawoods",
+    "McClelland’s No. 8 Oriental Mixture 100g tins – Year 1992": "mcclelland|orientalmixtureno8",
     "Van Rossem’s Troost Aromatic Cavendish 4oz tin- 1960’s era": "troost|aromaticcavendish",
     "Mac Baren Syr. Latakia Solent Mixture 3-1/2oz tin – Year 2005": "macbaren|solentmixture",
     "Davidoff Flake Medallions 50g tins – Year 2013": "davidoff|flakemedallions",
@@ -130720,15 +131443,19 @@
     "Mac Baren’s HH Burley Flake 50g tins – Year 2024": "macbaren|hhburleyflake",
     "Capstan Gold Navy Flake 50g tin – Year 2018": "macbaren|capstangoldflake",
     "Sutliff Cringle Flake Holiday Edition 50g tin – Year 2024": "sutliff|cringleflakeholidayedition",
+    "Seattle Pipe Club Hogshead 2oz tins – First Year 2022 Production": "sutliff|spchogshead",
     "Sutliff Cringle Flake Holiday Edition 2oz tin – Year 2023": "sutliff|cringleflakeholidayedition",
     "Mac Baren’s Plum Cake 7oz tin – 1970’s early 1980’s Fireside Industries Import era": "macbaren|plumcake",
     "Mac Baren’s Golden Extra 7oz tins – 1970’s early 1980’s Fireside Industries Import era": "macbaren|goldenextra",
     "Mac Baren Limited Edition Latakia Rolls 3-1/2oz tin – Year 2020 (Lot #2)": "macbaren|latakiarolls",
     "Mac Baren’s Limited Edition Royal Twist De Luxe Roll Cake 100g tin – Year 2023 (Lot #2)": "macbaren|royaltwist",
     "Sutliff Cringle Flake Holiday Edition 50g tins – Year 2021": "sutliff|cringleflakeholidayedition",
+    "Seattle Pipe Club Plum Pudding Bourbon Barrel Aged 2oz tins – Year 2021": "sutliff|spcplumpuddingbourbonbarrelaged",
     "Stokkebye’s Balkan Sasieni 200g tin – No Less Than 24-years old": "stg|balkansasieni",
     "McClelland’s Beacon 50g tins – Year 2017": "mcclelland|beacon",
+    "McClelland’s Grand Oriental Series Drama Reserve 50g tin – Year 2015": "mcclelland|grandorientalsdramareserve",
     "McClelland’s Scottish Woods 50g tins – Year 2017": "mcclelland|scottishwoods",
+    "McClelland’s Grand Oriental Series Classic Samsun 50g tin – Year 2016": "mcclelland|grandorientalsclassicsamsun",
     "Dunhill Early Morning Pipe 50g tins – Year 2017": "dunhill|earlymorningpipe",
     "Dunhill My Mixture 965 in 50g tins – Year 2017": "dunhill|mymixtureno965",
     "Charatan Black Aromatic – Year 2020 (Copy)": "charatans|originalblackaromatic",
@@ -130763,8 +131490,10 @@
     "McClelland’s No. 24 Matured Virginia 100g tins – Year 1995": "mcclelland|no24maturedvirginia",
     "McClelland’s No. 25 Matured Virginia 100g tins – Years 2000, 2003 & 2006": "mcclelland|no25maturedvirginia",
     "McClelland’s Christmas Cheer 100g tin – Year 2003": "mcclelland|christmascheer",
+    "Hearth & Home’s Bengal Slices 50g tin – Year 2017": "sutliff|bengalslices",
     "Lane Limited’s “Edgeworth” Ready-Rubbed 14oz tin – Year 2019": "lanelimited|edgeworthreadyrubbed",
     "Hearth & Home Magnum Opus 50g tins – Year 2017": "hearthhome|magnumopus",
+    "McClelland’s The Mind Meld Full Latakia Mixture 50g tins – Year 2017": "mikeruss|themindmeldfulllatakia",
     "Bell’s Three Nuns 50g tin – Year 2013 – First Year Mac Baren’s Production": "macbaren|threenuns",
     "Mac Baren’s HH Bold Kentucky 50g tin – Year 2018": "macbaren|hhboldkentucky",
     "Mac Baren’s Limited Edition HH Old Dark Fired Plug Cut 100g tin – Year 2019": "macbaren|hholddarkfiredplugcut",
@@ -130797,6 +131526,7 @@
     "Dan Tobacco’s Bill Bailey’s Balkan Blend – Year 2005": "dantobacco|billbaileysbalkanblend",
     "Fribourg & Treyer Vintage 50g tin – Year 2014": "fribourgtreyer|vintageflake",
     "Germain’s Balkan Sobranie 50g tins – Year 2021 (One Tin Per Customer)": "jfgermain|balkansobranie",
+    "McClelland’s Stave-Aged Virginia Ribbon 50g tins – First Year 2012 Production": "mcclelland|staveagedvirginia",
     "McClelland’s Frog Morton Cellar 50g tins – First Year 2012 Production": "mcclelland|frogmortonscellar",
     "Samuel Gawith Chocolate Flake 50g tin – Year 2008": "samuelgawith|chocolateflake",
     "Cornell & Diehl Small Batch Sansepolcro 2oz tins – Year 2020": "cornelldiehl|smallbatchsansepolcro",
@@ -130810,6 +131540,7 @@
     "G.L. Pease JackKnife Plug – First Year 2010 Production": "glpease|jackknifeplug",
     "Mac Baren’s HH Old Dark Fired 100g tins – Year 2023": "macbaren|hholddarkfired",
     "Dunhill Murray’s era Standard Mixture Mild 50g tins – Year 1993": "dunhill|standardmixturemild",
+    "A&C Petersen’s Bengal Slices 50g tins – Late 1980’s or early 1990’s era (One Tin Per Customer)": "sutliff|bengalslices",
     "McClelland’s Christmas Cheer 100g tins – Year 2000": "mcclelland|christmascheer",
     "Fribourg & Treyer Cut Blended Plug 50g tin – Year 2018": "fribourgtreyer|cutblendedplug",
     "Robert McConnell’s Black & Gold 50g tins – 1980’s era": "robertmcconnell|blackgold",
@@ -130838,6 +131569,7 @@
     "Mac Baren HH Vintage Syr. Latakia 3.5oz tins- Year 2015": "macbaren|hhvintagesyrian",
     "Solani No 779 Syr. Latakia English Luxury Mixture 50g tin – Years 2007": "solani|779",
     "Reiner’s Long Golden Flake 100g tins – Year 2012": "reiner|longgoldenflake",
+    "McClelland’s 221B Series Honeydew 50g tin – First Year 2003 Production": "mcclelland|221bhoneydew",
     "Samuel Gawith St. James Flake 250g box – Year 2019": "samuelgawith|stjamesflake",
     "Samuel Gawith Brown Sugar Flake 50g tins – Year 2023": "samuelgawith|brownsugarflake",
     "Germain’s King Charles Smoking Mixture 50g tin – Year 2022": "jfgermain|kingcharlesmixture",
@@ -130853,6 +131585,7 @@
     "McClelland’s Christmas Cheer 100g tins – Year 2001": "mcclelland|christmascheer",
     "Dunhill Ready Rubbed 50g tin – Year 2017": "dunhill|readyrubbed",
     "Low Country Pipe & Cigar Waccamaw 2oz tin – Year 2008": "lowcountry|waccamaw",
+    "Seattle Pipe Club Seattle Evening 50g tin – First Year 2008 Production": "sutliff|spcseattleevening",
     "Robert McConnell’s Original Oriental 50g tin – Year 1995": "robertmcconnell|originaloriental",
     "Cornell & Diehl Manhattan Afternoon 2oz tin – Year 2007": "cornelldiehl|manhattanafternoon",
     "Robert Lewis Wingfield Mixture 50g tin – Late 1990’s era & Made by Kopp": "robertlewis|wingfieldmixture",
@@ -130886,21 +131619,25 @@
     "Samuel Gawith Brown Sugar Flake 50g tin – Year 2016": "samuelgawith|brownsugarflake",
     "Gawith Hoggarth Louisiana Flake Factory Vacuum Sealed 500g box – Years 2014 & 2016": "gawithhoggarthco|laflake",
     "Gawith Hoggarth Glengarry Flake Factory Vacuum Sealed 500g box – Year 2016": "gawithhoggarthco|glengarryflake",
+    "McClelland’s Grand Oriental Series Smyrna No.1 in 50g tins – Year 2011": "mcclelland|grandorientalssmyrnano1",
     "McClelland’s 3 Oaks Syr. Latakia 50g tins – Years 2010 & 2011": "mcclelland|3oakssyrian",
     "McClelland’s Original Frog Morton 100g tins – Years 2011 & 2012": "mcclelland|frogmorton",
     "McClelland’s No. 25 Matured Virginia 100g tins – Year 1998": "mcclelland|no25maturedvirginia",
     "Edgeworth Sliced 100g tin – Late 1990’s": "edgeworth|sliced",
     "McCranie’s Original 1983 Crop Red Ribbon 50g tin – Year 1998 Production  & Made by McClelland’s": "mccranies|redribbon",
+    "McClelland’s Syr. Latakia Super Balkan 50g tin -Year 2006": "mcclelland|syriansuperbalkan",
     "McClelland’s Christmas Cheer 100g tins – Year 1999": "mcclelland|christmascheer",
     "McCranie’s 1996 Crop Red Flake 50g tin – Tinned in Year 2003 and Made by McClelland’s": "mccranies|redflake",
     "Mac Baren’s HH Pure Virginia 50g tin – First Year 2020 Production": "macbaren|hhpurevirginia",
     "Mac Baren’s HH Old Dark Fired 100g tins – First Year 2012 Production (Lot #2)": "macbaren|hholddarkfired",
     "Mac Baren’s Navy Flake 100g tin – Year 2020": "macbaren|navyflake",
     "Mac Baren’s HH Burley Flake 50g tin – Year 2020": "macbaren|hhburleyflake",
+    "Hearth & Home Bengal Slices 50g tins – Year 2017": "sutliff|bengalslices",
     "Germain’s Special Latakia Flake 50g tins – Year 2020": "jfgermain|speciallatakiaflake",
     "Fribourg & Treyer Vintage 50g tin – Year 2004": "fribourgtreyer|vintageflake",
     "Mac Baren HH Vintage Syr. Latakia 3.5oz tin- Year 2011": "macbaren|hhvintagesyrian",
     "McClelland’s Butera’s Royal Vintage Dark Stoved 50g tins – Year 2010": "butera|royalvintagedarkstoved",
+    "McClelland’s Grand Oriental Series Yenice Agonya 50g tins – First Year 2007 Production (Lot #2)": "mcclelland|grandorientalsyeniceagonya",
     "McCranie’s 2008 Crop Red Ribbon 50g tin – Tinned in Year 2012 & Made by McClelland’s": "mccranies|redribbon",
     "Ashton Syr. Latakia Celebrated Sovereign 50g tin – Year 1998": "ashton|celebratedsovereign",
     "Ashton Type 3 in a 50g tin – 1990’s era & Made by Orlik in Denmark": "ashton|type3",
@@ -130911,6 +131648,7 @@
     "Savinelli English Mixture 50g tin – 1990’s era": "savinelli|englishmixture",
     "Ashton Type 1 in a 50g tin – 1980s era & Made in England by Robert McConnell": "ashton|type1",
     "Charles Fairmorn’s Lancers Slices 500g Factory Sealed bag – Year 2019": "charlesfairmorn|lancersslices",
+    "Seattle Pipe Club Potlatch 8oz tin – First Year 2016 Production": "sutliff|spcpotlatch",
     "Samuel Gawith Black Forest 50g tin W/ Dent- Year 2016": "samuelgawith|blackforest",
     "Elephant & Castle New World 50g tin – 1980’s era and Made by McConnell’s in England": "elephantcastle|newworld",
     "McClelland’s Stave-Aged Virginia Ribbon 50g tin – Year 2013": "mcclelland|staveagedvirginia",
@@ -130925,6 +131663,10 @@
     "McClelland’s Legends 50g tin – Year 2011": "mcclelland|legends",
     "McClelland’s Royal Cajun Ebony 50g tin – Year 2013": "mcclelland|royalcajunebony",
     "McClelland’s Virginia Woods 50g tin – Year 2015": "mcclelland|virginiawoods",
+    "McClelland’s Rose of Syr. Latakia 50g tin – Year 2013": "mcclelland|roseoflatakia",
+    "McClelland’s Grand Oriental Series Smyrna No.1 in 50g tins – First Year 2007 Production": "mcclelland|grandorientalssmyrnano1",
+    "McClelland’s Grand Oriental Series Drama Reserve 50g tins – Years 2007 & 2008": "mcclelland|grandorientalsdramareserve",
+    "McClelland’s Grand Oriental Series Katerini Classic 50g tins – First Year 2007 Production": "mcclelland|grandorientalskateriniclassic",
     "McClelland’s Personal Reserve Series Blackwoods Flake 50g tins – Years 2014, 2015 & 2016": "mcclelland|blackwoodsflake",
     "McClelland’s Personal Reserve Series British Woods 50g tin – Year 2005": "mcclelland|britishwoods",
     "McClelland’s Personal Reserve Series Blackwoods Flake 100g tin W/ Dent – Year 2015": "mcclelland|blackwoodsflake",
@@ -130949,6 +131691,7 @@
     "Wessex Fragrant Virginia 50g tin – Year 2017": "wessex|fragrantvirginia",
     "Hearth & Home Fusilier’s Ration 50g tin – Year 2016": "hearthhome|fusiliersration",
     "Davidoff Royalty 50g tin – Year 2014": "davidoff|royalty",
+    "Seattle Pipe Club Plum Pudding Special Reserve 4oz tins – Year 2017": "sutliff|spcplumpuddingspecialreserve",
     "Mac Baren’s HH Vintage Syr. Latakia One-Pound Vacuum Sealed Bag – Year 2010": "macbaren|hhvintagesyrian",
     "Mac Baren’s HH Mature Virginia 3-1/2oz tins – Years 2009 & 2012": "macbaren|hhmaturevirginia",
     "Dunhill Murray’s era Three Year Matured 50g tin – Year 2005": "dunhill|threeyearsmaturedvirginia",
@@ -130978,6 +131721,7 @@
     "McClelland’s Christmas Cheer 100g tin – Year 2005": "mcclelland|christmascheer",
     "McClelland’s Personal Reserve Series Blackwoods Flake 100g tins – Years 2015 & 2016": "mcclelland|blackwoodsflake",
     "McClelland’s No. 24 Matured Virginia 100g tin – Year 2016": "mcclelland|no24maturedvirginia",
+    "McClelland’s Organically Grown Flake 50g tin – Year 2002": "mcclelland|organicflake",
     "McClelland’s No. 24 Matured Virginia 100g tins – Years 2010 & 2011": "mcclelland|no24maturedvirginia",
     "Capstan Blue Navy Cut Flake 50g tin – Year 2014 Mac Baren’s Production": "macbaren|capstanblue",
     "Mac Baren’s HH Old Dark Fired 50g tin – Year 2016": "macbaren|hholddarkfired",
@@ -131000,9 +131744,11 @@
     "Orlik Golden Sliced 50g tins – Years 2014 & 2015": "orlik|goldensliced",
     "Peterson’s Irish Flake 50g tins – Year 2015": "peterson|irishflake",
     "Solani No 633 Virginia Flake W/ Perique 50g tins – Year 2016 (Lot #2)": "solani|633",
+    "Von Eicken’s Black & Gold Traditional Blend 25g tin – 1980’s era": "voneicken|blackgoldmixture",
     "McClelland’s Boston 1776 in 50g tins – Year 2010": "mcclelland|boston1776",
     "McClelland’s 221B Series Black Shag 50g tins – Year 2009": "mcclelland|blackshag",
     "McClelland’s Royal Cajun Ebony 50g tin – First Year 2006 Production": "mcclelland|royalcajunebony",
+    "McClelland’s Grand Oriental Series Drama Reserve 50g tin – Year 2008": "mcclelland|grandorientalsdramareserve",
     "McClelland’s CPCC Rich Virginia Ribbon 50g tins – Year 2008": "mcclelland|cpccrichvirginiaribbon",
     "McClelland’s CPCC Rich Virginia Ribbon 50g tins – Year 2012": "mcclelland|cpccrichvirginiaribbon",
     "McClelland’s Personal Reserve Series Blackwoods Flake 100g tin – Year 2011": "mcclelland|blackwoodsflake",
@@ -131031,17 +131777,20 @@
     "Samuel Gawith 1792 Flake 50g tin – Year 2015": "samuelgawith|1792flake",
     "McClelland’s Balkan Beauty 50g tin – Year 2016": "mcclelland|balkanbeauty",
     "McClelland’s 3 Oaks Syr. Latakia 50g tins – Year 2011": "mcclelland|3oakssyrian",
+    "McClelland’s Grand Oriental Series Yenice Agonya 50g tins – First Year 2007 Production": "mcclelland|grandorientalsyeniceagonya",
     "Cornell & Diehl Kajun Kake Virginia / Perique 8oz tin – Year 2016": "cornelldiehl|kajunkake",
     "Samuel Gawith Full Virginia Flake 50g tin – Year 2010": "samuelgawith|fullvirginiaflake",
     "Balkan by Brebbia Syr. Latakia 50g tin – Year 2013 or 2014 – Made by Dan Tobacco": "brebbia|balkan",
     "Samuel Gawith St. James Flake 50g tins – Year 2011": "samuelgawith|stjamesflake",
     "Peterson’s Irish Flake 50g tin – Made between 2006 & 2011": "peterson|irishflake",
+    "Seattle Pipe Club Mississippi River 2oz tin – Year 2008": "sutliff|spcmississippiriver",
     "G.L. Pease Kensington Classic Collection 2oz tin – Year 2003": "glpease|kensington",
     "Dan Tobacco’s Syr. Latakia Bill Bailey’s Balkan Blend – Year 2006": "dantobacco|billbaileysbalkanblend",
     "Hearth & Home White Knight 50g tin – Year 2014": "hearthhome|whiteknight",
     "Dunhill BB 1938 (Baby’s Bottom) 50g tin – Year 2016": "dunhill|babysbottom",
     "Dunhill Painted Label My Mixture 965 in a 50g tin – Year 2006": "dunhill|mymixtureno965",
     "Stokkebye’s Balkan Sasieni 50g tin – Year 2009": "stg|balkansasieni",
+    "McClelland’s Butera’s Royal Vintage Golden Cake 50g tin – Year 2017": "butera|goldencake",
     "McCranie’s 2008 Crop Red Flake 50g tin – Year 2012 Production & Made by McClelland’s": "mccranies|redflake",
     "McCranie’s Somerled 50g tin – Year 2017 & Made by McClelland’s": "mccranies|somerled",
     "McClelland’s Butera’s Royal Vintage Dark Stoved 50g tin – Year 2017": "butera|royalvintagedarkstoved",
@@ -131096,10 +131845,12 @@
     "Theodorus Niemeyer Flying Dutchman 2oz tin – 1960’s – 1970’s era": "theodorusniemeyer|flyingdutchman",
     "Robert McConnell’s Original Rich Dark Virginia 50g tin – 1980’s era & Made by MConnell’s in England": "robertmcconnell|richdarkva",
     "McClelland’s Deep Hollow 100g tin – Year 2000": "mcclelland|deephollow",
+    "McClelland’s Grand Oriental Series Black Sea Sokhoum 50g tin – First year 2007 Production": "mcclelland|grandorientalsblackseasokhoum",
     "McClelland’s Personal Reserve Series Dark Star 50g tin – Year 2009": "mcclelland|darkstar",
     "McClelland’s Frog Morton On the Bayou 50g tin – Year 2003": "mcclelland|frogmortononthebayou",
     "McClelland’s Butera’s Royal Vintage Latakia No.2 in a 50g tin – Year 1998": "butera|royalvintagelatakiano2",
     "Mac Baren HH Vintage Syr. Latakia 3-1/2oz tin – Year 2008": "macbaren|hhvintagesyrian",
+    "Orlik Original Dark Kentucky “Tall Boy” 100g tin – Year 2005": "orlik|darkstrongkentucky",
     "Mac Baren Navy Flake 50g tin – Year 2007": "macbaren|navyflake",
     "Davidoff Red Mixture 50g tin – Year 2006 & Made by Orlik": "davidoff|redmixture",
     "Murray’s Original Erinmore Mixture 50g tin – Year 2002": "murrays|erinmoremixture",
