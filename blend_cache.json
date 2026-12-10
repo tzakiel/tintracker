@@ -36938,10 +36938,10 @@
     "source": "llm"
   },
   "Wessex Gold Standard 50g tins – Year 2015 (Copy)": {
-    "brand": "",
-    "blend": "",
+    "brand": "Wessex",
+    "blend": "Gold Standard",
     "is_tin": true,
-    "confidence": 0.2,
+    "confidence": 0.88,
     "source": "llm"
   },
   "Wessex Red Virginia Flake 50g tin – Year 2012": {
@@ -42407,6 +42407,223 @@
   "Robert McConnell’s The Peddler’s Pipe 2oz tin – Made in the 1960’s to the Mid 1970’S": {
     "brand": "Robert McConnell",
     "blend": "The Peddler's Pipe",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Skandinavik Ultra Light 100g tin – 1980’s era": {
+    "brand": "Skandinavik",
+    "blend": "Ultra Light",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Sobranie of London Balkan Sobranie Original Smoking Mixture 2oz tin – Year 1954": {
+    "brand": "Sobranie of London",
+    "blend": "Balkan Sobranie Original Smoking Mixture",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Solani Syr. Latakia No 763 50g tin – Year 2009": {
+    "brand": "Solani",
+    "blend": "763",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Stokkebye’s 4th Generation 1882 in a 50g tin – Year 2018": {
+    "brand": "Erik Stokkebye",
+    "blend": "4th Generation 1882",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Sutliff Limited Edition Crumble Kake #3 in 50g tins – Year 2022": {
+    "brand": "Sutliff",
+    "blend": "Crumble Kake #3",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Sutliff Limited Edition States of Virginia 50g tin – Year 2023": {
+    "brand": "Sutliff",
+    "blend": "States of Virginia",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Sutliff Villiger 1888 After Dinner Virginia/Perique 50g tins – Year 2011": {
+    "brand": "Villiger",
+    "blend": "1888 After Dinner",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Sutliff Villiger 1888 Late Night 50g tins – Year 2011": {
+    "brand": "Villiger",
+    "blend": "1888 Late Night",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Sutliff’s Villiger 1888 Late Night 50g tin – Year 2011": {
+    "brand": "Villiger",
+    "blend": "1888 Late Night",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Tavern Tobacco Company’s Rose of Zanzibar 50g tin – Year 2003 & Made by Samuel Gawith": {
+    "brand": "Tavern Tobacco Company",
+    "blend": "Rose of Zanzibar",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Teddy Aromatic 3-1/2oz tin – Age Unknown & Made in Denmark": {
+    "brand": "Teddy",
+    "blend": "Aromatic",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "The Bufflehead Shop King Eider 8oz tin – Year 2003": {
+    "brand": "Bufflehead",
+    "blend": "King Eider",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "The Bufflehead Shop Tinned Gawith Hoggarth Brown Flake 8oz tin – Year 2002": {
+    "brand": "Gawith, Hoggarth & Co.",
+    "blend": "Brown Flake",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "The Malthouse Founder’s Reserve 50g tin – Year 2004": {
+    "brand": "Dan Tobacco",
+    "blend": "The Malthouse Founders Reserve",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "The Original Mac Baren’s Stockton Roll Cake 3.5oz tin – Year 2011": {
+    "brand": "Mac Baren",
+    "blend": "Stockton Roll Cake",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Theodorus Niemeyer Danish Fruitcake 2oz tins – 1960’s – 1970’s era": {
+    "brand": "Theodorus Niemeyer",
+    "blend": "Danish Fruitcake",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Tsuge’s Gunjin (The Samurai God) Limited Edition 50g tin – Year 2015 – Out of Production": {
+    "brand": "Tsuge",
+    "blend": "Gunjin",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Uptown’s Big Bend 50g tin – Year 1997": {
+    "brand": "Uptown's",
+    "blend": "Big Bend",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Van Rossem’s Original Schippers Tobak Special Blend 100g tins – 1960’s era": {
+    "brand": "Van Rossem",
+    "blend": "Schippers Tabak Special Blend",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Van Rossem’s Original Schippers Tobak “Grosse Coupe” 4oz tin – 1960’s era": {
+    "brand": "Van Rossem",
+    "blend": "Schippers Tabak Grosse Coupe",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Van Rossem’s Troost Aromatic 100g tin – Late 1970’s – Early 1980’s era": {
+    "brand": "Troost",
+    "blend": "Aromatic",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Van Rossem’s Troost Special Cavendish 100g tin- 1990’s era": {
+    "brand": "Troost",
+    "blend": "Special Cavendish",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Von Eicken Private Club 100g tin – Year 2006": {
+    "brand": "Von Eicken",
+    "blend": "Private Club",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Von Eicken Private Club 25g tin- 1980’s Production?": {
+    "brand": "Von Eicken",
+    "blend": "Private Club",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Von Eicken’s Mixture No. 47 in a 50g tin – 1960’s or 1970’s era": {
+    "brand": "Von Eicken",
+    "blend": "Mixture No. 47",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Von Eikens Rosebud Country Cut 100g tin – Year 2006": {
+    "brand": "Von Eicken",
+    "blend": "Rosebud Country Cut",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "W.O. Larsen Special Blend 100g tin- 1960’s or 1970’s era": {
+    "brand": "W.O. Larsen",
+    "blend": "Special Blend",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Watch City Cigar & Pipe 25th Anniversary Virginia/Perique Flake 50g tins – Year 2021": {
+    "brand": "Watch City",
+    "blend": "25th Anniversary Virginia/Perique Flake",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Benjamin Hartwell Evening Stroll 50g tin – Year 2003 & Made by McClelland’s": {
+    "brand": "Benjamin Hartwell",
+    "blend": "Evening Stroll",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Theodorus Niemeyer Clan Aromatic 200g tin Made in Holland – 1980’s & early 1990’s Twist Top era (Lot #1)": {
+    "brand": "Clan",
+    "blend": "Aromatic",
+    "is_tin": true,
+    "confidence": 0.88,
+    "source": "llm"
+  },
+  "Theodorus Niemeyer Clan Aromatic 200g tin Made in Holland – 1980’s & early 1990’s Twist Top era (Lot #2)": {
+    "brand": "Clan",
+    "blend": "Aromatic",
     "is_tin": true,
     "confidence": 0.88,
     "source": "llm"

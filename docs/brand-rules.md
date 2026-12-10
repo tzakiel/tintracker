@@ -343,3 +343,16 @@ These are confirmed tobacco brands not yet heavily represented in the cache. Whe
 3. "x2", "x3" etc. in title → is_tin: false
 4. Strip leading brand prefixes (C&D, SG, GH, etc.) and trailing dates/weights from blend name
 5. When uncertain, web search: `"<blend name>" pipe tobacco` on tobaccoreviews.com or smokingpipes.com
+
+---
+
+## Session Learnings (2026-12-10, pipestud.com round)
+
+User-approved new brands: **Compton's of Galashiels** (Scottish bagged mixtures: Balkan, Commonweal, Macedonian, Regimental, Scottish, Three Feathers, #10), **Barclay-Rex**, **Brookline News & Gifts** (Boston Harbor, made by McClelland), **Pipestud** (shop house blend: Five Yachts), **Uptown's**, **Tavern Tobacco Company** (Rose of Zanzibar, made by Samuel Gawith), **Clan** (Theodorus Niemeyer's "Clan Aromatic" → brand Clan, blend Aromatic), plus vintage brands Benson & Hedges, Douwe Egberts, Grant's, Golden Gate, Graf Luckner, Harlech Castle, Headquarter, Ferndown, Clan Gordon, Black Man Tobacco Company, Barneys, Amsterdamer, Anden, Plenty of Gold, Irish Gold, Teddy, E. Hoffman Co., Japan Tobacco, Sobranie of London, Daughters & Ryan ("D&R").
+
+- **PCCA club tins made by McClelland** → brand **PCCA** (Best Friends, Blending Perique, Boston 1996, Constantinople, Jazz, Jubilee 2000, Tudor), matching existing PCCA entries.
+- **McClelland "Official Tinned Version of Bulk Blend N"** → blend = the bare number/code (2025, 2040, 2045, 403, 5120, X-10, X-90, McTruffle). Note 2035 maps to the existing "No. 2035 Dark Navy Flake".
+- **McClelland "Grand Oriental Series X"** → "Grand Orientals X"; **"Syr. Latakia Full/Super Balkan"** → "Syrian Full Balkan" / "Syrian Super Balkan"; **"Stave-Aged Virginia Ribbon"** → "Stave Aged Virginia"; **"Organically Grown Flake"** → "Organic Flake".
+- **Red Wax / Green Wax Anniversary** are kept as their own McClelland blends, separate from plain "Anniversary".
+- **Dobie's Four Square** variants are split: Four Square Curlies, Four Square London Mixture, Four Square Original Mixture.
+- Pipestud titles mark multiple stock with "tins" (plural) — still a single tin per sale, is_tin: true.
