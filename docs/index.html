@@ -1841,12 +1841,25 @@
     metaEl.textContent = "";
     buildSourceFilters();
     syncMobileSort();
+
+    const params   = new URLSearchParams(location.search);
+    const tinParam = params.get("tin");
+    // ?q=<text> deep link (e.g. from ThePipeTool): prefill the search box and
+    // turn on every source chip so the visitor sees all listings for the blend.
+    // ?tin= wins if both are present.
+    const qParam = (params.get("q") || "").trim();
+    if (qParam && !tinParam) {
+      history.replaceState(null, "", location.pathname + location.hash);
+      qEl.value = qParam;
+      ACTIVE_SOURCES = new Set(ALL_SOURCES);
+      syncFilterUI();
+    }
+
     render();
 
     // ?tin=<slug> deep link (shared URLs + the static /tin/ pages' CTA).
     // Replace the current entry with the clean home URL first, so the in-app
     // Back button (history.back) lands on the list instead of leaving the site.
-    const tinParam = new URLSearchParams(location.search).get("tin");
     if (tinParam) {
       history.replaceState(null, "", location.pathname);
       const t = TINS.find(x => tinSlug(x.id) === tinParam || x.id === tinParam);
