@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T17:12:31.778938+00:00",
+  "generated": "2026-12-10T05:11:26.005008+00:00",
   "stats": {
-    "total_listings": 11487,
+    "total_listings": 11509,
     "excluded_multipacks": 2821,
     "total_tins": 1315,
     "multi_member_tins": 672,
@@ -107590,15 +107590,19 @@
             {
               "name": "Sutliff 1849",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/249703/",
-              "price": "$35.00",
-              "last_updated": "2026-11-13T05:00:25.534876+00:00",
+              "url": "https://tinbids.com/auction/259453/",
+              "price": "$20.50",
+              "last_updated": "2026-12-10T05:00:39.972318+00:00",
               "first_seen": "2026-11-12T20:32:26+00:00",
               "year": "",
               "price_history": [
                 {
                   "price": "$35.00",
                   "date": "2026-11-12T20:32:26+00:00"
+                },
+                {
+                  "price": "$20.50",
+                  "date": "2026-12-10T05:00:39.972318+00:00"
                 }
               ]
             },
@@ -120865,6 +120869,7 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Sutliff 1849": "sutliff|1849",
     "Esoterica Dorchester 2oz Tin Released 2025": "esoterica|dorchester",
     "Esoterica Margate 2oz Tin Released 2025": "esoterica|margate",
     "Esoterica Pembroke 2oz Tin 2025 Release": "esoterica|pembroke",
@@ -120894,7 +120899,6 @@
     "Germain's BK Flake": "jfgermain|bkflake",
     "Excellent Sealed 2024 Watch City Cigars Old Dominion 25th Anniversary Flake 50g. Tin": "watchcity|olddominion",
     "McClelland Balkan Blue": "mcclelland|balkanblue",
-    "Sutliff 1849": "sutliff|1849",
     "Bengal Slices": "sutliff|bengalslices",
     "Birds of a Feather Anomalous": "sutliff|birdsofafeatheranomalous",
     "Very Nice Sealed 2012 Hearth & Home International Pipe Smoking Day 2012 50g. Tin": "hearthhome|internationalpipesmokingday",
