@@ -31170,10 +31170,9 @@
   },
   "John Cotton Virginia": {
     "brand": "John Cotton's",
-    "blend": "",
+    "blend": "Double Pressed Virginia",
     "is_tin": true,
-    "confidence": 0.3,
-    "source": "llm"
+    "confidence": 0.6
   },
   "Klondike Gold": {
     "brand": "Brigham",
@@ -31246,10 +31245,9 @@
   },
   "Presbyterian": {
     "brand": "Mac Baren",
-    "blend": "",
+    "blend": "Presbyterian Mixture",
     "is_tin": true,
-    "confidence": 0.3,
-    "source": "llm"
+    "confidence": 0.7
   },
   "Prince Albert": {
     "brand": "Prince Albert",
@@ -31420,11 +31418,10 @@
     "source": "llm"
   },
   "– Brown Flake Aro – 6 oz": {
-    "brand": "",
-    "blend": "",
+    "brand": "Gawith, Hoggarth & Co.",
+    "blend": "Brown Flake Aromatic",
     "is_tin": true,
-    "confidence": 0.2,
-    "source": "llm"
+    "confidence": 0.8
   },
   "(2018) Samuel Gawith St. James Flake": {
     "brand": "Samuel Gawith",
@@ -43915,5 +43912,365 @@
     "blend": "",
     "is_tin": false,
     "confidence": 0.95
+  },
+  "4th Generation 1855 (Erik Peter's Blend)": {
+    "brand": "Erik Stokkebye",
+    "blend": "1855",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Cobblestone High Spirits Whiskey": {
+    "brand": "Cobblestone",
+    "blend": "Whiskey",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Down Yonder 2oz": {
+    "brand": "Seattle Pipe Club",
+    "blend": "Down Yonder",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Evening Flake x1": {
+    "brand": "Erik Stokkebye",
+    "blend": "Evening Flake",
+    "is_tin": true,
+    "confidence": 0.8
+  },
+  "Millennium 2000": {
+    "brand": "PCCA",
+    "blend": "New Millennium",
+    "is_tin": true,
+    "confidence": 0.75
+  },
+  "Germain's Royal Jersey Original Latakia Mixture": {
+    "brand": "J.F. Germain",
+    "blend": "Royal Jersey Latakia",
+    "is_tin": true,
+    "confidence": 0.8
+  },
+  "McClelland JUPCA Venture Forth": {
+    "brand": "McClelland",
+    "blend": "Venture Forth",
+    "is_tin": true,
+    "confidence": 0.75
+  },
+  "Mr. Christian's (KBV) Raven Eye Flake": {
+    "brand": "Ken Byron Ventures",
+    "blend": "Ravens Eyes",
+    "is_tin": true,
+    "confidence": 0.6
+  },
+  "Balkan S957 match (4oz) ~": {
+    "brand": "Sutliff",
+    "blend": "Match Balkan Sobranie",
+    "is_tin": true,
+    "confidence": 0.5
+  },
+  "Balkan S957 match (8oz) ~": {
+    "brand": "Sutliff",
+    "blend": "Match Balkan Sobranie",
+    "is_tin": true,
+    "confidence": 0.5
+  },
+  "-Captain Black Royal 7 oz tin": {
+    "brand": "Captain Black",
+    "blend": "Royal",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "-Captain Black White 7 oz tin": {
+    "brand": "Captain Black",
+    "blend": "White",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "-Smokers Pride Cherry 1.25 oz": {
+    "brand": "Smoker's Pride",
+    "blend": "Cherry",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "$th Gen Twilite mixture pound": {
+    "brand": "Erik Stokkebye",
+    "blend": "Twilight",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Captain Earle's Nightwatch - Unopened": {
+    "brand": "Captain Earle's",
+    "blend": "Nightwatch",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Cornell & Deihl - Mad Fiddler Flake - Opened - single bowl smoked": {
+    "brand": "Cornell & Diehl",
+    "blend": "Mad Fiddler Flake",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Cornell & Deihl - Visions of Celephaïs - Opened - single bowl smoked": {
+    "brand": "Cornell & Diehl",
+    "blend": "Visions of Celephaïs",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Cornell & Diehl Orient Express": {
+    "brand": "Cornell & Diehl",
+    "blend": "Orient Express",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Dan Tobacco Da Vinci": {
+    "brand": "Dan Tobacco",
+    "blend": "Da Vinci",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Former's Cross Grain Flake": {
+    "brand": "Former",
+    "blend": "Cross Grain Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "G.L. Pease Géométrie": {
+    "brand": "G.L. Pease",
+    "blend": "Géométrie",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Give Me Liberty 4oz": {
+    "brand": "Seattle Pipe Club",
+    "blend": "Give Me Liberty",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "HU Tillerman (50g)": {
+    "brand": "HU Tobacco",
+    "blend": "Tillerman",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Hearth & Home Home Sweet Home": {
+    "brand": "Hearth & Home",
+    "blend": "Home Sweet Home",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "KBV Sword & Board Dwarven Mine": {
+    "brand": "Ken Byron Ventures",
+    "blend": "Sword & Board Dwarven Mine",
+    "is_tin": true,
+    "confidence": 0.8
+  },
+  "KBV Sword & Board Golden Age": {
+    "brand": "Ken Byron Ventures",
+    "blend": "Sword & Board Golden Age",
+    "is_tin": true,
+    "confidence": 0.8
+  },
+  "Ken Byron Ventures B. Frog's Colonial Reserve": {
+    "brand": "Ken Byron Ventures",
+    "blend": "B. Frog's Colonial Reserve",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Ken Byron Ventures B. Frog's Showtime": {
+    "brand": "Ken Byron Ventures",
+    "blend": "B. Frog's Showtime",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Ken Byron Ventures Handsome Stranger": {
+    "brand": "Ken Byron Ventures",
+    "blend": "Handsome Stranger",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Ken Byron Ventures Oriental Affair": {
+    "brand": "Ken Byron Ventures",
+    "blend": "Oriental Affair",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Mac Baren Cube Bronze": {
+    "brand": "Mac Baren",
+    "blend": "Cube Bronze",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Mac Baren Halberg Yellow": {
+    "brand": "Mac Baren",
+    "blend": "Halberg Yellow",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Per Jensen - Brothers In Arms - Opened - single bowl smoked": {
+    "brand": "Per Jensen",
+    "blend": "Brothers In Arms",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Peterson My Mixture 965": {
+    "brand": "Peterson",
+    "blend": "My Mixture 965",
+    "is_tin": true,
+    "confidence": 0.8
+  },
+  "Seattle Pipe Club Phantom Privateer (2 oz)": {
+    "brand": "Seattle Pipe Club",
+    "blend": "Phantom Privateer",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Sillem's Commodore Flake": {
+    "brand": "Sillem's",
+    "blend": "Commodore Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Sutliff 507S      pound": {
+    "brand": "Sutliff",
+    "blend": "507-S Stoved Virginia",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Sutliff 507s 1b Bag": {
+    "brand": "Sutliff",
+    "blend": "507-S Stoved Virginia",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Sutliff Crumble Kake English #1": {
+    "brand": "Sutliff",
+    "blend": "Crumble Kake English No. 1",
+    "is_tin": true,
+    "confidence": 0.8
+  },
+  "The Country Squire (TCS) Shepherd's Pie": {
+    "brand": "Country Squire",
+    "blend": "Shepherd's Pie",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Watch City Cigar (WCC) Northeaster": {
+    "brand": "Watch City",
+    "blend": "Nor'easter",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "tins Bankside  2018": {
+    "brand": "G.L. Pease",
+    "blend": "Bankside",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "-Super Value Black and Gold 12 oz": {
+    "brand": "Super Value",
+    "blend": "Black and Gold",
+    "is_tin": true,
+    "confidence": 0.8
+  },
+  "BP Jum": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.6
+  },
+  "Sasieni": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.6
+  },
+  "Jost A1 Cavalier": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.6
+  },
+  "Cube cut burley": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.6
+  },
+  "McClelland’s 3 Oaks 50g tin – Years 2009 & 2010": {
+    "brand": "McClelland",
+    "blend": "3 Oaks Original Blend",
+    "is_tin": true,
+    "confidence": 0.8
+  },
+  "Wessex Dark Flake 50g tin – Year 2016": {
+    "brand": "Wessex",
+    "blend": "Brigade Campaign Dark Flake",
+    "is_tin": true,
+    "confidence": 0.65
+  },
+  "Wessex Dark Flake 50g tins – Year 2014": {
+    "brand": "Wessex",
+    "blend": "Brigade Campaign Dark Flake",
+    "is_tin": true,
+    "confidence": 0.65
+  },
+  "McClelland’s UPCA Panache 50g tin – Year 2015": {
+    "brand": "PCCA",
+    "blend": "Panache",
+    "is_tin": true,
+    "confidence": 0.6
+  },
+  "Orlik Captain Black 50g tin – 1960’s or 1970’s era": {
+    "brand": "Captain Black",
+    "blend": "Original",
+    "is_tin": true,
+    "confidence": 0.6
+  },
+  "Dan Tobacco’s Da Vinci 50g tin – Year 2003": {
+    "brand": "Dan Tobacco",
+    "blend": "Da Vinci",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "McClelland’s Nording Hunter Blend Fox Hound 50g tin – Year 2001": {
+    "brand": "Nording",
+    "blend": "Hunter Blend Fox Hound",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "ASTLEYS No. 88 Full Virginia Ready-Rubbed 50g tin – Year 2014": {
+    "brand": "Astley's",
+    "blend": "No. 88 Full Virginia Ready-Rubbed",
+    "is_tin": true,
+    "confidence": 0.8
+  },
+  "Astleys Original London Made No.1 in a 50g tin – 1990’s era": {
+    "brand": "Astley's",
+    "blend": "No. 1",
+    "is_tin": true,
+    "confidence": 0.8
+  },
+  "Orlik’s Award Winning LEO 50g tins – Year 2012": {
+    "brand": "Orlik",
+    "blend": "Leo",
+    "is_tin": true,
+    "confidence": 0.7
+  },
+  "Murray’s Original Peterson Mild Mixture 50g tin – Year 1994": {
+    "brand": "Peterson",
+    "blend": "Mild Mixture",
+    "is_tin": true,
+    "confidence": 0.75
+  },
+  "A. Broches & Co. Spinnaker Medium 50g  tin- 1960’s era": {
+    "brand": "A. Broches & Co.",
+    "blend": "Spinnaker Medium",
+    "is_tin": true,
+    "confidence": 0.7
+  },
+  "Peretti (Blend Unknown), in an 8oz tin – Year 2010": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.6
   }
 }

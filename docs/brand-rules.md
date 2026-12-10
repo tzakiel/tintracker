@@ -356,3 +356,25 @@ User-approved new brands: **Compton's of Galashiels** (Scottish bagged mixtures:
 - **Red Wax / Green Wax Anniversary** are kept as their own McClelland blends, separate from plain "Anniversary".
 - **Dobie's Four Square** variants are split: Four Square Curlies, Four Square London Mixture, Four Square Original Mixture.
 - Pipestud titles mark multiple stock with "tins" (plural) — still a single tin per sale, is_tin: true.
+
+---
+
+## Session Learnings (2026-12-10, Speak-Easy + pipestud leftovers)
+
+User-approved new brands: **Super Value** (Black and Gold), **A. Broches & Co.** (Spinnaker Medium, vintage).
+
+- **Dan Tobacco Da Vinci** is a real Dan blend (wine-flavored Virginia/Black Cavendish aromatic), separate from **Cornell & Diehl Da Vinci** (Latakia English). Keep both.
+- **Erik Stokkebye**: bare "4th Generation 1855" / "Erik Peter's Blend" → canonical blend **"1855"**. "Twilite" / "Twilight Mixture" → **"Twilight"** (made by C&D for the 4th Gen line).
+- **Seattle Pipe Club** also makes **Give Me Liberty** (Signature Series plug), **Down Yonder** (stoved Brazilian Va crumble cake), **Phantom Privateer**. Classify as brand `Seattle Pipe Club` per the SPC split rule.
+- **Sutliff 507-S Stoved Virginia** is distinct from **507-C** (Virginia Slices). "507S" titles → "507-S Stoved Virginia".
+- **Gawith, Hoggarth & Co.** also makes **Brown Flake Aromatic** ("Brown Flake Aro").
+- **G.L. Pease** also makes **Bankside** (Zeitgeist Collection) and **Géométrie**.
+- **Watch City** spells it **"Nor'easter"** (seller titles say "Northeaster").
+- **Former** (Hans "Former" Nielsen) also makes **Cross Grain Flake**. **Sillem's** also makes **Commodore Flake**.
+- **Nørding Hunter series** (original McClelland-made tins) → brand `Nording`, blend "Hunter Blend <Name>", e.g. **Hunter Blend Fox Hound**.
+- **Peterson My Mixture 965** (post-2018 Peterson-made Dunhill blend) → brand `Peterson`, blend "My Mixture 965", following the Peterson Nightcap pattern; vintage Dunhill tins stay `Dunhill | My Mixture No. 965`.
+- **Murray's "Original Peterson Mild Mixture"** → brand `Peterson`, blend "Mild Mixture" (Murray's made Peterson tobaccos).
+- **"Millennium 2000"** → `PCCA | New Millennium` (McClelland-made, tinned 2000).
+- **JUPCA / UPCA club prefix** is dropped like "UPCA Traveler": "JUPCA Venture Forth" → `McClelland | Venture Forth`. "UPCA Panache" was mapped to the existing `PCCA | Panache` (low confidence).
+- **Cobblestone High Spirits [flavor]** → blend = flavor only (e.g. "Whiskey"), as already noted.
+- **Bare "Sasieni"** in a Speak-Easy listing is the pipe maker → is_tin: false.
