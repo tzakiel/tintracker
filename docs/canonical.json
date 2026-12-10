@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-10T21:24:48.740420+00:00",
+  "generated": "2026-12-10T23:18:22.893472+00:00",
   "stats": {
     "total_listings": 11516,
-    "excluded_multipacks": 2948,
-    "total_tins": 1465,
-    "multi_member_tins": 766,
-    "listings_in_groups": 4423,
-    "cross_source_tins": 590
+    "excluded_multipacks": 2953,
+    "total_tins": 1503,
+    "multi_member_tins": 774,
+    "listings_in_groups": 4451,
+    "cross_source_tins": 598
   },
   "tins": [
     {
@@ -347,6 +347,44 @@
       ],
       "years": [],
       "source": "4noggins.com"
+    },
+    {
+      "id": "abrochesco|spinnakermedium",
+      "brand": "A. Broches & Co.",
+      "blend": "Spinnaker Medium",
+      "display_name": "A. Broches & Co. Spinnaker Medium",
+      "sources": [
+        "pipestud.com"
+      ],
+      "sizes": [
+        {
+          "quantity": "50g",
+          "members": [
+            {
+              "name": "A. Broches & Co. Spinnaker Medium 50g  tin- 1960’s era",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/a-broches-co-spinnaker-medium-50g-tin-1960s-era/",
+              "price": "$90.00",
+              "last_updated": "2026-09-26T17:13:39.192166+00:00",
+              "first_seen": "2026-09-26T17:13:39.192166+00:00",
+              "year": "1960",
+              "price_history": [
+                {
+                  "price": "$90.00",
+                  "date": "2026-09-26T17:13:39.192166+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "pipestud.com"
+          ]
+        }
+      ],
+      "years": [
+        "1960"
+      ],
+      "source": "pipestud.com"
     },
     {
       "id": "amphora|blackcavendish",
@@ -2491,6 +2529,44 @@
       "source": "Speak-Easy.Club"
     },
     {
+      "id": "astleys|no1",
+      "brand": "Astley's",
+      "blend": "No. 1",
+      "display_name": "Astley's No. 1",
+      "sources": [
+        "pipestud.com"
+      ],
+      "sizes": [
+        {
+          "quantity": "50g",
+          "members": [
+            {
+              "name": "Astleys Original London Made No.1 in a 50g tin – 1990’s era",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/astleys-original-london-made-no-1-in-a-50g-tin-1990s-era/",
+              "price": "$55.00",
+              "last_updated": "2026-10-03T17:13:40.439628+00:00",
+              "first_seen": "2026-10-03T17:13:40.439628+00:00",
+              "year": "1990",
+              "price_history": [
+                {
+                  "price": "$55.00",
+                  "date": "2026-10-03T17:13:40.439628+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "pipestud.com"
+          ]
+        }
+      ],
+      "years": [
+        "1990"
+      ],
+      "source": "pipestud.com"
+    },
+    {
       "id": "astleys|no109mediumvirginiaflake",
       "brand": "Astley's",
       "blend": "No. 109 Medium Virginia Flake",
@@ -2878,6 +2954,44 @@
         "2015"
       ],
       "source": "Tinbids Auction (Sold)"
+    },
+    {
+      "id": "astleys|no88fullvirginiareadyrubbed",
+      "brand": "Astley's",
+      "blend": "No. 88 Full Virginia Ready-Rubbed",
+      "display_name": "Astley's No. 88 Full Virginia Ready-Rubbed",
+      "sources": [
+        "pipestud.com"
+      ],
+      "sizes": [
+        {
+          "quantity": "50g",
+          "members": [
+            {
+              "name": "ASTLEYS No. 88 Full Virginia Ready-Rubbed 50g tin – Year 2014",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/astleys-no-88-full-virginia-ready-rubbed-50g-tin-year-2014/",
+              "price": "$40.00",
+              "last_updated": "2026-11-28T18:13:32.588253+00:00",
+              "first_seen": "2026-11-28T18:13:32.588253+00:00",
+              "year": "2014",
+              "price_history": [
+                {
+                  "price": "$40.00",
+                  "date": "2026-11-28T18:13:32.588253+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "pipestud.com"
+          ]
+        }
+      ],
+      "years": [
+        "2014"
+      ],
+      "source": "pipestud.com"
     },
     {
       "id": "astleys|no88matureddarkvirginia",
@@ -8218,9 +8332,33 @@
       "blend": "Original",
       "display_name": "Captain Black Original",
       "sources": [
+        "pipestud.com",
         "Tinbids Auction (Sold)"
       ],
       "sizes": [
+        {
+          "quantity": "50g",
+          "members": [
+            {
+              "name": "Orlik Captain Black 50g tin – 1960’s or 1970’s era",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/orlik-captain-black-50g-tin-1960s-or-1970s-era/",
+              "price": "$35.00",
+              "last_updated": "2026-11-28T18:13:32.588253+00:00",
+              "first_seen": "2026-11-28T18:13:32.588253+00:00",
+              "year": "1960",
+              "price_history": [
+                {
+                  "price": "$35.00",
+                  "date": "2026-11-28T18:13:32.588253+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "pipestud.com"
+          ]
+        },
         {
           "quantity": "12oz",
           "members": [
@@ -8246,9 +8384,10 @@
         }
       ],
       "years": [
+        "1960",
         "2021"
       ],
-      "source": "Tinbids Auction (Sold)"
+      "source": "Multiple sources"
     },
     {
       "id": "captainblack|redsky",
@@ -8285,6 +8424,78 @@
       ],
       "years": [],
       "source": "Tinbids Auction (Sold)"
+    },
+    {
+      "id": "captainblack|royal",
+      "brand": "Captain Black",
+      "blend": "Royal",
+      "display_name": "Captain Black Royal",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "7oz",
+          "members": [
+            {
+              "name": "-Captain Black Royal 7 oz tin",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/codger-blends-mostly-captain-black-seriously-half-and-half-misc-others.45555/unread",
+              "price": "$28",
+              "last_updated": "2026-11-22T07:38:15.004083+00:00",
+              "first_seen": "2026-11-21T15:13:28-05:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$28",
+                  "date": "2026-11-21T15:13:28-05:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
+      "id": "captainblack|white",
+      "brand": "Captain Black",
+      "blend": "White",
+      "display_name": "Captain Black White",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "7oz",
+          "members": [
+            {
+              "name": "-Captain Black White 7 oz tin",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/codger-blends-mostly-captain-black-seriously-half-and-half-misc-others.45555/unread",
+              "price": "$28",
+              "last_updated": "2026-11-22T07:38:15.004083+00:00",
+              "first_seen": "2026-11-21T15:13:28-05:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$28",
+                  "date": "2026-11-21T15:13:28-05:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
     },
     {
       "id": "captainearles|holiday",
@@ -8383,6 +8594,42 @@
       "years": [
         "2021"
       ],
+      "source": "Speak-Easy.Club"
+    },
+    {
+      "id": "captainearles|nightwatch",
+      "brand": "Captain Earle's",
+      "blend": "Nightwatch",
+      "display_name": "Captain Earle's Nightwatch",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Captain Earle's Nightwatch - Unopened",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/off-loading-a-bit-of-tobacco.45636/unread",
+              "price": "$13",
+              "last_updated": "2026-12-09T07:38:17.748718+00:00",
+              "first_seen": "2026-12-08T18:52:31-05:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$13",
+                  "date": "2026-12-08T18:52:31-05:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
       "source": "Speak-Easy.Club"
     },
     {
@@ -9748,7 +9995,8 @@
       "blend": "Whiskey",
       "display_name": "Cobblestone Whiskey",
       "sources": [
-        "Tinbids Auction (Sold)"
+        "Tinbids Auction (Sold)",
+        "Speak-Easy.Club"
       ],
       "sizes": [
         {
@@ -9768,15 +10016,35 @@
                   "date": "2026-07-15T22:56:02+00:00"
                 }
               ]
+            },
+            {
+              "name": "Cobblestone High Spirits Whiskey",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$13.00",
+              "last_updated": "2026-11-19T07:38:30.367136+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$15.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                },
+                {
+                  "price": "$13.00",
+                  "date": "2026-11-19T07:38:30.367136+00:00"
+                }
+              ]
             }
           ],
           "sources": [
-            "Tinbids Auction (Sold)"
+            "Tinbids Auction (Sold)",
+            "Speak-Easy.Club"
           ]
         }
       ],
       "years": [],
-      "source": "Tinbids Auction (Sold)"
+      "source": "Multiple sources"
     },
     {
       "id": "comoys|caskno4",
@@ -16225,6 +16493,42 @@
       "source": "Speak-Easy.Club"
     },
     {
+      "id": "cornelldiehl|madfiddlerflake",
+      "brand": "Cornell & Diehl",
+      "blend": "Mad Fiddler Flake",
+      "display_name": "Cornell & Diehl Mad Fiddler Flake",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Cornell & Deihl - Mad Fiddler Flake - Opened - single bowl smoked",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/off-loading-a-bit-of-tobacco.45636/unread",
+              "price": "$10",
+              "last_updated": "2026-12-09T07:38:17.748718+00:00",
+              "first_seen": "2026-12-08T18:52:31-05:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$10",
+                  "date": "2026-12-08T18:52:31-05:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
       "id": "cornelldiehl|manhattanafternoon",
       "brand": "Cornell & Diehl",
       "blend": "Manhattan Afternoon",
@@ -17452,6 +17756,46 @@
                 {
                   "price": "$20",
                   "date": "2026-06-24T02:02:09.029335+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
+      "id": "cornelldiehl|orientexpress",
+      "brand": "Cornell & Diehl",
+      "blend": "Orient Express",
+      "display_name": "Cornell & Diehl Orient Express",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Cornell & Diehl Orient Express",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$15.00",
+              "last_updated": "2026-11-19T07:38:30.367136+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$17.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                },
+                {
+                  "price": "$15.00",
+                  "date": "2026-11-19T07:38:30.367136+00:00"
                 }
               ]
             }
@@ -21285,6 +21629,42 @@
       "source": "Treasured Smokes"
     },
     {
+      "id": "cornelldiehl|visionsofcelephas",
+      "brand": "Cornell & Diehl",
+      "blend": "Visions of Celephaïs",
+      "display_name": "Cornell & Diehl Visions of Celephaïs",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Cornell & Deihl - Visions of Celephaïs - Opened - single bowl smoked",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/off-loading-a-bit-of-tobacco.45636/unread",
+              "price": "$10",
+              "last_updated": "2026-12-09T07:38:17.748718+00:00",
+              "first_seen": "2026-12-08T18:52:31-05:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$10",
+                  "date": "2026-12-08T18:52:31-05:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
       "id": "cornelldiehl|wethreekings",
       "brand": "Cornell & Diehl",
       "blend": "We Three Kings",
@@ -22193,6 +22573,42 @@
       "source": "Speak-Easy.Club"
     },
     {
+      "id": "countrysquire|shepherdspie",
+      "brand": "Country Squire",
+      "blend": "Shepherd's Pie",
+      "display_name": "Country Squire Shepherd's Pie",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "The Country Squire (TCS) Shepherd's Pie",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$30.00",
+              "last_updated": "2026-10-12T06:38:13.563555+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$30.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
       "id": "countrysquire|tabacduchocolat",
       "brand": "Country Squire",
       "blend": "Tabac du Chocolat",
@@ -22542,6 +22958,72 @@
       "years": [
         "2005",
         "2006"
+      ],
+      "source": "Multiple sources"
+    },
+    {
+      "id": "dantobacco|davinci",
+      "brand": "Dan Tobacco",
+      "blend": "Da Vinci",
+      "display_name": "Dan Tobacco Da Vinci",
+      "sources": [
+        "pipestud.com",
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "50g",
+          "members": [
+            {
+              "name": "Dan Tobacco’s Da Vinci 50g tin – Year 2003",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/dan-tobaccos-da-vinci-50g-tin-year-2003/",
+              "price": "$50.00",
+              "last_updated": "2026-11-07T18:13:33.441945+00:00",
+              "first_seen": "2026-10-31T17:13:39.398675+00:00",
+              "year": "2003",
+              "price_history": [
+                {
+                  "price": "$55.00",
+                  "date": "2026-10-31T17:13:39.398675+00:00"
+                },
+                {
+                  "price": "$50.00",
+                  "date": "2026-11-07T18:13:33.441945+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "pipestud.com"
+          ]
+        },
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Dan Tobacco Da Vinci",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$20.00",
+              "last_updated": "2026-10-12T06:38:13.563555+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$20.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [
+        "2003"
       ],
       "source": "Multiple sources"
     },
@@ -31640,6 +32122,21 @@
               ]
             },
             {
+              "name": "4th Generation 1855 (Erik Peter's Blend)",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$13.00",
+              "last_updated": "2026-10-12T06:38:13.563555+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$13.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                }
+              ]
+            },
+            {
               "name": "4th gen 1855",
               "source": "Speak-Easy.Club",
               "url": "https://speak-easy.club/threads/bird-hunting-fundraiser.45051/unread",
@@ -32414,6 +32911,21 @@
                   "date": "2026-11-29T15:58:14-05:00"
                 }
               ]
+            },
+            {
+              "name": "Evening Flake x1",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/not-baba%E2%80%99s-tobaccos-4-sale.45570/unread",
+              "price": "$80",
+              "last_updated": "2026-11-25T07:38:14.404427+00:00",
+              "first_seen": "2026-11-24T22:14:30-05:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$80",
+                  "date": "2026-11-24T22:14:30-05:00"
+                }
+              ]
             }
           ],
           "sources": [
@@ -32464,6 +32976,42 @@
       "years": [
         "2023"
       ],
+      "source": "Speak-Easy.Club"
+    },
+    {
+      "id": "erikstokkebye|twilight",
+      "brand": "Erik Stokkebye",
+      "blend": "Twilight",
+      "display_name": "Erik Stokkebye Twilight",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "$th Gen Twilite mixture pound",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/wts-various.45382/unread",
+              "price": "$50",
+              "last_updated": "2026-10-16T06:38:16.576247+00:00",
+              "first_seen": "2026-10-15T23:57:39+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$50",
+                  "date": "2026-10-15T23:57:39+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
       "source": "Speak-Easy.Club"
     },
     {
@@ -42265,6 +42813,42 @@
       "source": "Multiple sources"
     },
     {
+      "id": "former|crossgrainflake",
+      "brand": "Former",
+      "blend": "Cross Grain Flake",
+      "display_name": "Former Cross Grain Flake",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Former's Cross Grain Flake",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$15.00",
+              "last_updated": "2026-10-12T06:38:13.563555+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$15.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
       "id": "fribourgtreyer|34thanniversary",
       "brand": "Fribourg & Treyer",
       "blend": "34th Anniversary",
@@ -44519,6 +45103,44 @@
         "2011"
       ],
       "source": "pipestud.com"
+    },
+    {
+      "id": "glpease|bankside",
+      "brand": "G.L. Pease",
+      "blend": "Bankside",
+      "display_name": "G.L. Pease Bankside",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "tins Bankside  2018",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/wts-various.45382/unread",
+              "price": "$20",
+              "last_updated": "2026-10-16T06:38:16.576247+00:00",
+              "first_seen": "2026-10-15T23:57:39+00:00",
+              "year": "2018",
+              "price_history": [
+                {
+                  "price": "$20",
+                  "date": "2026-10-15T23:57:39+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [
+        "2018"
+      ],
+      "source": "Speak-Easy.Club"
     },
     {
       "id": "glpease|barbarycoast",
@@ -46790,6 +47412,25 @@
         {
           "quantity": "",
           "members": [
+            {
+              "name": "G.L. Pease Géométrie",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$15.00",
+              "last_updated": "2026-11-19T07:38:30.367136+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$17.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                },
+                {
+                  "price": "$15.00",
+                  "date": "2026-11-19T07:38:30.367136+00:00"
+                }
+              ]
+            },
             {
               "name": "x geometrie 2023",
               "source": "Speak-Easy.Club",
@@ -54708,6 +55349,46 @@
       "source": "pipestud.com"
     },
     {
+      "id": "gawithhoggarthco|brownflakearomatic",
+      "brand": "Gawith, Hoggarth & Co.",
+      "blend": "Brown Flake Aromatic",
+      "display_name": "Gawith, Hoggarth & Co. Brown Flake Aromatic",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "6oz",
+          "members": [
+            {
+              "name": "– Brown Flake Aro – 6 oz",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/aged-garth-3rd-and-final-summer-sale-now-open-to-all-members.45059/unread",
+              "price": "$40",
+              "last_updated": "2026-08-24T06:38:15.778128+00:00",
+              "first_seen": "2026-08-19T18:16:19+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$50",
+                  "date": "2026-08-19T18:16:19+00:00"
+                },
+                {
+                  "price": "$40",
+                  "date": "2026-08-24T06:38:15.778128+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
       "id": "gawithhoggarthco|brownflakeliquorice",
       "brand": "Gawith, Hoggarth & Co.",
       "blend": "Brown Flake Liquorice",
@@ -59451,6 +60132,42 @@
       "source": "Tinbids Auction (Sold)"
     },
     {
+      "id": "hearthhome|homesweethome",
+      "brand": "Hearth & Home",
+      "blend": "Home Sweet Home",
+      "display_name": "Hearth & Home Home Sweet Home",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Hearth & Home Home Sweet Home",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$15.00",
+              "last_updated": "2026-10-12T06:38:13.563555+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$15.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
       "id": "hearthhome|internationalpipesmokingday",
       "brand": "Hearth & Home",
       "blend": "International Pipe Smoking Day",
@@ -61552,6 +62269,42 @@
         "2018"
       ],
       "source": "pipestud.com"
+    },
+    {
+      "id": "hutobacco|tillerman",
+      "brand": "HU Tobacco",
+      "blend": "Tillerman",
+      "display_name": "HU Tobacco Tillerman",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "50g",
+          "members": [
+            {
+              "name": "HU Tillerman (50g)",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/jjb224s-cellar-fire-sale-sold.45179/unread",
+              "price": "$18",
+              "last_updated": "2026-09-10T06:38:18.058315+00:00",
+              "first_seen": "2026-09-09T14:42:25+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$18",
+                  "date": "2026-09-09T14:42:25+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
     },
     {
       "id": "irishgold|fasstabac",
@@ -65576,7 +66329,8 @@
       "sources": [
         "pipestud.com",
         "Tinbids Auction (Sold)",
-        "4noggins.com"
+        "4noggins.com",
+        "Speak-Easy.Club"
       ],
       "sizes": [
         {
@@ -65637,6 +66391,25 @@
               ]
             },
             {
+              "name": "Germain's Royal Jersey Original Latakia Mixture",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$35.00",
+              "last_updated": "2026-11-19T07:38:30.367136+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$40.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                },
+                {
+                  "price": "$35.00",
+                  "date": "2026-11-19T07:38:30.367136+00:00"
+                }
+              ]
+            },
+            {
               "name": "Germain’s - Royal Jersey Original Latakia Mixture (2024)",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/197810/",
@@ -65653,7 +66426,8 @@
             }
           ],
           "sources": [
-            "Tinbids Auction (Sold)"
+            "Tinbids Auction (Sold)",
+            "Speak-Easy.Club"
           ]
         }
       ],
@@ -67156,12 +67930,28 @@
       "blend": "Double Pressed Virginia",
       "display_name": "John Cotton's Double Pressed Virginia",
       "sources": [
-        "Treasured Smokes"
+        "Treasured Smokes",
+        "Speak-Easy.Club"
       ],
       "sizes": [
         {
           "quantity": "",
           "members": [
+            {
+              "name": "John Cotton Virginia",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/bird-hunting-fundraiser.45051/unread",
+              "price": "$20",
+              "last_updated": "2026-08-19T06:38:14.524763+00:00",
+              "first_seen": "2026-08-18T18:37:51+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$20",
+                  "date": "2026-08-18T18:37:51+00:00"
+                }
+              ]
+            },
             {
               "name": "John Cotton's - Double Pressed Virginia - 2020",
               "source": "Treasured Smokes",
@@ -67179,14 +67969,15 @@
             }
           ],
           "sources": [
-            "Treasured Smokes"
+            "Treasured Smokes",
+            "Speak-Easy.Club"
           ]
         }
       ],
       "years": [
         "2020"
       ],
-      "source": "Treasured Smokes"
+      "source": "Multiple sources"
     },
     {
       "id": "johncottons|honeydew",
@@ -67854,6 +68645,78 @@
       "source": "Speak-Easy.Club"
     },
     {
+      "id": "kenbyronventures|bfrogscolonialreserve",
+      "brand": "Ken Byron Ventures",
+      "blend": "B. Frog's Colonial Reserve",
+      "display_name": "Ken Byron Ventures B. Frog's Colonial Reserve",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Ken Byron Ventures B. Frog's Colonial Reserve",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$15.00",
+              "last_updated": "2026-10-12T06:38:13.563555+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$15.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
+      "id": "kenbyronventures|bfrogsshowtime",
+      "brand": "Ken Byron Ventures",
+      "blend": "B. Frog's Showtime",
+      "display_name": "Ken Byron Ventures B. Frog's Showtime",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Ken Byron Ventures B. Frog's Showtime",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$15.00",
+              "last_updated": "2026-10-12T06:38:13.563555+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$15.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
       "id": "kenbyronventures|bfrogsthrogmorton",
       "brand": "Ken Byron Ventures",
       "blend": "B. Frog's Throgmorton",
@@ -68440,6 +69303,42 @@
       "source": "Speak-Easy.Club"
     },
     {
+      "id": "kenbyronventures|handsomestranger",
+      "brand": "Ken Byron Ventures",
+      "blend": "Handsome Stranger",
+      "display_name": "Ken Byron Ventures Handsome Stranger",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Ken Byron Ventures Handsome Stranger",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$15.00",
+              "last_updated": "2026-10-12T06:38:13.563555+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$15.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
       "id": "kenbyronventures|jupiterslices",
       "brand": "Ken Byron Ventures",
       "blend": "Jupiter Slices",
@@ -68876,6 +69775,42 @@
       "source": "Speak-Easy.Club"
     },
     {
+      "id": "kenbyronventures|orientalaffair",
+      "brand": "Ken Byron Ventures",
+      "blend": "Oriental Affair",
+      "display_name": "Ken Byron Ventures Oriental Affair",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Ken Byron Ventures Oriental Affair",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$15.00",
+              "last_updated": "2026-10-12T06:38:13.563555+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$15.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
       "id": "kenbyronventures|plaguebringer",
       "brand": "Ken Byron Ventures",
       "blend": "Plague Bringer",
@@ -68955,12 +69890,28 @@
       "blend": "Ravens Eyes",
       "display_name": "Ken Byron Ventures Ravens Eyes",
       "sources": [
-        "Tinbids Auction (Sold)"
+        "Tinbids Auction (Sold)",
+        "Speak-Easy.Club"
       ],
       "sizes": [
         {
           "quantity": "",
           "members": [
+            {
+              "name": "Mr. Christian's (KBV) Raven Eye Flake",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$15.00",
+              "last_updated": "2026-10-12T06:38:13.563555+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$15.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                }
+              ]
+            },
             {
               "name": "Ken Byron Ventures - Ravens Eyes (2020)",
               "source": "Tinbids Auction (Sold)",
@@ -68978,14 +69929,15 @@
             }
           ],
           "sources": [
-            "Tinbids Auction (Sold)"
+            "Tinbids Auction (Sold)",
+            "Speak-Easy.Club"
           ]
         }
       ],
       "years": [
         "2020"
       ],
-      "source": "Tinbids Auction (Sold)"
+      "source": "Multiple sources"
     },
     {
       "id": "kenbyronventures|redforestphenomenon",
@@ -69407,6 +70359,78 @@
         "2021"
       ],
       "source": "Multiple sources"
+    },
+    {
+      "id": "kenbyronventures|swordboarddwarvenmine",
+      "brand": "Ken Byron Ventures",
+      "blend": "Sword & Board Dwarven Mine",
+      "display_name": "Ken Byron Ventures Sword & Board Dwarven Mine",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "KBV Sword & Board Dwarven Mine",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$15.00",
+              "last_updated": "2026-10-12T06:38:13.563555+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$15.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
+      "id": "kenbyronventures|swordboardgoldenage",
+      "brand": "Ken Byron Ventures",
+      "blend": "Sword & Board Golden Age",
+      "display_name": "Ken Byron Ventures Sword & Board Golden Age",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "KBV Sword & Board Golden Age",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$15.00",
+              "last_updated": "2026-10-12T06:38:13.563555+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$15.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
     },
     {
       "id": "kenbyronventures|thedreadplanet",
@@ -72778,6 +73802,42 @@
       "source": "Multiple sources"
     },
     {
+      "id": "macbaren|cubebronze",
+      "brand": "Mac Baren",
+      "blend": "Cube Bronze",
+      "display_name": "Mac Baren Cube Bronze",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Mac Baren Cube Bronze",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/frog-mortons-cellar-leftovers-from-last-sale-lower-prices.45183/unread",
+              "price": "$20",
+              "last_updated": "2026-09-10T06:38:18.058315+00:00",
+              "first_seen": "2026-09-09T22:54:32+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$20",
+                  "date": "2026-09-09T22:54:32+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
       "id": "macbaren|darktwist",
       "brand": "Mac Baren",
       "blend": "Dark Twist",
@@ -73624,6 +74684,42 @@
         "2020"
       ],
       "source": "Multiple sources"
+    },
+    {
+      "id": "macbaren|halbergyellow",
+      "brand": "Mac Baren",
+      "blend": "Halberg Yellow",
+      "display_name": "Mac Baren Halberg Yellow",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Mac Baren Halberg Yellow",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/frog-mortons-cellar-leftovers-from-last-sale-lower-prices.45183/unread",
+              "price": "$40",
+              "last_updated": "2026-09-10T06:38:18.058315+00:00",
+              "first_seen": "2026-09-09T22:54:32+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$40",
+                  "date": "2026-09-09T22:54:32+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
     },
     {
       "id": "macbaren|harmony",
@@ -79320,6 +80416,29 @@
               ]
             },
             {
+              "name": "Presbyterian",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/price-adjusted-presbyterian-balkan-sasieni-escudo-erinmore-and-more-tins.45008/unread",
+              "price": "$35",
+              "last_updated": "2026-08-12T06:38:18.916445+00:00",
+              "first_seen": "2026-08-09T22:12:33+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$55",
+                  "date": "2026-08-09T22:12:33+00:00"
+                },
+                {
+                  "price": "$45",
+                  "date": "2026-08-11T06:38:18.158972+00:00"
+                },
+                {
+                  "price": "$35",
+                  "date": "2026-08-12T06:38:18.916445+00:00"
+                }
+              ]
+            },
+            {
               "name": "Presbyterian Mixture by Mac Baren (from 2020), Sealed 50 gr tin",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/218969/",
@@ -79336,7 +80455,8 @@
             }
           ],
           "sources": [
-            "Tinbids Auction (Sold)"
+            "Tinbids Auction (Sold)",
+            "Speak-Easy.Club"
           ]
         }
       ],
@@ -82117,6 +83237,21 @@
                 {
                   "price": "$106.00",
                   "date": "2026-06-25T20:27:21+00:00"
+                }
+              ]
+            },
+            {
+              "name": "McClelland’s 3 Oaks 50g tin – Years 2009 & 2010",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-3-oaks-50g-tin-years-2009-2010/",
+              "price": "$65.00",
+              "last_updated": "2026-08-29T17:13:41.194929+00:00",
+              "first_seen": "2026-08-29T17:13:41.194929+00:00",
+              "year": "2009",
+              "price_history": [
+                {
+                  "price": "$65.00",
+                  "date": "2026-08-29T17:13:41.194929+00:00"
                 }
               ]
             },
@@ -97430,7 +98565,8 @@
       "blend": "Venture Forth",
       "display_name": "McClelland Venture Forth",
       "sources": [
-        "Tinbids Auction (Sold)"
+        "Tinbids Auction (Sold)",
+        "Speak-Easy.Club"
       ],
       "sizes": [
         {
@@ -97455,12 +98591,35 @@
           "sources": [
             "Tinbids Auction (Sold)"
           ]
+        },
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "McClelland JUPCA Venture Forth",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$55.00",
+              "last_updated": "2026-10-12T06:38:13.563555+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$55.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
         }
       ],
       "years": [
         "2015"
       ],
-      "source": "Tinbids Auction (Sold)"
+      "source": "Multiple sources"
     },
     {
       "id": "mcclelland|virginiawoods",
@@ -99717,6 +100876,44 @@
       "source": "4noggins.com"
     },
     {
+      "id": "nording|hunterblendfoxhound",
+      "brand": "Nording",
+      "blend": "Hunter Blend Fox Hound",
+      "display_name": "Nording Hunter Blend Fox Hound",
+      "sources": [
+        "pipestud.com"
+      ],
+      "sizes": [
+        {
+          "quantity": "50g",
+          "members": [
+            {
+              "name": "McClelland’s Nording Hunter Blend Fox Hound 50g tin – Year 2001",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-nording-hunter-blend-fox-hound-50g-tin-year-2001/",
+              "price": "$65.00",
+              "last_updated": "2026-09-12T17:13:35.473848+00:00",
+              "first_seen": "2026-09-12T17:13:35.473848+00:00",
+              "year": "2001",
+              "price_history": [
+                {
+                  "price": "$65.00",
+                  "date": "2026-09-12T17:13:35.473848+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "pipestud.com"
+          ]
+        }
+      ],
+      "years": [
+        "2001"
+      ],
+      "source": "pipestud.com"
+    },
+    {
       "id": "nording|hunterblendpointer",
       "brand": "Nording",
       "blend": "Hunter Blend Pointer",
@@ -100888,6 +102085,44 @@
       "source": "Multiple sources"
     },
     {
+      "id": "orlik|leo",
+      "brand": "Orlik",
+      "blend": "Leo",
+      "display_name": "Orlik Leo",
+      "sources": [
+        "pipestud.com"
+      ],
+      "sizes": [
+        {
+          "quantity": "50g",
+          "members": [
+            {
+              "name": "Orlik’s Award Winning LEO 50g tins – Year 2012",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/orliks-award-winning-leo-50g-tins-year-2012-2/",
+              "price": "$45.00",
+              "last_updated": "2026-11-14T18:13:30.731190+00:00",
+              "first_seen": "2026-11-14T18:13:30.731190+00:00",
+              "year": "2012",
+              "price_history": [
+                {
+                  "price": "$45.00",
+                  "date": "2026-11-14T18:13:30.731190+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "pipestud.com"
+          ]
+        }
+      ],
+      "years": [
+        "2012"
+      ],
+      "source": "pipestud.com"
+    },
+    {
       "id": "orlik|mellowmixture",
       "brand": "Orlik",
       "blend": "Mellow Mixture",
@@ -101726,7 +102961,8 @@
       "sources": [
         "pipestud.com",
         "Tinbids Auction (Sold)",
-        "4noggins.com"
+        "4noggins.com",
+        "Speak-Easy.Club"
       ],
       "sizes": [
         {
@@ -101792,10 +103028,26 @@
                   "date": "2026-08-10T01:01:30+00:00"
                 }
               ]
+            },
+            {
+              "name": "Millennium 2000",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/mcclelland-mac-baren-castello.45408/unread",
+              "price": "$250",
+              "last_updated": "2026-10-21T06:38:16.597828+00:00",
+              "first_seen": "2026-10-20T18:56:58+00:00",
+              "year": "2000",
+              "price_history": [
+                {
+                  "price": "$250",
+                  "date": "2026-10-20T18:56:58+00:00"
+                }
+              ]
             }
           ],
           "sources": [
-            "Tinbids Auction (Sold)"
+            "Tinbids Auction (Sold)",
+            "Speak-Easy.Club"
           ]
         }
       ],
@@ -101810,6 +103062,7 @@
       "blend": "Panache",
       "display_name": "PCCA Panache",
       "sources": [
+        "pipestud.com",
         "4noggins.com"
       ],
       "sizes": [
@@ -101830,17 +103083,34 @@
                   "date": "2026-06-21T02:45:17.226279+00:00"
                 }
               ]
+            },
+            {
+              "name": "McClelland’s UPCA Panache 50g tin – Year 2015",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-upca-panache-50g-tin-year-2015/",
+              "price": "$55.00",
+              "last_updated": "2026-09-05T17:14:09.712238+00:00",
+              "first_seen": "2026-09-05T17:14:09.712238+00:00",
+              "year": "2015",
+              "price_history": [
+                {
+                  "price": "$55.00",
+                  "date": "2026-09-05T17:14:09.712238+00:00"
+                }
+              ]
             }
           ],
           "sources": [
+            "pipestud.com",
             "4noggins.com"
           ]
         }
       ],
       "years": [
-        "1993"
+        "1993",
+        "2015"
       ],
-      "source": "4noggins.com"
+      "source": "Multiple sources"
     },
     {
       "id": "pcca|samovar",
@@ -102110,6 +103380,42 @@
         "1992"
       ],
       "source": "4noggins.com"
+    },
+    {
+      "id": "perjensen|brothersinarms",
+      "brand": "Per Jensen",
+      "blend": "Brothers In Arms",
+      "display_name": "Per Jensen Brothers In Arms",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Per Jensen - Brothers In Arms - Opened - single bowl smoked",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/off-loading-a-bit-of-tobacco.45636/unread",
+              "price": "$13",
+              "last_updated": "2026-12-09T07:38:17.748718+00:00",
+              "first_seen": "2026-12-08T18:52:31-05:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$13",
+                  "date": "2026-12-08T18:52:31-05:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
     },
     {
       "id": "perjensen|kingswatch",
@@ -104111,6 +105417,84 @@
       "years": [
         "2020"
       ],
+      "source": "Speak-Easy.Club"
+    },
+    {
+      "id": "peterson|mildmixture",
+      "brand": "Peterson",
+      "blend": "Mild Mixture",
+      "display_name": "Peterson Mild Mixture",
+      "sources": [
+        "pipestud.com"
+      ],
+      "sizes": [
+        {
+          "quantity": "50g",
+          "members": [
+            {
+              "name": "Murray’s Original Peterson Mild Mixture 50g tin – Year 1994",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/murrays-original-peterson-mild-mixture-50g-tin-year-1994/",
+              "price": "$50.00",
+              "last_updated": "2026-08-29T17:13:41.194929+00:00",
+              "first_seen": "2026-08-29T17:13:41.194929+00:00",
+              "year": "1994",
+              "price_history": [
+                {
+                  "price": "$50.00",
+                  "date": "2026-08-29T17:13:41.194929+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "pipestud.com"
+          ]
+        }
+      ],
+      "years": [
+        "1994"
+      ],
+      "source": "pipestud.com"
+    },
+    {
+      "id": "peterson|mymixture965",
+      "brand": "Peterson",
+      "blend": "My Mixture 965",
+      "display_name": "Peterson My Mixture 965",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Peterson My Mixture 965",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$13.00",
+              "last_updated": "2026-11-19T07:38:30.367136+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$15.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                },
+                {
+                  "price": "$13.00",
+                  "date": "2026-11-19T07:38:30.367136+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
       "source": "Speak-Easy.Club"
     },
     {
@@ -121021,6 +122405,42 @@
       "source": "pipestud.com"
     },
     {
+      "id": "sillems|commodoreflake",
+      "brand": "Sillem's",
+      "blend": "Commodore Flake",
+      "display_name": "Sillem's Commodore Flake",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Sillem's Commodore Flake",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$15.00",
+              "last_updated": "2026-10-12T06:38:13.563555+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$15.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
       "id": "sillems|copenhagenblend",
       "brand": "Sillem's",
       "blend": "Copenhagen Blend",
@@ -121872,6 +123292,42 @@
       ],
       "years": [],
       "source": "Tinbids Auction (Sold)"
+    },
+    {
+      "id": "smokerspride|cherry",
+      "brand": "Smoker's Pride",
+      "blend": "Cherry",
+      "display_name": "Smoker's Pride Cherry",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "1.25oz",
+          "members": [
+            {
+              "name": "-Smokers Pride Cherry 1.25 oz",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/codger-blends-mostly-captain-black-seriously-half-and-half-misc-others.45555/unread",
+              "price": "$3",
+              "last_updated": "2026-11-22T07:38:15.004083+00:00",
+              "first_seen": "2026-11-21T15:13:28-05:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$3",
+                  "date": "2026-11-21T15:13:28-05:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
     },
     {
       "id": "smokerspride|whiskey",
@@ -124416,6 +125872,42 @@
       "source": "Speak-Easy.Club"
     },
     {
+      "id": "supervalue|blackandgold",
+      "brand": "Super Value",
+      "blend": "Black and Gold",
+      "display_name": "Super Value Black and Gold",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "12oz",
+          "members": [
+            {
+              "name": "-Super Value Black and Gold 12 oz",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/codger-blends-mostly-captain-black-seriously-half-and-half-misc-others.45555/unread",
+              "price": "$15",
+              "last_updated": "2026-11-22T07:38:15.004083+00:00",
+              "first_seen": "2026-11-21T15:13:28-05:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$15",
+                  "date": "2026-11-21T15:13:28-05:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
       "id": "sutliff|1mmixture",
       "brand": "Sutliff",
       "blend": "1-M Mixture",
@@ -124677,6 +126169,57 @@
         "2023"
       ],
       "source": "Multiple sources"
+    },
+    {
+      "id": "sutliff|507sstovedvirginia",
+      "brand": "Sutliff",
+      "blend": "507-S Stoved Virginia",
+      "display_name": "Sutliff 507-S Stoved Virginia",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Sutliff 507s 1b Bag",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/not-baba%E2%80%99s-tobaccos-4-sale.45570/unread",
+              "price": "$55",
+              "last_updated": "2026-11-25T07:38:14.404427+00:00",
+              "first_seen": "2026-11-24T22:14:30-05:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$55",
+                  "date": "2026-11-24T22:14:30-05:00"
+                }
+              ]
+            },
+            {
+              "name": "Sutliff 507S      pound",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/wts-various.45382/unread",
+              "price": "$60",
+              "last_updated": "2026-10-16T06:38:16.576247+00:00",
+              "first_seen": "2026-10-15T23:57:39+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$60",
+                  "date": "2026-10-15T23:57:39+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
     },
     {
       "id": "sutliff|512balkanii",
@@ -127820,6 +129363,46 @@
       "source": "Tinbids Auction (Sold)"
     },
     {
+      "id": "sutliff|crumblekakeenglishno1",
+      "brand": "Sutliff",
+      "blend": "Crumble Kake English No. 1",
+      "display_name": "Sutliff Crumble Kake English No. 1",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Sutliff Crumble Kake English #1",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$13.00",
+              "last_updated": "2026-11-19T07:38:30.367136+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$15.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                },
+                {
+                  "price": "$13.00",
+                  "date": "2026-11-19T07:38:30.367136+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
       "id": "sutliff|crumblekakeorchardmist",
       "brand": "Sutliff",
       "blend": "Crumble Kake Orchard Mist",
@@ -128761,8 +130344,46 @@
       ],
       "sizes": [
         {
+          "quantity": "4oz",
+          "members": [
+            {
+              "name": "Balkan S957 match (4oz) ~",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sutliff-bulk.45523/unread",
+              "price": "$20",
+              "last_updated": "2026-11-19T07:38:30.367136+00:00",
+              "first_seen": "2026-11-14T18:39:04-05:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$20",
+                  "date": "2026-11-14T18:39:04-05:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        },
+        {
           "quantity": "8oz",
           "members": [
+            {
+              "name": "Balkan S957 match (8oz) ~",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sutliff-bulk.45523/unread",
+              "price": "$30",
+              "last_updated": "2026-11-19T07:38:30.367136+00:00",
+              "first_seen": "2026-11-14T18:39:04-05:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$30",
+                  "date": "2026-11-14T18:39:04-05:00"
+                }
+              ]
+            },
             {
               "name": "Sutliff Match Balkan Sobranie - 8oz - 2 available @",
               "source": "Speak-Easy.Club",
@@ -130051,9 +131672,33 @@
       "blend": "SPC Down Yonder",
       "display_name": "Sutliff SPC Down Yonder",
       "sources": [
-        "Tinbids Auction (Sold)"
+        "Tinbids Auction (Sold)",
+        "Speak-Easy.Club"
       ],
       "sizes": [
+        {
+          "quantity": "2oz",
+          "members": [
+            {
+              "name": "Down Yonder 2oz",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/spc-tins-no-flipping.45076/unread",
+              "price": "$25",
+              "last_updated": "2026-08-23T06:38:14.464067+00:00",
+              "first_seen": "2026-08-22T16:56:29+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$25",
+                  "date": "2026-08-22T16:56:29+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        },
         {
           "quantity": "",
           "members": [
@@ -130096,7 +131741,7 @@
       "years": [
         "2023"
       ],
-      "source": "Tinbids Auction (Sold)"
+      "source": "Multiple sources"
     },
     {
       "id": "sutliff|spcgallopinggertie",
@@ -130196,6 +131841,42 @@
       ],
       "years": [],
       "source": "Tinbids Auction (Sold)"
+    },
+    {
+      "id": "sutliff|spcgivemeliberty",
+      "brand": "Sutliff",
+      "blend": "SPC Give Me Liberty",
+      "display_name": "Sutliff SPC Give Me Liberty",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "4oz",
+          "members": [
+            {
+              "name": "Give Me Liberty 4oz",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/spc-tins-no-flipping.45076/unread",
+              "price": "$35",
+              "last_updated": "2026-08-23T06:38:14.464067+00:00",
+              "first_seen": "2026-08-22T16:56:29+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$35",
+                  "date": "2026-08-22T16:56:29+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
     },
     {
       "id": "sutliff|spchogshead",
@@ -130711,6 +132392,42 @@
         "2020"
       ],
       "source": "Multiple sources"
+    },
+    {
+      "id": "sutliff|spcphantomprivateer",
+      "brand": "Sutliff",
+      "blend": "SPC Phantom Privateer",
+      "display_name": "Sutliff SPC Phantom Privateer",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "2oz",
+          "members": [
+            {
+              "name": "Seattle Pipe Club Phantom Privateer (2 oz)",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/jjb224s-cellar-fire-sale-sold.45179/unread",
+              "price": "$16",
+              "last_updated": "2026-09-10T06:38:18.058315+00:00",
+              "first_seen": "2026-09-09T14:42:25+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$16",
+                  "date": "2026-09-09T14:42:25+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
     },
     {
       "id": "sutliff|spcpikeplace",
@@ -136202,6 +137919,42 @@
       "source": "Speak-Easy.Club"
     },
     {
+      "id": "watchcity|noreaster",
+      "brand": "Watch City",
+      "blend": "Nor'easter",
+      "display_name": "Watch City Nor'easter",
+      "sources": [
+        "Speak-Easy.Club"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Watch City Cigar (WCC) Northeaster",
+              "source": "Speak-Easy.Club",
+              "url": "https://speak-easy.club/threads/sunday-cellar-clean-out-sale.45358/unread",
+              "price": "$22.00",
+              "last_updated": "2026-10-12T06:38:13.563555+00:00",
+              "first_seen": "2026-10-11T22:31:05+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$22.00",
+                  "date": "2026-10-11T22:31:05+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Speak-Easy.Club"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Speak-Easy.Club"
+    },
+    {
       "id": "watchcity|oldblackmagic",
       "brand": "Watch City",
       "blend": "Old Black Magic",
@@ -137170,6 +138923,36 @@
               ]
             },
             {
+              "name": "Wessex Dark Flake 50g tins – Year 2014",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/wessex-dark-flake-50g-tins-year-2014-2/",
+              "price": "$45.00",
+              "last_updated": "2026-08-29T17:13:41.194929+00:00",
+              "first_seen": "2026-08-29T17:13:41.194929+00:00",
+              "year": "2014",
+              "price_history": [
+                {
+                  "price": "$45.00",
+                  "date": "2026-08-29T17:13:41.194929+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Wessex Dark Flake 50g tin – Year 2016",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/wessex-dark-flake-50g-tin-year-2016/",
+              "price": "$45.00",
+              "last_updated": "2026-09-12T17:13:35.473848+00:00",
+              "first_seen": "2026-09-12T17:13:35.473848+00:00",
+              "year": "2016",
+              "price_history": [
+                {
+                  "price": "$45.00",
+                  "date": "2026-09-12T17:13:35.473848+00:00"
+                }
+              ]
+            },
+            {
               "name": "Wessex Dark Flake 50g tins – Year 2016",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/wessex-dark-flake-50g-tins-year-2016/",
@@ -137461,6 +139244,7 @@
         "2009",
         "2011",
         "2012",
+        "2014",
         "2016",
         "2017",
         "2020"
@@ -139216,6 +141000,7 @@
     "Solani Aged Burley Flake 50g tins – Year 2018": "solani|agedburleyflake656",
     "Peterson’s Sherlock Holmes 50g tin – Year 2007": "peterson|sherlockholmes",
     "Ferndown Mild Brown 50g tin – Year 1999": "ferndown|mildbrown",
+    "ASTLEYS No. 88 Full Virginia Ready-Rubbed 50g tin – Year 2014": "astleys|no88fullvirginiareadyrubbed",
     "Samuel Gawith Balkan Flake 50g tin – Year 2007": "samuelgawith|balkanflake",
     "Mac Baren’s HH Rustica 100g tin – Year 2020 (Out of Production)": "macbaren|hhrustica",
     "Stokkebye’s 4th Generation 1931 in a 100g tin – Year 2012": "erikstokkebye|4thgeneration1931",
@@ -139254,6 +141039,7 @@
     "Mac Baren’s Golden Extra 3-1-1/2 oz tins – Year 2002 – Swisher Import era": "macbaren|goldenextra",
     "Dan Tobacco’s Patriot Flake 50g tins – Year 2003": "dantobacco|patriotflake",
     "Headquarter English Blend 50g tin – 1960’s or 1970’s era": "headquarter|englishblend",
+    "Orlik Captain Black 50g tin – 1960’s or 1970’s era": "captainblack|original",
     "Von Eicken’s Mixture No. 47 in a 50g tin – 1960’s or 1970’s era": "voneicken|mixtureno47",
     "Plenty of Gold 50g tins – 1960’s or 1970’s era": "plentyofgold|plentyofgold",
     "Chacom Blend No. 34 Honey Dew 50g tins – 1960’s or 1970’s era": "chacom|honeydewno34",
@@ -139278,6 +141064,7 @@
     "Mac Baren’s HH Vintage Syr. Latakia One-Pound Vacuum Sealed Bags – Year 2015": "macbaren|hhvintagesyrian",
     "Hearth & Home’s Bengal Slices 50g tins – Year 2020": "sutliff|bengalslices",
     "Orlik Golden Sliced 100g tins – Year 2009": "orlik|goldensliced",
+    "Orlik’s Award Winning LEO 50g tins – Year 2012": "orlik|leo",
     "Dan Tobacco’s Hamborger Veermaster Virginia Flake 50g tins – Year 2010": "dantobacco|hamborgerveermaster",
     "Mac Baren’s Navy Flake 100g tins – Year 2007": "macbaren|navyflake",
     "Mac Baren HH Vintage Syr. Latakia 3-1/2oz tins – First Year 2006 Production": "macbaren|hhvintagesyrian",
@@ -139313,6 +141100,7 @@
     "Solani Aged Burley Flake 50g tin – Year 2013": "solani|agedburleyflake656",
     "Wessex Red Virginia Flake 50g tin – Year 2015": "wessex|redvirginiaflake",
     "Dunhill De Luxe Navy Rolls 50g tins – Year 2017": "dunhill|deluxenavyrolls",
+    "Dan Tobacco’s Da Vinci 50g tin – Year 2003": "dantobacco|davinci",
     "PCCA JAZZ 50g tin – Year 1995 & Made by McClelland’s": "pcca|jazz",
     "Wessex Classic Virginia 50g tin – Year 2012": "wessex|classicva",
     "G.L. Pease Classic Collection Stratford 2oz tin – First Year 2003 Production": "glpease|stratford",
@@ -139603,6 +141391,7 @@
     "Samuel Gawith Best Brown Flake 50g tin – Year 2012": "samuelgawith|bestbrownflake",
     "Samuel Gawith Balkan Flake 50g tin – Year 2012": "samuelgawith|balkanflake",
     "Samuel Gawith Full Virginia Flake 50g tin – Year 2012": "samuelgawith|fullvirginiaflake",
+    "Astleys Original London Made No.1 in a 50g tin – 1990’s era": "astleys|no1",
     "Germain’s Smoker’s Haven IN – B-TWEEN Mixture 2oz tin – Year 2019": "smokershaven|inbtweenmixture",
     "Lane Limited’s Edgeworth Ready-Rubbed 14oz tin – Year 2007": "lanelimited|edgeworthreadyrubbed",
     "Germain’s Smoker’s Haven Our Best Blend 2oz tin – Year 2018": "smokershaven|ourbestblend",
@@ -139704,6 +141493,7 @@
     "Ashton Syr. Latakia Artisan’s Blend 50g tins – Years 2014 & 2015": "ashton|artisansblend",
     "Samuel Gawith Golden Glow 50g tin – Year 2016": "samuelgawith|goldenglow",
     "Gawith Hoggarth Balkan Mixture 50g tins – Year 2014": "gawithhoggarthco|balkanmixture",
+    "A. Broches & Co. Spinnaker Medium 50g  tin- 1960’s era": "abrochesco|spinnakermedium",
     "Wessex Golden Virginia Flake 50g tin – Year 2014 (Lot #2)": "wessex|goldenvirginiaflake",
     "Douwe Egberts of Holland House Blend Aromatic 2oz tins – 1970’s era (One Tin Per Customer)": "douweegberts|hollandhouseblendaromatic",
     "Brebbia No. 9 Syr. Latakia Flake 50g tins – Year 2014 & Made by Planta": "brebbia|latakiaflakeno9",
@@ -139797,6 +141587,7 @@
     "McClelland’s Personal Reserve Series Blackwoods Flake 100g tin W/ Dent – Year 2015": "mcclelland|blackwoodsflake",
     "McClelland’s Ashton Revival Series Pebblecut 50g tin – Year 2010": "ashton|pebblecut",
     "McClelland’s Ashton Revival Series Black Parrot 50g tin – Year 2010": "ashton|blackparrot",
+    "McClelland’s Nording Hunter Blend Fox Hound 50g tin – Year 2001": "nording|hunterblendfoxhound",
     "Sutliff  Limited Edition Red Virginia Crumble Kake 50g tins – Year 2018": "sutliff|crumblekakeredvirginias",
     "Germain’s Brown Flake 50g tins – Year 2009": "jfgermain|brownflake",
     "Cornell & Diehl Small Batch Sansepolcro 2oz tin – Year 2016": "cornelldiehl|smallbatchsansepolcro",
@@ -139841,6 +141632,7 @@
     "Stokkebye’s 4th Generation Straight Virginia Blend #1855 in 50g tins – Year 2014": "erikstokkebye|1855",
     "Mac Baren’s Mixture Flake 100g tins – Year 2014": "macbaren|mixtureflake",
     "Stokkebye’s 4th Generation Straight Virginia Blend #1855 in a 100g tin – Year 2012": "erikstokkebye|1855",
+    "Wessex Dark Flake 50g tin – Year 2016": "wessex|brigadecampaigndarkflake",
     "Robert Lewis Wingfield Mixture 50g tin – Year 2012": "robertlewis|wingfieldmixture",
     "Ashton Gold Rush 50g tins – Year 2011 & Made by Kopp": "ashton|goldrush",
     "Robert McConnell’s Original Red Virginia W/ Perique 50g tin – Year 2006": "robertmcconnell|redvirginia",
@@ -139896,6 +141688,7 @@
     "Fribourg & Treyer Cut Virginia Plug 50g tins – Year 2013": "fribourgtreyer|cutvirginiaplug",
     "Reiner’s Blend No. 71, Long Golden Flake 100g tin – Year 2009": "reiner|longgoldenflake",
     "McClelland’s Wilderness Syr. Latakia 50g tin – Year 2011": "mcclelland|wilderness",
+    "McClelland’s UPCA Panache 50g tin – Year 2015": "pcca|panache",
     "McClelland’s Award Winning Blue Mountain 50g tin – Year 2012": "mcclelland|bluemountain",
     "Cornell & Diehl’s Syr. Latakia Santa’s Mistake 2oz tin – Year 2004": "cornelldiehl|santasmistake",
     "Solani Syr. Latakia No 779 in a 50g tin – Year 2009": "solani|779",
@@ -139924,6 +141717,7 @@
     "McClelland’s Balkan Beauty 50g tin – Year 2016": "mcclelland|balkanbeauty",
     "John Cotton’s Honeydew 50g tin – Made From 1968-1972 by Orlik": "johncottons|honeydew",
     "McClelland’s 3 Oaks Syr. Latakia 50g tins – Year 2011": "mcclelland|3oakssyrian",
+    "McClelland’s 3 Oaks 50g tin – Years 2009 & 2010": "mcclelland|3oaksoriginalblend",
     "McClelland’s Grand Oriental Series Yenice Agonya 50g tins – First Year 2007 Production": "mcclelland|grandorientalsyeniceagonya",
     "Cornell & Diehl Kajun Kake Virginia / Perique 8oz tin – Year 2016": "cornelldiehl|kajunkake",
     "Samuel Gawith Full Virginia Flake 50g tin – Year 2010": "samuelgawith|fullvirginiaflake",
@@ -139963,6 +141757,7 @@
     "Gallaher’s Mellow Virginia 50g tin – 1970’s era": "gallahers|mellowvirginia",
     "Japan Tobacco Corp. Momoyama 50g tin – 1990’s era": "japantobacco|momoyama",
     "Van Rossem’s Schippers Tabak 3-1/2oz tins – 1970’s – 1980’s era": "vanrossem|schipperstabak",
+    "Wessex Dark Flake 50g tins – Year 2014": "wessex|brigadecampaigndarkflake",
     "Theodorus Niemeyer Spinnaker 2oz tin – 1960’s – 1970’s era": "theodorusniemeyer|spinnaker",
     "Tavern Tobacco Company’s Rose of Zanzibar 50g tin – Year 2003 & Made by Samuel Gawith": "taverntobaccocompany|roseofzanzibar",
     "Murray’s Irish Whiskey blend 50g tin – Year 1963": "murrays|irishwhiskeyblend",
@@ -139980,6 +141775,7 @@
     "Pease Caravan 2oz tin – Year 2009": "glpease|caravan",
     "Hearth & Home Marquee Series Viprati 50g tin – Year 2014": "hearthhome|viprati",
     "Dan Tobacco’s Sweet Vanilla Honeydew 50g tin – Year 2003": "dantobacco|sweetvanillahoneydew",
+    "Murray’s Original Peterson Mild Mixture 50g tin – Year 1994": "peterson|mildmixture",
     "Samuel Gawith Bracken Flake 50g tin – Year 2008 (Out of Production)": "samuelgawith|brackenflake",
     "Hermit Tobacco’s Pink Champagne 50g tin – Year 2003": "hermittobacco|pinkchampagne",
     "Hermit Tobacco’s Midnight Lace 50g tin – Year 2003": "hermittobacco|midnightlace",
@@ -142855,17 +144651,31 @@
     "Wessex: BURLEY SLICE 50g 2014 - C": "wessex|burleyslice",
     "Wessex: GOLD SLICE 1.5oz 2017 - C": "wessex|goldslice",
     "William Taylor Ashton:  OLD LONDON PEBBLE CUT 100g 1985- C": "ashton|oldlondonpebblecut",
+    "Per Jensen - Brothers In Arms - Opened - single bowl smoked": "perjensen|brothersinarms",
     "Cornell & Deihl - Sun Bear Bourbon Cask 2026 - Opened - single bowl smoked": "cornelldiehl|sunbearbourboncask",
     "Cornell & Deihl - Toscano Maestro Puccini - Unopened": "toscano|maestropuccini",
+    "Cornell & Deihl - Mad Fiddler Flake - Opened - single bowl smoked": "cornelldiehl|madfiddlerflake",
+    "Cornell & Deihl - Visions of Celephaïs - Opened - single bowl smoked": "cornelldiehl|visionsofcelephas",
+    "Captain Earle's Nightwatch - Unopened": "captainearles|nightwatch",
     "G.L. Pease - JackKnife Plug - Unopened": "glpease|jackknifeplug",
     "Cornell & Deihl - Carolina Red Flake w/ Perique - 2025 - Have a bunch jarred so letting a tin go - unopened": "cornelldiehl|carolinaredflakewithperique",
     "McClelland 5100 1oz (": "mcclelland|5100redcake",
     "Mac Baren Navy Flake 3.5oz (": "macbaren|navyflake",
     "4th Gen Evening Flake 1.5lb Box (": "erikstokkebye|eveningflake",
     "HH Pure Virginia 1lb Box (": "macbaren|hhpurevirginia",
+    "Evening Flake x1": "erikstokkebye|eveningflake",
     "SG Brown #4 6.2oz x1": "samuelgawith|brownno4",
+    "Sutliff 507s 1b Bag": "sutliff|507sstovedvirginia",
+    "-Captain Black White 7 oz tin": "captainblack|white",
+    "-Captain Black Royal 7 oz tin": "captainblack|royal",
     "-Half and Half 7 oz tin": "halfandhalf|halfandhalf",
+    "-Smokers Pride Cherry 1.25 oz": "smokerspride|cherry",
+    "-Super Value Black and Gold 12 oz": "supervalue|blackandgold",
     "Peterson University Flake": "peterson|universityflake",
+    "Sutliff Crumble Kake English #1": "sutliff|crumblekakeenglishno1",
+    "Peterson My Mixture 965": "peterson|mymixture965",
+    "Cobblestone High Spirits Whiskey": "cobblestone|whiskey",
+    "G.L. Pease Géométrie": "glpease|gomtrie",
     "G.L. Pease Navigator": "glpease|navigator",
     "G.L. Pease Montgomery": "glpease|montgomery",
     "G.L. Pease JackKnife Plug": "glpease|jackknifeplug",
@@ -142876,14 +144686,22 @@
     "G.L. Pease Sextant": "glpease|sextant",
     "G.L. Pease Chelsea Morning": "cornelldiehl|chelseamorning",
     "G.L. Pease Gaslight": "glpease|gaslight",
+    "Cornell & Diehl Orient Express": "cornelldiehl|orientexpress",
+    "Germain's Royal Jersey Original Latakia Mixture": "jfgermain|royaljerseylatakia",
     "Germain's King Charles": "jfgermain|kingcharlesmixture",
     "Germain's Royal Jersey Cavendish & Virginia": "jfgermain|royaljerseycavendishvirginia",
     "Germain's Royal Jersey Dark Cavendish": "jfgermain|royaljerseydarkcavendish",
+    "Balkan S957 match (4oz) ~": "sutliff|matchbalkansobranie",
+    "Balkan S957 match (8oz) ~": "sutliff|matchbalkansobranie",
     "Match Victorian (8oz) ~": "sutliff|matchvictorian",
     "Christmas Cheer 2016": "mcclelland|christmascheer",
+    "Millennium 2000": "pcca|newmillennium",
     "HH Pure Va 100g Sleeve": "macbaren|hhpurevirginia",
+    "Sutliff 507S      pound": "sutliff|507sstovedvirginia",
+    "$th Gen Twilite mixture pound": "erikstokkebye|twilight",
     "Ennerdale flake": "gawithhoggarthco|ennerdaleflake",
     "Firedance flake": "samuelgawith|firedanceflake",
+    "tins Bankside  2018": "glpease|bankside",
     "PS Luxurey twist flake  2022    22ounces": "peterstokkebye|luxurytwistflake",
     "Maltese Falcon 8oz Tin": "glpease|maltesefalcon",
     "WTS 2015 Penzance, I have 1.4 oz left,": "esoterica|penzance",
@@ -142891,13 +144709,24 @@
     "Mac Baren Golden Extra": "macbaren|goldenextra",
     "Mac Baren HH Latakia Flake": "macbaren|hhlatakiaflake",
     "Mr. Christian's (KBV) Scare O'Matic": "kenbyronventures|mrchristiansscareomaticlicoricecream",
+    "KBV Sword & Board Golden Age": "kenbyronventures|swordboardgoldenage",
+    "Mr. Christian's (KBV) Raven Eye Flake": "kenbyronventures|ravenseyes",
+    "KBV Sword & Board Dwarven Mine": "kenbyronventures|swordboarddwarvenmine",
     "Ken Byron Ventures Van Gogh": "kenbyronventures|vangogh",
+    "Ken Byron Ventures B. Frog's Showtime": "kenbyronventures|bfrogsshowtime",
+    "Ken Byron Ventures Handsome Stranger": "kenbyronventures|handsomestranger",
+    "Ken Byron Ventures B. Frog's Colonial Reserve": "kenbyronventures|bfrogscolonialreserve",
+    "Ken Byron Ventures Oriental Affair": "kenbyronventures|orientalaffair",
     "Hearth & Home Bright Night": "hearthhome|brightnight",
+    "Hearth & Home Home Sweet Home": "hearthhome|homesweethome",
+    "Former's Cross Grain Flake": "former|crossgrainflake",
     "Fribourg & Treyer Cut Virginia Plug": "fribourgtreyer|cutvirginiaplug",
     "Robert McConnell Original Scottish Cake": "robertmcconnell|scottishcake",
+    "4th Generation 1855 (Erik Peter's Blend)": "erikstokkebye|1855",
     "Brebbia Latakia Flake No. 9": "brebbia|latakiaflakeno9",
     "Mac Baren Plumcake": "macbaren|plumcake",
     "Dan Tobacco Tordenskjold Virginia Slices": "dantobacco|tordenskjoldvirginiaslices",
+    "Dan Tobacco Da Vinci": "dantobacco|davinci",
     "Dan Tobacco Old Ironsides": "dantobacco|oldironsides",
     "Hearth & Home Viprati": "hearthhome|viprati",
     "G.L. Pease Fillmore": "glpease|fillmore",
@@ -142908,8 +144737,12 @@
     "Samuel Gawith Balkan Flake": "samuelgawith|balkanflake",
     "Sutliff Crumble Kake Red Virginia": "sutliff|crumblekakeredvirginias",
     "Sutliff Crumble Kake Va Perique": "sutliff|crumblekakevirginiaperique",
+    "Sillem's Commodore Flake": "sillems|commodoreflake",
+    "The Country Squire (TCS) Shepherd's Pie": "countrysquire|shepherdspie",
+    "Watch City Cigar (WCC) Northeaster": "watchcity|noreaster",
     "Reiner Golden Flake (\"R Gold\")": "reiner|longgoldenflake",
     "Germain's 'Bridge Old Brown Flake": "jfgermain|bridgeoldbrownflake",
+    "McClelland JUPCA Venture Forth": "mcclelland|ventureforth",
     "Per Georg Jensen Signature Series Paradoxical": "sutliff|paradoxical",
     "Per Georg Jensen Signature Series Eccentric": "sutliff|eccentric",
     "GL Pease Quiet Night": "glpease|quietnights",
@@ -142932,22 +144765,29 @@
     "Orlik Golden Sliced": "orlik|goldensliced",
     "Dunhill My Mixture 965": "dunhill|mymixtureno965",
     "Dunhill Elizabethan Mixture": "dunhill|elizabethanmixture",
+    "Mac Baren Cube Bronze": "macbaren|cubebronze",
+    "Mac Baren Halberg Yellow": "macbaren|halbergyellow",
     "Esoterica Dorchester (2 oz)": "esoterica|dorchester",
     "Esoterica And So To Bed (2 oz)": "esoterica|andsotobed",
     "Wessex Campaign Dark Flake (50g)": "wessex|brigadecampaigndarkflake",
     "Sutliff Cringle Flake Holiday Edition 2021 (50g)": "sutliff|cringleflakeholidayedition",
     "HU Haymaker (50g)": "hutobacco|haymaker",
+    "HU Tillerman (50g)": "hutobacco|tillerman",
     "HU Moroccan Bazaar (50g)": "hutobacco|moroccanbazaar",
     "Samuel Gawith Cabbie's Mixture (50g)": "samuelgawith|cabbiesmixture",
     "Solani Blend 633 (50g)": "solani|633",
     "Sutliff Cringle Flake Holiday Edition 2023 (50g)": "sutliff|cringleflakeholidayedition",
     "Capstan Original Navy Cut Blue (50g)": "macbaren|capstanblue",
     "Mac B9aren HH Old Dark Fired (50g)": "macbaren|hholddarkfired",
+    "Seattle Pipe Club Phantom Privateer (2 oz)": "sutliff|spcphantomprivateer",
     "Orlik Golden Sliced (50g)": "orlik|goldensliced",
     "Dark Plug 500g": "gawithhoggarthco|darkplug",
     "Bosun Cut Plug – 5 oz.": "gawithhoggarthco|bosuncutplug",
+    "– Brown Flake Aro – 6 oz": "gawithhoggarthco|brownflakearomatic",
     "Galloping Gertie": "sutliff|spcgallopinggertie",
     "Roll Cake 100g": "macbaren|rollcake",
+    "Give Me Liberty 4oz": "sutliff|spcgivemeliberty",
+    "Down Yonder 2oz": "sutliff|spcdownyonder",
     "tin of c&d XX flake": "cornelldiehl|spcom20thanniversaryxxflake",
     "tin of c&d Carolina red flake with perique": "cornelldiehl|carolinaredflakewithperique",
     "tin of Orlik dark strong Kentucky": "orlik|darkstrongkentucky",
@@ -142963,6 +144803,7 @@
     "Ennerdale Flake – 4 oz": "gawithhoggarthco|ennerdaleflake",
     "8oz WCC Masshole": "watchcity|massholeflake",
     "MB Virginia Flake": "macbaren|virginiaflake",
+    "John Cotton Virginia": "johncottons|doublepressedvirginia",
     "F&T Virginia cut plug": "fribourgtreyer|cutvirginiaplug",
     "Peterson Royal Yacht": "peterson|royalyacht",
     "Wessex gold slice": "wessex|goldslice",
@@ -142985,6 +144826,7 @@
     "3oz LGF": "reiner|longgoldenflake",
     "1lb mb Virginia flake": "macbaren|virginiaflake",
     "Janneman flake": "hutobacco|jannemanflake",
+    "Presbyterian": "macbaren|presbyterianmixture",
     "Prince Albert": "princealbert|originalblend",
     "Crumble Cake": "sutliff|crumblekake",
     "Balkan Sasieni": "stg|balkansasieni",
