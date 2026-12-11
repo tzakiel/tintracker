@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10T23:18:22.893472+00:00",
+  "generated": "2026-12-11T05:12:28.666133+00:00",
   "stats": {
-    "total_listings": 11516,
-    "excluded_multipacks": 2953,
+    "total_listings": 11563,
+    "excluded_multipacks": 2969,
     "total_tins": 1503,
     "multi_member_tins": 774,
     "listings_in_groups": 4451,
@@ -128551,6 +128551,33 @@
               ]
             },
             {
+              "name": "Discontinued, Sutliff Cringle Flake 2023",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/261302/",
+              "price": "$60.00",
+              "last_updated": "2026-12-11T05:00:26.528330+00:00",
+              "first_seen": "2026-07-21T09:22:24+00:00",
+              "year": "2023",
+              "price_history": [
+                {
+                  "price": "$40.00",
+                  "date": "2026-07-21T09:22:24+00:00"
+                },
+                {
+                  "price": "$58.00",
+                  "date": "2026-09-12T16:00:21.248280+00:00"
+                },
+                {
+                  "price": "$80.00",
+                  "date": "2026-09-26T04:00:29.993323+00:00"
+                },
+                {
+                  "price": "$60.00",
+                  "date": "2026-12-11T05:00:26.528330+00:00"
+                }
+              ]
+            },
+            {
               "name": "Cringle Flake 2023 (12 year old Virginias & 22 Year Old Perique)",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/242141/",
@@ -128566,29 +128593,6 @@
                 {
                   "price": "$88.88",
                   "date": "2026-10-23T16:00:25.255437+00:00"
-                }
-              ]
-            },
-            {
-              "name": "Discontinued, Sutliff Cringle Flake 2023",
-              "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/233607/",
-              "price": "$80.00",
-              "last_updated": "2026-09-26T04:00:29.993323+00:00",
-              "first_seen": "2026-07-21T09:22:24+00:00",
-              "year": "2023",
-              "price_history": [
-                {
-                  "price": "$40.00",
-                  "date": "2026-07-21T09:22:24+00:00"
-                },
-                {
-                  "price": "$58.00",
-                  "date": "2026-09-12T16:00:21.248280+00:00"
-                },
-                {
-                  "price": "$80.00",
-                  "date": "2026-09-26T04:00:29.993323+00:00"
                 }
               ]
             },
@@ -139587,6 +139591,25 @@
           "quantity": "50g",
           "members": [
             {
+              "name": "Wessex Burley Slice - 50g",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/259876/",
+              "price": "$55.00",
+              "last_updated": "2026-12-11T05:00:26.528330+00:00",
+              "first_seen": "2026-07-27T19:30:14+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$48.00",
+                  "date": "2026-07-27T19:30:14+00:00"
+                },
+                {
+                  "price": "$55.00",
+                  "date": "2026-12-11T05:00:26.528330+00:00"
+                }
+              ]
+            },
+            {
               "name": "Wessex Burley Slice 50g Tin",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/214760/",
@@ -139602,21 +139625,6 @@
                 {
                   "price": "$45.00",
                   "date": "2026-08-11T04:00:27.216448+00:00"
-                }
-              ]
-            },
-            {
-              "name": "Wessex Burley Slice - 50g",
-              "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/239705/",
-              "price": "$48.00",
-              "last_updated": "2026-07-28T04:00:32.783470+00:00",
-              "first_seen": "2026-07-27T19:30:14+00:00",
-              "year": "",
-              "price_history": [
-                {
-                  "price": "$48.00",
-                  "date": "2026-07-27T19:30:14+00:00"
                 }
               ]
             },
@@ -142392,6 +142400,8 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Discontinued, Sutliff Cringle Flake 2023": "sutliff|cringleflake",
+    "Wessex Burley Slice - 50g": "wessex|burleyslice",
     "Sutliff 1849": "sutliff|1849",
     "Esoterica Dorchester 2oz Tin Released 2025": "esoterica|dorchester",
     "Esoterica Margate 2oz Tin Released 2025": "esoterica|margate",
@@ -142489,7 +142499,6 @@
     "Margate": "esoterica|margate",
     "Peterson 3-Sweet Killarney": "peterson|sweetkillarney",
     "Sutliff Cringle Flake 2024": "sutliff|cringleflake",
-    "Discontinued, Sutliff Cringle Flake 2023": "sutliff|cringleflake",
     "Capstan Gold Navy Cut - 50g": "macbaren|capstangoldflake",
     "Vintage McClelland 2016 CHRISTMAS CHEER 100g Sealed Tin": "mcclelland|christmascheer",
     "Esoterica Margate": "esoterica|margate",
@@ -143288,7 +143297,6 @@
     "Dunhill The Aperitif 2017 NR": "dunhill|aperitif",
     "Dunhill Flake 2016 NR": "dunhill|flake",
     "Viprati VA/PER 2022": "hearthhome|viprati",
-    "Wessex Burley Slice - 50g": "wessex|burleyslice",
     "Stanwell 3-Melange": "stanwell|melange",
     "Carter Hall  from 2010’s": "johnmiddleton|carterhall",
     "Esoterica Dorchester tin 2020": "esoterica|dorchester",
