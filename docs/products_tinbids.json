@@ -1,6 +1,810 @@
 {
   "products": [
     {
+      "name": "Cobblestone Café - Black Coffee - 50g",
+      "price": "$30.00",
+      "url": "https://tinbids.com/auction/259980/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-11-25T18:20:16+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$35.00",
+          "date": "2026-11-25T18:20:16+00:00"
+        },
+        {
+          "price": "$30.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Bengal Slices White Label - 50g",
+      "price": "$49.00",
+      "url": "https://tinbids.com/auction/259890/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-11-22T18:55:55+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$50.00",
+          "date": "2026-11-22T18:55:55+00:00"
+        },
+        {
+          "price": "$49.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Plum Cake J.F. Germain",
+      "price": "$102.00",
+      "url": "https://tinbids.com/auction/258860/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-11-17T01:16:08+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$127.00",
+          "date": "2026-11-17T01:16:08+00:00"
+        },
+        {
+          "price": "$102.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Discontinued, Sutliff Cringle Flake 2023",
+      "price": "$60.00",
+      "url": "https://tinbids.com/auction/261302/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-07-21T09:22:24+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$40.00",
+          "date": "2026-07-21T09:22:24+00:00"
+        },
+        {
+          "price": "$58.00",
+          "date": "2026-09-12T16:00:21.248280+00:00"
+        },
+        {
+          "price": "$80.00",
+          "date": "2026-09-26T04:00:29.993323+00:00"
+        },
+        {
+          "price": "$60.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Wessex Burley Slice - 50g",
+      "price": "$55.00",
+      "url": "https://tinbids.com/auction/259876/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-07-27T19:30:14+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$48.00",
+          "date": "2026-07-27T19:30:14+00:00"
+        },
+        {
+          "price": "$55.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Birds of a Feather Series, aged 4 years +",
+      "price": "$85.00",
+      "url": "https://tinbids.com/auction/259855/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-10T18:52:06+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$85.00",
+          "date": "2026-12-10T18:52:06+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Peretti Co.-English D-7485",
+      "price": "$110.00",
+      "url": "https://tinbids.com/auction/259861/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-10T19:25:25+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$110.00",
+          "date": "2026-12-10T19:25:25+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Esoterica Tilbury - 50g",
+      "price": "$95.00",
+      "url": "https://tinbids.com/auction/259893/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-10T21:37:06+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$95.00",
+          "date": "2026-12-10T21:37:06+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2011 Captain Earle's (C&D) Ten Russians, 2 oz, factory sealed",
+      "price": "$26.00",
+      "url": "https://tinbids.com/auction/261289/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T01:33:40+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$32.00",
+          "date": "2026-12-11T01:33:40+00:00"
+        },
+        {
+          "price": "$26.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "c.2009 Rattray's Red Rapparee (Made in EEC label), 50g, factory sealed",
+      "price": "$28.00",
+      "url": "https://tinbids.com/auction/261290/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T01:37:40+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$28.00",
+          "date": "2026-12-11T01:37:40+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2006 Cornell & Diehl Rocking Chair (Butt Head Series), 2 oz, factory sealed",
+      "price": "$24.99",
+      "url": "https://tinbids.com/auction/261296/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T01:53:03+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$24.99",
+          "date": "2026-12-11T01:53:03+00:00"
+        }
+      ]
+    },
+    {
+      "name": "LOT of 3: Fribourg & Treyer Wingate (2000, 2012) + Waterloo No. 2, sealed 50g tins",
+      "price": "$141.00",
+      "url": "https://tinbids.com/auction/261297/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T01:55:29+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$141.00",
+          "date": "2026-12-11T01:55:29+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2016 Sutliff Private Stock, Berkshire",
+      "price": "$60.00",
+      "url": "https://tinbids.com/auction/261301/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:04:28+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$60.00",
+          "date": "2026-12-11T02:04:28+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Captain Earle's Nightwatch, 100g tall tin, factory sealed",
+      "price": "$42.00",
+      "url": "https://tinbids.com/auction/261304/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:10:12+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$42.00",
+          "date": "2026-12-11T02:10:12+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2006 G.L. Pease Barbary Coast (Original Mixtures), 2 oz, factory sealed",
+      "price": "$30.00",
+      "url": "https://tinbids.com/auction/261305/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:12:49+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$30.00",
+          "date": "2026-12-11T02:12:49+00:00"
+        }
+      ]
+    },
+    {
+      "name": "L432 McClelland Oriental Mixtures 50gr No.1 2016, No.6 1990' No.14 2008",
+      "price": "$255.00",
+      "url": "https://tinbids.com/auction/260058/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:14:59+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$255.00",
+          "date": "2026-12-11T02:14:59+00:00"
+        }
+      ]
+    },
+    {
+      "name": "L436 McClelland 50gr Syrian Super Balkan 2004 & Wilderness 2016",
+      "price": "$199.00",
+      "url": "https://tinbids.com/auction/260082/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:29:54+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$199.00",
+          "date": "2026-12-11T02:29:54+00:00"
+        }
+      ]
+    },
+    {
+      "name": "L437 Butera's Royal Vintage 50gr 2017 Mixture Ribbon, Golden Cake, Blended Flake, Dark Stoved",
+      "price": "$455.99",
+      "url": "https://tinbids.com/auction/260090/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:35:29+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$455.99",
+          "date": "2026-12-11T02:35:29+00:00"
+        }
+      ]
+    },
+    {
+      "name": "L438 McClelland 50gr 3 Oaks with Syrian 2010, Samovar 2015",
+      "price": "$200.00",
+      "url": "https://tinbids.com/auction/260093/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:40:35+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$200.00",
+          "date": "2026-12-11T02:40:35+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2 Years+ Aged - Gawith and Hoggarth Rodeo 50g Tin",
+      "price": "$20.00",
+      "url": "https://tinbids.com/auction/260104/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:40:50+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$20.00",
+          "date": "2026-12-11T02:40:50+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x British Woods McClelland",
+      "price": "$142.00",
+      "url": "https://tinbids.com/auction/258827/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:42:59+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$142.00",
+          "date": "2026-12-11T02:42:59+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Dominican Glory McClelland",
+      "price": "$152.00",
+      "url": "https://tinbids.com/auction/258831/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:44:07+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$152.00",
+          "date": "2026-12-11T02:44:07+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Navy Cavendish McClelland",
+      "price": "$204.00",
+      "url": "https://tinbids.com/auction/258835/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:45:33+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$204.00",
+          "date": "2026-12-11T02:45:33+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Deep Hollow McClelland",
+      "price": "$152.00",
+      "url": "https://tinbids.com/auction/258839/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:47:08+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$152.00",
+          "date": "2026-12-11T02:47:08+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Tuscany Pipe Collectors Club of America",
+      "price": "$72.00",
+      "url": "https://tinbids.com/auction/258843/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:48:39+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$72.00",
+          "date": "2026-12-11T02:48:39+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Medal of Honor Lane Limited",
+      "price": "$38.50",
+      "url": "https://tinbids.com/auction/258847/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:50:12+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$38.50",
+          "date": "2026-12-11T02:50:12+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2x Fire Dance Flake Samuel Gawith",
+      "price": "$39.50",
+      "url": "https://tinbids.com/auction/258850/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:51:37+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$39.50",
+          "date": "2026-12-11T02:51:37+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x King Charles J.F. Germain",
+      "price": "$98.50",
+      "url": "https://tinbids.com/auction/258853/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:52:57+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$98.50",
+          "date": "2026-12-11T02:52:57+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Eighteen Twenty J.F. Germain",
+      "price": "$84.00",
+      "url": "https://tinbids.com/auction/258857/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:53:58+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$84.00",
+          "date": "2026-12-11T02:53:58+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged since 2021! Seattle Pipe Club - Mississippi River Special Reserve",
+      "price": "$50.00",
+      "url": "https://tinbids.com/auction/260126/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:54:27+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$50.00",
+          "date": "2026-12-11T02:54:27+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged since 2021! Seattle Pipe Club - Mississippi River Rum Barrel Aged",
+      "price": "$45.00",
+      "url": "https://tinbids.com/auction/260128/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:54:28+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$45.00",
+          "date": "2026-12-11T02:54:28+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged since 2021! Seattle Pipe Club - Plum Pudding Bourbon Barrel Aged",
+      "price": "$45.00",
+      "url": "https://tinbids.com/auction/260134/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:54:29+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$45.00",
+          "date": "2026-12-11T02:54:29+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged since 2021! Seattle Pipe Club - Plum Pudding Special Reserve",
+      "price": "$50.00",
+      "url": "https://tinbids.com/auction/260137/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:54:54+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$50.00",
+          "date": "2026-12-11T02:54:54+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Royal Jersey Cavendish & Virginia J.F. Germain",
+      "price": "$72.00",
+      "url": "https://tinbids.com/auction/258863/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:57:02+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$72.00",
+          "date": "2026-12-11T02:57:02+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Uncle Tom’s J.F. Germain",
+      "price": "$94.00",
+      "url": "https://tinbids.com/auction/258866/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:58:00+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$94.00",
+          "date": "2026-12-11T02:58:00+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Royal Jersey Perique Mixture J.F. Germain",
+      "price": "$98.00",
+      "url": "https://tinbids.com/auction/258869/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:58:57+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$98.00",
+          "date": "2026-12-11T02:58:57+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Ashton Artisan’s Blend",
+      "price": "$56.01",
+      "url": "https://tinbids.com/auction/258872/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:59:59+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$56.01",
+          "date": "2026-12-11T02:59:59+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged 2.5 Years - 4th Gen. SMALL BATCH Freja & Loki Spring 2024",
+      "price": "$20.00",
+      "url": "https://tinbids.com/auction/260161/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:05:27+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$20.00",
+          "date": "2026-12-11T03:05:27+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged and Discontinued - Sutliff Red Virginia 1.5oz",
+      "price": "$30.00",
+      "url": "https://tinbids.com/auction/260184/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:16:03+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$27.00",
+          "date": "2026-12-11T03:16:03+00:00"
+        },
+        {
+          "price": "$22.50",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        },
+        {
+          "price": "$21.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        },
+        {
+          "price": "$22.50",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        },
+        {
+          "price": "$26.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        },
+        {
+          "price": "$30.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged and Discontinued - Sutliff Virginia/Perique 1.5oz",
+      "price": "$21.00",
+      "url": "https://tinbids.com/auction/260196/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:19:54+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$30.00",
+          "date": "2026-12-11T03:19:54+00:00"
+        },
+        {
+          "price": "$21.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "5 Years Aged - John Cotton's Double Pressed",
+      "price": "$40.00",
+      "url": "https://tinbids.com/auction/260206/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:24:28+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$26.00",
+          "date": "2026-12-11T03:24:28+00:00"
+        },
+        {
+          "price": "$40.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged and Discontinued - Sutliff 1849 VaPer 1.5oz",
+      "price": "$25.00",
+      "url": "https://tinbids.com/auction/260214/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:35:08+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$33.00",
+          "date": "2026-12-11T03:35:08+00:00"
+        },
+        {
+          "price": "$25.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged and Discontinued - Sutliff Silver Quarter 175th Anniversary 1.5oz",
+      "price": "$26.00",
+      "url": "https://tinbids.com/auction/260247/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:44:55+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$25.00",
+          "date": "2026-12-11T03:44:55+00:00"
+        },
+        {
+          "price": "$26.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2008 Crop McCranie’s Red Ribbon 2012 Tin Date",
+      "price": "$130.00",
+      "url": "https://tinbids.com/auction/262336/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:45:20+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$130.00",
+          "date": "2026-12-11T03:45:20+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2014 Escudo Navy De Luxe Lot of 2",
+      "price": "$140.00",
+      "url": "https://tinbids.com/auction/262347/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:48:32+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$140.00",
+          "date": "2026-12-11T03:48:32+00:00"
+        }
+      ]
+    },
+    {
+      "name": "McClelland Virginia Flake #27 100g Tin Sealed 2017 **NO Reserve** Or BUY IT NOW",
+      "price": "$220.00",
+      "url": "https://tinbids.com/auction/260254/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:49:07+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$220.00",
+          "date": "2026-12-11T03:49:07+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged and Discontinued - Sutliff No. 5 Limited Edition Numbered Tin 1.5oz",
+      "price": "$37.00",
+      "url": "https://tinbids.com/auction/260257/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:49:10+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$30.00",
+          "date": "2026-12-11T03:49:10+00:00"
+        },
+        {
+          "price": "$37.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged and Discontinued - Sutliff No. 4 Limited Edition Numbered Tin 1.5oz",
+      "price": "$30.00",
+      "url": "https://tinbids.com/auction/260269/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:49:22+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$30.00",
+          "date": "2026-12-11T03:49:22+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2 tins Frog Morton On the Town",
+      "price": "$200.00",
+      "url": "https://tinbids.com/auction/260272/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:51:34+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$200.00",
+          "date": "2026-12-11T03:51:34+00:00"
+        }
+      ]
+    },
+    {
+      "name": "March 2026 Plum Pudding Special Reserve",
+      "price": "$21.00",
+      "url": "https://tinbids.com/auction/260297/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T04:08:06+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$26.00",
+          "date": "2026-12-11T04:08:06+00:00"
+        },
+        {
+          "price": "$21.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Seattle Pipe Club Hogshead 2026",
+      "price": "$22.00",
+      "url": "https://tinbids.com/auction/260335/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T04:54:08+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$22.00",
+          "date": "2026-12-11T04:54:08+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Seattle Pipe Club Plum Pudding Bourbon Barrel Aged 2026",
+      "price": "$22.00",
+      "url": "https://tinbids.com/auction/260359/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T05:00:00+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$22.00",
+          "date": "2026-12-11T05:00:00+00:00"
+        }
+      ]
+    },
+    {
       "name": "Bayou Morning by Cornell & Diehl  - Aged 5 years",
       "price": "$27.00",
       "url": "https://tinbids.com/auction/259534/",
@@ -9603,7 +10407,7 @@
     {
       "name": "1983 Prime Red Virginia McCranie's Red Ribbon (1999 tin date)",
       "price": "$225.00",
-      "url": "https://tinbids.com/auction/255872/",
+      "url": "https://tinbids.com/auction/262342/",
       "source": "Tinbids Auction (Sold)",
       "first_seen": "2026-11-27T02:43:49+00:00",
       "last_updated": "2026-11-27T05:00:30.041009+00:00",
@@ -9725,20 +10529,6 @@
         {
           "price": "$52.99",
           "date": "2026-11-25T18:15:12+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Cobblestone Café - Black Coffee - 50g",
-      "price": "$35.00",
-      "url": "https://tinbids.com/auction/254300/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-11-25T18:20:16+00:00",
-      "last_updated": "2026-11-26T05:00:26.895233+00:00",
-      "price_history": [
-        {
-          "price": "$35.00",
-          "date": "2026-11-25T18:20:16+00:00"
         }
       ]
     },
@@ -11172,7 +11962,7 @@
     {
       "name": "Sutliff Pipe Force Episode 2 - 50g",
       "price": "$45.00",
-      "url": "https://tinbids.com/auction/252972/",
+      "url": "https://tinbids.com/auction/259882/",
       "source": "Tinbids Auction (Sold)",
       "first_seen": "2026-11-22T18:44:53+00:00",
       "last_updated": "2026-11-23T05:00:24.189300+00:00",
@@ -11194,20 +11984,6 @@
         {
           "price": "$100.00",
           "date": "2026-11-22T18:52:20+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Bengal Slices White Label - 50g",
-      "price": "$50.00",
-      "url": "https://tinbids.com/auction/253040/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-11-22T18:55:55+00:00",
-      "last_updated": "2026-11-23T05:00:24.189300+00:00",
-      "price_history": [
-        {
-          "price": "$50.00",
-          "date": "2026-11-22T18:55:55+00:00"
         }
       ]
     },
@@ -15676,20 +16452,6 @@
         {
           "price": "$205.00",
           "date": "2026-11-17T01:15:19+00:00"
-        }
-      ]
-    },
-    {
-      "name": "1x Plum Cake J.F. Germain",
-      "price": "$127.00",
-      "url": "https://tinbids.com/auction/250389/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-11-17T01:16:08+00:00",
-      "last_updated": "2026-11-17T05:00:30.182475+00:00",
-      "price_history": [
-        {
-          "price": "$127.00",
-          "date": "2026-11-17T01:16:08+00:00"
         }
       ]
     },
@@ -44080,28 +44842,6 @@
         },
         {
           "price": "$60.00",
-          "date": "2026-09-26T04:00:29.993323+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Discontinued, Sutliff Cringle Flake 2023",
-      "price": "$80.00",
-      "url": "https://tinbids.com/auction/233607/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-07-21T09:22:24+00:00",
-      "last_updated": "2026-09-26T04:00:29.993323+00:00",
-      "price_history": [
-        {
-          "price": "$40.00",
-          "date": "2026-07-21T09:22:24+00:00"
-        },
-        {
-          "price": "$58.00",
-          "date": "2026-09-12T16:00:21.248280+00:00"
-        },
-        {
-          "price": "$80.00",
           "date": "2026-09-26T04:00:29.993323+00:00"
         }
       ]
@@ -77203,20 +77943,6 @@
         {
           "price": "$26.00",
           "date": "2026-07-27T16:48:13+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Wessex Burley Slice - 50g",
-      "price": "$48.00",
-      "url": "https://tinbids.com/auction/239705/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-07-27T19:30:14+00:00",
-      "last_updated": "2026-07-28T04:00:32.783470+00:00",
-      "price_history": [
-        {
-          "price": "$48.00",
-          "date": "2026-07-27T19:30:14+00:00"
         }
       ]
     },
@@ -97222,8 +97948,812 @@
       ]
     }
   ],
-  "last_scraped": "2026-12-10T17:00:36.653879+00:00",
+  "last_scraped": "2026-12-11T05:00:26.528330+00:00",
   "latest_scrape": [
+    {
+      "name": "Cobblestone Café - Black Coffee - 50g",
+      "price": "$30.00",
+      "url": "https://tinbids.com/auction/259980/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-11-25T18:20:16+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$35.00",
+          "date": "2026-11-25T18:20:16+00:00"
+        },
+        {
+          "price": "$30.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Bengal Slices White Label - 50g",
+      "price": "$49.00",
+      "url": "https://tinbids.com/auction/259890/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-11-22T18:55:55+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$50.00",
+          "date": "2026-11-22T18:55:55+00:00"
+        },
+        {
+          "price": "$49.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Plum Cake J.F. Germain",
+      "price": "$102.00",
+      "url": "https://tinbids.com/auction/258860/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-11-17T01:16:08+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$127.00",
+          "date": "2026-11-17T01:16:08+00:00"
+        },
+        {
+          "price": "$102.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Discontinued, Sutliff Cringle Flake 2023",
+      "price": "$60.00",
+      "url": "https://tinbids.com/auction/261302/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-07-21T09:22:24+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$40.00",
+          "date": "2026-07-21T09:22:24+00:00"
+        },
+        {
+          "price": "$58.00",
+          "date": "2026-09-12T16:00:21.248280+00:00"
+        },
+        {
+          "price": "$80.00",
+          "date": "2026-09-26T04:00:29.993323+00:00"
+        },
+        {
+          "price": "$60.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Wessex Burley Slice - 50g",
+      "price": "$55.00",
+      "url": "https://tinbids.com/auction/259876/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-07-27T19:30:14+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$48.00",
+          "date": "2026-07-27T19:30:14+00:00"
+        },
+        {
+          "price": "$55.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Birds of a Feather Series, aged 4 years +",
+      "price": "$85.00",
+      "url": "https://tinbids.com/auction/259855/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-10T18:52:06+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$85.00",
+          "date": "2026-12-10T18:52:06+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Peretti Co.-English D-7485",
+      "price": "$110.00",
+      "url": "https://tinbids.com/auction/259861/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-10T19:25:25+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$110.00",
+          "date": "2026-12-10T19:25:25+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Esoterica Tilbury - 50g",
+      "price": "$95.00",
+      "url": "https://tinbids.com/auction/259893/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-10T21:37:06+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$95.00",
+          "date": "2026-12-10T21:37:06+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2011 Captain Earle's (C&D) Ten Russians, 2 oz, factory sealed",
+      "price": "$26.00",
+      "url": "https://tinbids.com/auction/261289/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T01:33:40+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$32.00",
+          "date": "2026-12-11T01:33:40+00:00"
+        },
+        {
+          "price": "$26.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "c.2009 Rattray's Red Rapparee (Made in EEC label), 50g, factory sealed",
+      "price": "$28.00",
+      "url": "https://tinbids.com/auction/261290/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T01:37:40+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$28.00",
+          "date": "2026-12-11T01:37:40+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2006 Cornell & Diehl Rocking Chair (Butt Head Series), 2 oz, factory sealed",
+      "price": "$24.99",
+      "url": "https://tinbids.com/auction/261296/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T01:53:03+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$24.99",
+          "date": "2026-12-11T01:53:03+00:00"
+        }
+      ]
+    },
+    {
+      "name": "LOT of 3: Fribourg & Treyer Wingate (2000, 2012) + Waterloo No. 2, sealed 50g tins",
+      "price": "$141.00",
+      "url": "https://tinbids.com/auction/261297/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T01:55:29+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$141.00",
+          "date": "2026-12-11T01:55:29+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2016 Sutliff Private Stock, Berkshire",
+      "price": "$60.00",
+      "url": "https://tinbids.com/auction/261301/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:04:28+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$60.00",
+          "date": "2026-12-11T02:04:28+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Captain Earle's Nightwatch, 100g tall tin, factory sealed",
+      "price": "$42.00",
+      "url": "https://tinbids.com/auction/261304/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:10:12+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$42.00",
+          "date": "2026-12-11T02:10:12+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2006 G.L. Pease Barbary Coast (Original Mixtures), 2 oz, factory sealed",
+      "price": "$30.00",
+      "url": "https://tinbids.com/auction/261305/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:12:49+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$30.00",
+          "date": "2026-12-11T02:12:49+00:00"
+        }
+      ]
+    },
+    {
+      "name": "L432 McClelland Oriental Mixtures 50gr No.1 2016, No.6 1990' No.14 2008",
+      "price": "$255.00",
+      "url": "https://tinbids.com/auction/260058/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:14:59+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$255.00",
+          "date": "2026-12-11T02:14:59+00:00"
+        }
+      ]
+    },
+    {
+      "name": "L436 McClelland 50gr Syrian Super Balkan 2004 & Wilderness 2016",
+      "price": "$199.00",
+      "url": "https://tinbids.com/auction/260082/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:29:54+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$199.00",
+          "date": "2026-12-11T02:29:54+00:00"
+        }
+      ]
+    },
+    {
+      "name": "L437 Butera's Royal Vintage 50gr 2017 Mixture Ribbon, Golden Cake, Blended Flake, Dark Stoved",
+      "price": "$455.99",
+      "url": "https://tinbids.com/auction/260090/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:35:29+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$455.99",
+          "date": "2026-12-11T02:35:29+00:00"
+        }
+      ]
+    },
+    {
+      "name": "L438 McClelland 50gr 3 Oaks with Syrian 2010, Samovar 2015",
+      "price": "$200.00",
+      "url": "https://tinbids.com/auction/260093/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:40:35+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$200.00",
+          "date": "2026-12-11T02:40:35+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2 Years+ Aged - Gawith and Hoggarth Rodeo 50g Tin",
+      "price": "$20.00",
+      "url": "https://tinbids.com/auction/260104/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:40:50+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$20.00",
+          "date": "2026-12-11T02:40:50+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x British Woods McClelland",
+      "price": "$142.00",
+      "url": "https://tinbids.com/auction/258827/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:42:59+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$142.00",
+          "date": "2026-12-11T02:42:59+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Dominican Glory McClelland",
+      "price": "$152.00",
+      "url": "https://tinbids.com/auction/258831/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:44:07+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$152.00",
+          "date": "2026-12-11T02:44:07+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Navy Cavendish McClelland",
+      "price": "$204.00",
+      "url": "https://tinbids.com/auction/258835/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:45:33+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$204.00",
+          "date": "2026-12-11T02:45:33+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Deep Hollow McClelland",
+      "price": "$152.00",
+      "url": "https://tinbids.com/auction/258839/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:47:08+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$152.00",
+          "date": "2026-12-11T02:47:08+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Tuscany Pipe Collectors Club of America",
+      "price": "$72.00",
+      "url": "https://tinbids.com/auction/258843/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:48:39+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$72.00",
+          "date": "2026-12-11T02:48:39+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Medal of Honor Lane Limited",
+      "price": "$38.50",
+      "url": "https://tinbids.com/auction/258847/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:50:12+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$38.50",
+          "date": "2026-12-11T02:50:12+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2x Fire Dance Flake Samuel Gawith",
+      "price": "$39.50",
+      "url": "https://tinbids.com/auction/258850/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:51:37+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$39.50",
+          "date": "2026-12-11T02:51:37+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x King Charles J.F. Germain",
+      "price": "$98.50",
+      "url": "https://tinbids.com/auction/258853/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:52:57+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$98.50",
+          "date": "2026-12-11T02:52:57+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Eighteen Twenty J.F. Germain",
+      "price": "$84.00",
+      "url": "https://tinbids.com/auction/258857/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:53:58+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$84.00",
+          "date": "2026-12-11T02:53:58+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged since 2021! Seattle Pipe Club - Mississippi River Special Reserve",
+      "price": "$50.00",
+      "url": "https://tinbids.com/auction/260126/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:54:27+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$50.00",
+          "date": "2026-12-11T02:54:27+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged since 2021! Seattle Pipe Club - Mississippi River Rum Barrel Aged",
+      "price": "$45.00",
+      "url": "https://tinbids.com/auction/260128/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:54:28+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$45.00",
+          "date": "2026-12-11T02:54:28+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged since 2021! Seattle Pipe Club - Plum Pudding Bourbon Barrel Aged",
+      "price": "$45.00",
+      "url": "https://tinbids.com/auction/260134/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:54:29+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$45.00",
+          "date": "2026-12-11T02:54:29+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged since 2021! Seattle Pipe Club - Plum Pudding Special Reserve",
+      "price": "$50.00",
+      "url": "https://tinbids.com/auction/260137/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:54:54+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$50.00",
+          "date": "2026-12-11T02:54:54+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Royal Jersey Cavendish & Virginia J.F. Germain",
+      "price": "$72.00",
+      "url": "https://tinbids.com/auction/258863/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:57:02+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$72.00",
+          "date": "2026-12-11T02:57:02+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Uncle Tom’s J.F. Germain",
+      "price": "$94.00",
+      "url": "https://tinbids.com/auction/258866/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:58:00+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$94.00",
+          "date": "2026-12-11T02:58:00+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Royal Jersey Perique Mixture J.F. Germain",
+      "price": "$98.00",
+      "url": "https://tinbids.com/auction/258869/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:58:57+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$98.00",
+          "date": "2026-12-11T02:58:57+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1x Ashton Artisan’s Blend",
+      "price": "$56.01",
+      "url": "https://tinbids.com/auction/258872/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T02:59:59+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$56.01",
+          "date": "2026-12-11T02:59:59+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged 2.5 Years - 4th Gen. SMALL BATCH Freja & Loki Spring 2024",
+      "price": "$20.00",
+      "url": "https://tinbids.com/auction/260161/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:05:27+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$20.00",
+          "date": "2026-12-11T03:05:27+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged and Discontinued - Sutliff Red Virginia 1.5oz",
+      "price": "$30.00",
+      "url": "https://tinbids.com/auction/260184/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:16:03+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$27.00",
+          "date": "2026-12-11T03:16:03+00:00"
+        },
+        {
+          "price": "$22.50",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        },
+        {
+          "price": "$21.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        },
+        {
+          "price": "$22.50",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        },
+        {
+          "price": "$26.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        },
+        {
+          "price": "$30.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged and Discontinued - Sutliff Virginia/Perique 1.5oz",
+      "price": "$21.00",
+      "url": "https://tinbids.com/auction/260196/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:19:54+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$30.00",
+          "date": "2026-12-11T03:19:54+00:00"
+        },
+        {
+          "price": "$21.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "5 Years Aged - John Cotton's Double Pressed",
+      "price": "$40.00",
+      "url": "https://tinbids.com/auction/260206/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:24:28+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$26.00",
+          "date": "2026-12-11T03:24:28+00:00"
+        },
+        {
+          "price": "$40.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged and Discontinued - Sutliff 1849 VaPer 1.5oz",
+      "price": "$25.00",
+      "url": "https://tinbids.com/auction/260214/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:35:08+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$33.00",
+          "date": "2026-12-11T03:35:08+00:00"
+        },
+        {
+          "price": "$25.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged and Discontinued - Sutliff Silver Quarter 175th Anniversary 1.5oz",
+      "price": "$26.00",
+      "url": "https://tinbids.com/auction/260247/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:44:55+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$25.00",
+          "date": "2026-12-11T03:44:55+00:00"
+        },
+        {
+          "price": "$26.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2008 Crop McCranie’s Red Ribbon 2012 Tin Date",
+      "price": "$130.00",
+      "url": "https://tinbids.com/auction/262336/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:45:20+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$130.00",
+          "date": "2026-12-11T03:45:20+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2014 Escudo Navy De Luxe Lot of 2",
+      "price": "$140.00",
+      "url": "https://tinbids.com/auction/262347/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:48:32+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$140.00",
+          "date": "2026-12-11T03:48:32+00:00"
+        }
+      ]
+    },
+    {
+      "name": "McClelland Virginia Flake #27 100g Tin Sealed 2017 **NO Reserve** Or BUY IT NOW",
+      "price": "$220.00",
+      "url": "https://tinbids.com/auction/260254/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:49:07+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$220.00",
+          "date": "2026-12-11T03:49:07+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged and Discontinued - Sutliff No. 5 Limited Edition Numbered Tin 1.5oz",
+      "price": "$37.00",
+      "url": "https://tinbids.com/auction/260257/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:49:10+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$30.00",
+          "date": "2026-12-11T03:49:10+00:00"
+        },
+        {
+          "price": "$37.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Aged and Discontinued - Sutliff No. 4 Limited Edition Numbered Tin 1.5oz",
+      "price": "$30.00",
+      "url": "https://tinbids.com/auction/260269/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:49:22+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$30.00",
+          "date": "2026-12-11T03:49:22+00:00"
+        }
+      ]
+    },
+    {
+      "name": "2 tins Frog Morton On the Town",
+      "price": "$200.00",
+      "url": "https://tinbids.com/auction/260272/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T03:51:34+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$200.00",
+          "date": "2026-12-11T03:51:34+00:00"
+        }
+      ]
+    },
+    {
+      "name": "March 2026 Plum Pudding Special Reserve",
+      "price": "$21.00",
+      "url": "https://tinbids.com/auction/260297/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T04:08:06+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$26.00",
+          "date": "2026-12-11T04:08:06+00:00"
+        },
+        {
+          "price": "$21.00",
+          "date": "2026-12-11T05:00:26.528330+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Seattle Pipe Club Hogshead 2026",
+      "price": "$22.00",
+      "url": "https://tinbids.com/auction/260335/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T04:54:08+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$22.00",
+          "date": "2026-12-11T04:54:08+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Seattle Pipe Club Plum Pudding Bourbon Barrel Aged 2026",
+      "price": "$22.00",
+      "url": "https://tinbids.com/auction/260359/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-11T05:00:00+00:00",
+      "last_updated": "2026-12-11T05:00:26.528330+00:00",
+      "price_history": [
+        {
+          "price": "$22.00",
+          "date": "2026-12-11T05:00:00+00:00"
+        }
+      ]
+    },
     {
       "name": "Bayou Morning by Cornell & Diehl  - Aged 5 years",
       "price": "$27.00",
@@ -106827,7 +108357,7 @@
     {
       "name": "1983 Prime Red Virginia McCranie's Red Ribbon (1999 tin date)",
       "price": "$225.00",
-      "url": "https://tinbids.com/auction/255872/",
+      "url": "https://tinbids.com/auction/262342/",
       "source": "Tinbids Auction (Sold)",
       "first_seen": "2026-11-27T02:43:49+00:00",
       "last_updated": "2026-11-27T05:00:30.041009+00:00",
@@ -106949,20 +108479,6 @@
         {
           "price": "$52.99",
           "date": "2026-11-25T18:15:12+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Cobblestone Café - Black Coffee - 50g",
-      "price": "$35.00",
-      "url": "https://tinbids.com/auction/254300/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-11-25T18:20:16+00:00",
-      "last_updated": "2026-11-26T05:00:26.895233+00:00",
-      "price_history": [
-        {
-          "price": "$35.00",
-          "date": "2026-11-25T18:20:16+00:00"
         }
       ]
     },
@@ -108396,7 +109912,7 @@
     {
       "name": "Sutliff Pipe Force Episode 2 - 50g",
       "price": "$45.00",
-      "url": "https://tinbids.com/auction/252972/",
+      "url": "https://tinbids.com/auction/259882/",
       "source": "Tinbids Auction (Sold)",
       "first_seen": "2026-11-22T18:44:53+00:00",
       "last_updated": "2026-11-23T05:00:24.189300+00:00",
@@ -108418,20 +109934,6 @@
         {
           "price": "$100.00",
           "date": "2026-11-22T18:52:20+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Bengal Slices White Label - 50g",
-      "price": "$50.00",
-      "url": "https://tinbids.com/auction/253040/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-11-22T18:55:55+00:00",
-      "last_updated": "2026-11-23T05:00:24.189300+00:00",
-      "price_history": [
-        {
-          "price": "$50.00",
-          "date": "2026-11-22T18:55:55+00:00"
         }
       ]
     },
@@ -112900,20 +114402,6 @@
         {
           "price": "$205.00",
           "date": "2026-11-17T01:15:19+00:00"
-        }
-      ]
-    },
-    {
-      "name": "1x Plum Cake J.F. Germain",
-      "price": "$127.00",
-      "url": "https://tinbids.com/auction/250389/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-11-17T01:16:08+00:00",
-      "last_updated": "2026-11-17T05:00:30.182475+00:00",
-      "price_history": [
-        {
-          "price": "$127.00",
-          "date": "2026-11-17T01:16:08+00:00"
         }
       ]
     },
@@ -141304,28 +142792,6 @@
         },
         {
           "price": "$60.00",
-          "date": "2026-09-26T04:00:29.993323+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Discontinued, Sutliff Cringle Flake 2023",
-      "price": "$80.00",
-      "url": "https://tinbids.com/auction/233607/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-07-21T09:22:24+00:00",
-      "last_updated": "2026-09-26T04:00:29.993323+00:00",
-      "price_history": [
-        {
-          "price": "$40.00",
-          "date": "2026-07-21T09:22:24+00:00"
-        },
-        {
-          "price": "$58.00",
-          "date": "2026-09-12T16:00:21.248280+00:00"
-        },
-        {
-          "price": "$80.00",
           "date": "2026-09-26T04:00:29.993323+00:00"
         }
       ]
@@ -174427,20 +175893,6 @@
         {
           "price": "$26.00",
           "date": "2026-07-27T16:48:13+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Wessex Burley Slice - 50g",
-      "price": "$48.00",
-      "url": "https://tinbids.com/auction/239705/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-07-27T19:30:14+00:00",
-      "last_updated": "2026-07-28T04:00:32.783470+00:00",
-      "price_history": [
-        {
-          "price": "$48.00",
-          "date": "2026-07-27T19:30:14+00:00"
         }
       ]
     },
@@ -194448,76 +195900,6 @@
   ],
   "pending": [
     {
-      "url": "https://tinbids.com/auction/258827/",
-      "name": "1x British Woods McClelland",
-      "date_end": "2026-12-11 02:42:59"
-    },
-    {
-      "url": "https://tinbids.com/auction/258831/",
-      "name": "1x Dominican Glory McClelland",
-      "date_end": "2026-12-11 02:44:07"
-    },
-    {
-      "url": "https://tinbids.com/auction/258835/",
-      "name": "1x Navy Cavendish McClelland",
-      "date_end": "2026-12-11 02:45:33"
-    },
-    {
-      "url": "https://tinbids.com/auction/258839/",
-      "name": "1x Deep Hollow McClelland",
-      "date_end": "2026-12-11 02:47:08"
-    },
-    {
-      "url": "https://tinbids.com/auction/258843/",
-      "name": "1x Tuscany Pipe Collectors Club of America",
-      "date_end": "2026-12-11 02:48:39"
-    },
-    {
-      "url": "https://tinbids.com/auction/258847/",
-      "name": "1x Medal of Honor Lane Limited",
-      "date_end": "2026-12-11 02:50:12"
-    },
-    {
-      "url": "https://tinbids.com/auction/258850/",
-      "name": "2x Fire Dance Flake Samuel Gawith",
-      "date_end": "2026-12-11 02:51:37"
-    },
-    {
-      "url": "https://tinbids.com/auction/258853/",
-      "name": "1x King Charles J.F. Germain",
-      "date_end": "2026-12-11 02:52:57"
-    },
-    {
-      "url": "https://tinbids.com/auction/258857/",
-      "name": "1x Eighteen Twenty J.F. Germain",
-      "date_end": "2026-12-11 02:53:58"
-    },
-    {
-      "url": "https://tinbids.com/auction/258860/",
-      "name": "1x Plum Cake J.F. Germain",
-      "date_end": "2026-12-11 02:55:30"
-    },
-    {
-      "url": "https://tinbids.com/auction/258863/",
-      "name": "1x Royal Jersey Cavendish & Virginia J.F. Germain",
-      "date_end": "2026-12-11 02:57:02"
-    },
-    {
-      "url": "https://tinbids.com/auction/258866/",
-      "name": "1x Uncle Tom’s J.F. Germain",
-      "date_end": "2026-12-11 02:58:00"
-    },
-    {
-      "url": "https://tinbids.com/auction/258869/",
-      "name": "1x Royal Jersey Perique Mixture J.F. Germain",
-      "date_end": "2026-12-11 02:58:57"
-    },
-    {
-      "url": "https://tinbids.com/auction/258872/",
-      "name": "1x Ashton Artisan’s Blend",
-      "date_end": "2026-12-11 02:59:59"
-    },
-    {
       "url": "https://tinbids.com/auction/258875/",
       "name": "McClelland Tobacco Company 2010 Aniversary",
       "date_end": "2026-12-31 03:03:44"
@@ -194673,186 +196055,6 @@
       "date_end": "2026-12-13 15:25:01"
     },
     {
-      "url": "https://tinbids.com/auction/259760/",
-      "name": "War Horse Bar! If you know then you know! What a phenomenal and stout blend this was! Discontinued grab a tin while you still can!",
-      "date_end": "2026-12-10 17:53:34"
-    },
-    {
-      "url": "https://tinbids.com/auction/259762/",
-      "name": "Sutliff Crumble Kake Red Virginia! One of the best Red virginias Reminiscent of McC 5100 Red cake! Discontinued! No Longer in Production! Grab yours while you still can! BIN Available!",
-      "date_end": "2026-12-10 17:54:00"
-    },
-    {
-      "url": "https://tinbids.com/auction/259768/",
-      "name": "John Cotton's Double Pressed Virginia Sealed 50g Tin! Last Virginia Tobacco made by Sutliff! Discontinued! No longer in production or available! Get it while you still can!",
-      "date_end": "2026-12-10 17:54:39"
-    },
-    {
-      "url": "https://tinbids.com/auction/259770/",
-      "name": "Sutliff-Eastfarthing (Discontinued) Similar to Frog Morton Cellar-No longer in production.",
-      "date_end": "2026-12-10 17:55:13"
-    },
-    {
-      "url": "https://tinbids.com/auction/259777/",
-      "name": "From Beyond by Cornell & Diehl Limited Release!  BIN Available!",
-      "date_end": "2026-12-10 17:56:41"
-    },
-    {
-      "url": "https://tinbids.com/auction/259794/",
-      "name": "HU Dockworker (German Market) Rare Find",
-      "date_end": "2026-12-10 18:00:36"
-    },
-    {
-      "url": "https://tinbids.com/auction/259797/",
-      "name": "Hearth & Home - Home Sweet Home -  Out of Production",
-      "date_end": "2026-12-10 18:00:59"
-    },
-    {
-      "url": "https://tinbids.com/auction/259801/",
-      "name": "Hearth & Home Cerberus 50g - Out of Production",
-      "date_end": "2026-12-10 18:01:23"
-    },
-    {
-      "url": "https://tinbids.com/auction/259855/",
-      "name": "Birds of a Feather Series, aged 4 years +",
-      "date_end": "2026-12-10 18:52:06"
-    },
-    {
-      "url": "https://tinbids.com/auction/259858/",
-      "name": "Seattle Pipe Club Mississippi River Special Reserve 4oz Sutliff",
-      "date_end": "2026-12-10 18:59:35"
-    },
-    {
-      "url": "https://tinbids.com/auction/259861/",
-      "name": "Peretti Co.-English D-7485",
-      "date_end": "2026-12-10 19:25:25"
-    },
-    {
-      "url": "https://tinbids.com/auction/259866/",
-      "name": "Lot of 2 - Mac Baren Virginia No 1 August 2025",
-      "date_end": "2026-12-10 19:45:52"
-    },
-    {
-      "url": "https://tinbids.com/auction/259870/",
-      "name": "Codger Blend lot - Captain Black, Half and Half, Mark Twain, Others (All Sealed)",
-      "date_end": "2026-12-10 20:51:07"
-    },
-    {
-      "url": "https://tinbids.com/auction/259876/",
-      "name": "Wessex Burley Slice - 50g",
-      "date_end": "2026-12-10 21:32:09"
-    },
-    {
-      "url": "https://tinbids.com/auction/259879/",
-      "name": "Hearth & Home Fusilier's Ration - 50g",
-      "date_end": "2026-12-10 21:32:49"
-    },
-    {
-      "url": "https://tinbids.com/auction/259882/",
-      "name": "Sutliff Pipe Force Episode 2 - 50g",
-      "date_end": "2026-12-10 21:33:37"
-    },
-    {
-      "url": "https://tinbids.com/auction/259887/",
-      "name": "Sutliff Crumble Kake English #1 - 50g",
-      "date_end": "2026-12-10 21:35:25"
-    },
-    {
-      "url": "https://tinbids.com/auction/259890/",
-      "name": "Bengal Slices White Label - 50g",
-      "date_end": "2026-12-10 21:36:22"
-    },
-    {
-      "url": "https://tinbids.com/auction/259893/",
-      "name": "Esoterica Tilbury - 50g",
-      "date_end": "2026-12-10 21:37:06"
-    },
-    {
-      "url": "https://tinbids.com/auction/259927/",
-      "name": "HU - InBeTween 50g - (German Market) - Not available in US",
-      "date_end": "2026-12-10 23:35:50"
-    },
-    {
-      "url": "https://tinbids.com/auction/259952/",
-      "name": "Cornell & Diehl Burley Ribbon Cut (2014) 53g",
-      "date_end": "2026-12-11 00:32:00"
-    },
-    {
-      "url": "https://tinbids.com/auction/259956/",
-      "name": "Cornell & Diehl Cube Cut Burley #160 (2010) 60g",
-      "date_end": "2026-12-11 00:36:32"
-    },
-    {
-      "url": "https://tinbids.com/auction/259960/",
-      "name": "Cornell & Diehl Dark Burley #059 (2011) 50g",
-      "date_end": "2026-12-11 00:40:32"
-    },
-    {
-      "url": "https://tinbids.com/auction/259964/",
-      "name": "Cornell & Diehl White Burley #169 (2011) 53g",
-      "date_end": "2026-12-11 00:44:03"
-    },
-    {
-      "url": "https://tinbids.com/auction/259968/",
-      "name": "McClelland Bulk Blending Perique (2010) 67g",
-      "date_end": "2026-12-11 00:48:58"
-    },
-    {
-      "url": "https://tinbids.com/auction/259972/",
-      "name": "200G Peter Heinrich's Golden Sliced",
-      "date_end": "2026-12-11 00:53:06"
-    },
-    {
-      "url": "https://tinbids.com/auction/259973/",
-      "name": "100g Solani Silver Flake Blend 660",
-      "date_end": "2026-12-11 00:53:30"
-    },
-    {
-      "url": "https://tinbids.com/auction/259974/",
-      "name": "McClelland Bulk Eastern Carolina Ribbon (2014) 64g",
-      "date_end": "2026-12-11 00:53:45"
-    },
-    {
-      "url": "https://tinbids.com/auction/259978/",
-      "name": "2023 Gawith Hoggarth Rum Flake 50g",
-      "date_end": "2026-12-11 00:54:12"
-    },
-    {
-      "url": "https://tinbids.com/auction/259980/",
-      "name": "Cobblestone Café - Black Coffee - 50g",
-      "date_end": "2026-12-11 00:54:41"
-    },
-    {
-      "url": "https://tinbids.com/auction/259981/",
-      "name": "Cornell & Diehl Palmetto Balkan Small Batch 8oz",
-      "date_end": "2026-12-11 00:55:09"
-    },
-    {
-      "url": "https://tinbids.com/auction/259982/",
-      "name": "2017 Dunhill My Mixture 965 - 50g",
-      "date_end": "2026-12-11 00:55:34"
-    },
-    {
-      "url": "https://tinbids.com/auction/259983/",
-      "name": "2017 Dunhill Elizabethan Mixture - 50g",
-      "date_end": "2026-12-11 00:55:57"
-    },
-    {
-      "url": "https://tinbids.com/auction/260015/",
-      "name": "Ravenwood Twilight Reverie - 50g",
-      "date_end": "2026-12-11 01:27:29"
-    },
-    {
-      "url": "https://tinbids.com/auction/260016/",
-      "name": "Per Jensen Aftensmad 50g Limited Edition",
-      "date_end": "2026-12-11 01:27:52"
-    },
-    {
-      "url": "https://tinbids.com/auction/260058/",
-      "name": "L432 McClelland Oriental Mixtures 50gr No.1 2016, No.6 1990' No.14 2008",
-      "date_end": "2026-12-11 02:14:59"
-    },
-    {
       "url": "https://tinbids.com/auction/260067/",
       "name": "L433 McClelland 100gr Frog Morton's Cellar 2016 & Frog Morton 2017",
       "date_end": "2026-12-11 02:18:05"
@@ -194868,216 +196070,6 @@
       "date_end": "2026-12-11 02:24:23"
     },
     {
-      "url": "https://tinbids.com/auction/260082/",
-      "name": "L436 McClelland 50gr Syrian Super Balkan 2004 & Wilderness 2016",
-      "date_end": "2026-12-11 02:29:54"
-    },
-    {
-      "url": "https://tinbids.com/auction/260090/",
-      "name": "L437 Butera's Royal Vintage 50gr 2017 Mixture Ribbon, Golden Cake, Blended Flake, Dark Stoved",
-      "date_end": "2026-12-11 02:35:29"
-    },
-    {
-      "url": "https://tinbids.com/auction/260093/",
-      "name": "L438 McClelland 50gr 3 Oaks with Syrian 2010, Samovar 2015",
-      "date_end": "2026-12-11 02:40:35"
-    },
-    {
-      "url": "https://tinbids.com/auction/260096/",
-      "name": "2 Years+ Aged - Gawith and Hoggarth Rodeo 50g Tin",
-      "date_end": "2026-12-11 02:40:50"
-    },
-    {
-      "url": "https://tinbids.com/auction/260098/",
-      "name": "2 Years+ Aged - Gawith and Hoggarth Rodeo 50g Tin",
-      "date_end": "2026-12-11 02:40:59"
-    },
-    {
-      "url": "https://tinbids.com/auction/260100/",
-      "name": "2 Years+ Aged - Gawith and Hoggarth Rodeo 50g Tin",
-      "date_end": "2026-12-11 02:41:02"
-    },
-    {
-      "url": "https://tinbids.com/auction/260102/",
-      "name": "2 Years+ Aged - Gawith and Hoggarth Rodeo 50g Tin",
-      "date_end": "2026-12-11 02:41:06"
-    },
-    {
-      "url": "https://tinbids.com/auction/260104/",
-      "name": "2 Years+ Aged - Gawith and Hoggarth Rodeo 50g Tin",
-      "date_end": "2026-12-11 02:41:24"
-    },
-    {
-      "url": "https://tinbids.com/auction/260105/",
-      "name": "2 Years+ Aged - Gawith and Hoggarth Rodeo 50g Tin",
-      "date_end": "2026-12-11 02:41:24"
-    },
-    {
-      "url": "https://tinbids.com/auction/260108/",
-      "name": "2 Years+ Aged - Gawith and Hoggarth Rodeo 50g Tin",
-      "date_end": "2026-12-11 02:41:27"
-    },
-    {
-      "url": "https://tinbids.com/auction/260110/",
-      "name": "2 Years+ Aged - Gawith and Hoggarth Rodeo 50g Tin",
-      "date_end": "2026-12-11 02:41:30"
-    },
-    {
-      "url": "https://tinbids.com/auction/260112/",
-      "name": "2 Years+ Aged - Gawith and Hoggarth Rodeo 50g Tin",
-      "date_end": "2026-12-11 02:41:36"
-    },
-    {
-      "url": "https://tinbids.com/auction/260126/",
-      "name": "Aged since 2021! Seattle Pipe Club - Mississippi River Special Reserve",
-      "date_end": "2026-12-11 02:54:27"
-    },
-    {
-      "url": "https://tinbids.com/auction/260127/",
-      "name": "Aged since 2021! Seattle Pipe Club - Mississippi River Rum Barrel Aged",
-      "date_end": "2026-12-11 02:54:28"
-    },
-    {
-      "url": "https://tinbids.com/auction/260128/",
-      "name": "Aged since 2021! Seattle Pipe Club - Mississippi River Rum Barrel Aged",
-      "date_end": "2026-12-11 02:54:28"
-    },
-    {
-      "url": "https://tinbids.com/auction/260131/",
-      "name": "Aged since 2021! Seattle Pipe Club - Plum Pudding Bourbon Barrel Aged",
-      "date_end": "2026-12-11 02:54:29"
-    },
-    {
-      "url": "https://tinbids.com/auction/260134/",
-      "name": "Aged since 2021! Seattle Pipe Club - Plum Pudding Bourbon Barrel Aged",
-      "date_end": "2026-12-11 02:54:39"
-    },
-    {
-      "url": "https://tinbids.com/auction/260136/",
-      "name": "Aged since 2021! Seattle Pipe Club - Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 02:54:54"
-    },
-    {
-      "url": "https://tinbids.com/auction/260137/",
-      "name": "Aged since 2021! Seattle Pipe Club - Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 02:54:56"
-    },
-    {
-      "url": "https://tinbids.com/auction/260149/",
-      "name": "Aged 2.5 Years - 4th Gen. SMALL BATCH Freja & Loki Spring 2024",
-      "date_end": "2026-12-11 03:05:27"
-    },
-    {
-      "url": "https://tinbids.com/auction/260151/",
-      "name": "Aged 2.5 Years - 4th Gen. SMALL BATCH Freja & Loki Spring 2024",
-      "date_end": "2026-12-11 03:05:29"
-    },
-    {
-      "url": "https://tinbids.com/auction/260153/",
-      "name": "Aged 2.5 Years - 4th Gen. SMALL BATCH Freja & Loki Spring 2024",
-      "date_end": "2026-12-11 03:05:32"
-    },
-    {
-      "url": "https://tinbids.com/auction/260155/",
-      "name": "Aged 2.5 Years - 4th Gen. SMALL BATCH Freja & Loki Spring 2024",
-      "date_end": "2026-12-11 03:05:37"
-    },
-    {
-      "url": "https://tinbids.com/auction/260156/",
-      "name": "Aged 2.5 Years - 4th Gen. SMALL BATCH Freja & Loki Spring 2024",
-      "date_end": "2026-12-11 03:05:37"
-    },
-    {
-      "url": "https://tinbids.com/auction/260159/",
-      "name": "Aged 2.5 Years - 4th Gen. SMALL BATCH Freja & Loki Spring 2024",
-      "date_end": "2026-12-11 03:05:38"
-    },
-    {
-      "url": "https://tinbids.com/auction/260161/",
-      "name": "Aged 2.5 Years - 4th Gen. SMALL BATCH Freja & Loki Spring 2024",
-      "date_end": "2026-12-11 03:05:45"
-    },
-    {
-      "url": "https://tinbids.com/auction/260174/",
-      "name": "Aged and Discontinued - Sutliff Red Virginia 1.5oz",
-      "date_end": "2026-12-11 03:16:03"
-    },
-    {
-      "url": "https://tinbids.com/auction/260176/",
-      "name": "Aged and Discontinued - Sutliff Red Virginia 1.5oz",
-      "date_end": "2026-12-11 03:16:05"
-    },
-    {
-      "url": "https://tinbids.com/auction/260178/",
-      "name": "Aged and Discontinued - Sutliff Red Virginia 1.5oz",
-      "date_end": "2026-12-11 03:16:14"
-    },
-    {
-      "url": "https://tinbids.com/auction/260180/",
-      "name": "Aged and Discontinued - Sutliff Red Virginia 1.5oz",
-      "date_end": "2026-12-11 03:16:23"
-    },
-    {
-      "url": "https://tinbids.com/auction/260182/",
-      "name": "Aged and Discontinued - Sutliff Red Virginia 1.5oz",
-      "date_end": "2026-12-11 03:16:27"
-    },
-    {
-      "url": "https://tinbids.com/auction/260184/",
-      "name": "Aged and Discontinued - Sutliff Red Virginia 1.5oz",
-      "date_end": "2026-12-11 03:16:29"
-    },
-    {
-      "url": "https://tinbids.com/auction/260192/",
-      "name": "Aged and Discontinued - Sutliff Virginia/Perique 1.5oz",
-      "date_end": "2026-12-11 03:19:54"
-    },
-    {
-      "url": "https://tinbids.com/auction/260194/",
-      "name": "Aged and Discontinued - Sutliff Virginia/Perique 1.5oz",
-      "date_end": "2026-12-11 03:20:00"
-    },
-    {
-      "url": "https://tinbids.com/auction/260196/",
-      "name": "Aged and Discontinued - Sutliff Virginia/Perique 1.5oz",
-      "date_end": "2026-12-11 03:20:02"
-    },
-    {
-      "url": "https://tinbids.com/auction/260202/",
-      "name": "5 Years Aged - John Cotton's Double Pressed",
-      "date_end": "2026-12-11 03:24:28"
-    },
-    {
-      "url": "https://tinbids.com/auction/260204/",
-      "name": "5 Years Aged - John Cotton's Double Pressed",
-      "date_end": "2026-12-11 03:24:47"
-    },
-    {
-      "url": "https://tinbids.com/auction/260205/",
-      "name": "5 Years Aged - John Cotton's Double Pressed",
-      "date_end": "2026-12-11 03:24:47"
-    },
-    {
-      "url": "https://tinbids.com/auction/260206/",
-      "name": "5 Years Aged - John Cotton's Double Pressed",
-      "date_end": "2026-12-11 03:24:47"
-    },
-    {
-      "url": "https://tinbids.com/auction/260212/",
-      "name": "Aged and Discontinued - Sutliff 1849 VaPer 1.5oz",
-      "date_end": "2026-12-11 03:35:08"
-    },
-    {
-      "url": "https://tinbids.com/auction/260213/",
-      "name": "Aged and Discontinued - Sutliff 1849 VaPer 1.5oz",
-      "date_end": "2026-12-11 03:35:15"
-    },
-    {
-      "url": "https://tinbids.com/auction/260214/",
-      "name": "Aged and Discontinued - Sutliff 1849 VaPer 1.5oz",
-      "date_end": "2026-12-11 03:35:16"
-    },
-    {
       "url": "https://tinbids.com/auction/260233/",
       "name": "1930s Chesterfield Cigarettes | Sealed Keywind Tin of 50 | Original Key & Factory Seal",
       "date_end": "2026-12-11 03:38:53"
@@ -195091,281 +196083,6 @@
       "url": "https://tinbids.com/auction/260244/",
       "name": "Aged and Discontinued - Sutliff Silver Quarter 175th Anniversary 1.5oz",
       "date_end": "2026-12-11 03:44:54"
-    },
-    {
-      "url": "https://tinbids.com/auction/260246/",
-      "name": "Aged and Discontinued - Sutliff Silver Quarter 175th Anniversary 1.5oz",
-      "date_end": "2026-12-11 03:44:55"
-    },
-    {
-      "url": "https://tinbids.com/auction/260242/",
-      "name": "Aged and Discontinued - Sutliff Silver Quarter 175th Anniversary 1.5oz",
-      "date_end": "2026-12-11 03:44:55"
-    },
-    {
-      "url": "https://tinbids.com/auction/260247/",
-      "name": "Aged and Discontinued - Sutliff Silver Quarter 175th Anniversary 1.5oz",
-      "date_end": "2026-12-11 03:44:56"
-    },
-    {
-      "url": "https://tinbids.com/auction/260254/",
-      "name": "McClelland Virginia Flake #27 100g Tin Sealed 2017 **NO Reserve** Or BUY IT NOW",
-      "date_end": "2026-12-11 03:49:07"
-    },
-    {
-      "url": "https://tinbids.com/auction/260256/",
-      "name": "Aged and Discontinued - Sutliff No. 5 Limited Edition Numbered Tin 1.5oz",
-      "date_end": "2026-12-11 03:49:10"
-    },
-    {
-      "url": "https://tinbids.com/auction/260257/",
-      "name": "Aged and Discontinued - Sutliff No. 5 Limited Edition Numbered Tin 1.5oz",
-      "date_end": "2026-12-11 03:49:10"
-    },
-    {
-      "url": "https://tinbids.com/auction/260262/",
-      "name": "Aged and Discontinued - Sutliff No. 4 Limited Edition Numbered Tin 1.5oz",
-      "date_end": "2026-12-11 03:49:22"
-    },
-    {
-      "url": "https://tinbids.com/auction/260264/",
-      "name": "Aged and Discontinued - Sutliff No. 4 Limited Edition Numbered Tin 1.5oz",
-      "date_end": "2026-12-11 03:49:34"
-    },
-    {
-      "url": "https://tinbids.com/auction/260266/",
-      "name": "Aged and Discontinued - Sutliff No. 4 Limited Edition Numbered Tin 1.5oz",
-      "date_end": "2026-12-11 03:49:35"
-    },
-    {
-      "url": "https://tinbids.com/auction/260268/",
-      "name": "Aged and Discontinued - Sutliff No. 4 Limited Edition Numbered Tin 1.5oz",
-      "date_end": "2026-12-11 03:49:36"
-    },
-    {
-      "url": "https://tinbids.com/auction/260269/",
-      "name": "Aged and Discontinued - Sutliff No. 4 Limited Edition Numbered Tin 1.5oz",
-      "date_end": "2026-12-11 03:49:36"
-    },
-    {
-      "url": "https://tinbids.com/auction/260272/",
-      "name": "2 tins Frog Morton On the Town",
-      "date_end": "2026-12-11 03:51:34"
-    },
-    {
-      "url": "https://tinbids.com/auction/260275/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:05"
-    },
-    {
-      "url": "https://tinbids.com/auction/260277/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:06"
-    },
-    {
-      "url": "https://tinbids.com/auction/260279/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:06"
-    },
-    {
-      "url": "https://tinbids.com/auction/260281/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:08"
-    },
-    {
-      "url": "https://tinbids.com/auction/260283/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:15"
-    },
-    {
-      "url": "https://tinbids.com/auction/260285/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:22"
-    },
-    {
-      "url": "https://tinbids.com/auction/260286/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:22"
-    },
-    {
-      "url": "https://tinbids.com/auction/260289/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:22"
-    },
-    {
-      "url": "https://tinbids.com/auction/260291/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:26"
-    },
-    {
-      "url": "https://tinbids.com/auction/260293/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:28"
-    },
-    {
-      "url": "https://tinbids.com/auction/260295/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:28"
-    },
-    {
-      "url": "https://tinbids.com/auction/260296/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:29"
-    },
-    {
-      "url": "https://tinbids.com/auction/260297/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:29"
-    },
-    {
-      "url": "https://tinbids.com/auction/260301/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:32"
-    },
-    {
-      "url": "https://tinbids.com/auction/260303/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:34"
-    },
-    {
-      "url": "https://tinbids.com/auction/260305/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:36"
-    },
-    {
-      "url": "https://tinbids.com/auction/260307/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:43"
-    },
-    {
-      "url": "https://tinbids.com/auction/260309/",
-      "name": "March 2026 Plum Pudding Special Reserve",
-      "date_end": "2026-12-11 04:08:45"
-    },
-    {
-      "url": "https://tinbids.com/auction/260313/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:03"
-    },
-    {
-      "url": "https://tinbids.com/auction/260315/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:05"
-    },
-    {
-      "url": "https://tinbids.com/auction/260317/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:08"
-    },
-    {
-      "url": "https://tinbids.com/auction/260319/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:11"
-    },
-    {
-      "url": "https://tinbids.com/auction/260321/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:13"
-    },
-    {
-      "url": "https://tinbids.com/auction/260323/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:15"
-    },
-    {
-      "url": "https://tinbids.com/auction/260325/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:22"
-    },
-    {
-      "url": "https://tinbids.com/auction/260327/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:24"
-    },
-    {
-      "url": "https://tinbids.com/auction/260329/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:26"
-    },
-    {
-      "url": "https://tinbids.com/auction/260331/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:27"
-    },
-    {
-      "url": "https://tinbids.com/auction/260333/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:29"
-    },
-    {
-      "url": "https://tinbids.com/auction/260335/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:33"
-    },
-    {
-      "url": "https://tinbids.com/auction/260337/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:36"
-    },
-    {
-      "url": "https://tinbids.com/auction/260339/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:38"
-    },
-    {
-      "url": "https://tinbids.com/auction/260341/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:42"
-    },
-    {
-      "url": "https://tinbids.com/auction/260343/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:46"
-    },
-    {
-      "url": "https://tinbids.com/auction/260345/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:51"
-    },
-    {
-      "url": "https://tinbids.com/auction/260347/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:53"
-    },
-    {
-      "url": "https://tinbids.com/auction/260349/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:58"
-    },
-    {
-      "url": "https://tinbids.com/auction/260351/",
-      "name": "Seattle Pipe Club Hogshead 2026",
-      "date_end": "2026-12-11 04:54:59"
-    },
-    {
-      "url": "https://tinbids.com/auction/260353/",
-      "name": "Seattle Pipe Club Plum Pudding Bourbon Barrel Aged 2026",
-      "date_end": "2026-12-11 04:59:54"
-    },
-    {
-      "url": "https://tinbids.com/auction/260355/",
-      "name": "Seattle Pipe Club Plum Pudding Bourbon Barrel Aged 2026",
-      "date_end": "2026-12-11 04:59:55"
-    },
-    {
-      "url": "https://tinbids.com/auction/260357/",
-      "name": "Seattle Pipe Club Plum Pudding Bourbon Barrel Aged 2026",
-      "date_end": "2026-12-11 04:59:56"
-    },
-    {
-      "url": "https://tinbids.com/auction/260359/",
-      "name": "Seattle Pipe Club Plum Pudding Bourbon Barrel Aged 2026",
-      "date_end": "2026-12-11 05:00:00"
-    },
-    {
-      "url": "https://tinbids.com/auction/260361/",
-      "name": "Seattle Pipe Club Plum Pudding Bourbon Barrel Aged 2026",
-      "date_end": "2026-12-11 05:00:08"
     },
     {
       "url": "https://tinbids.com/auction/260363/",
@@ -196963,76 +197680,6 @@
       "date_end": "2027-01-03 20:09:46"
     },
     {
-      "url": "https://tinbids.com/auction/261175/",
-      "name": "Per Jensen Port Guardian and Kings Watch",
-      "date_end": "2026-12-10 17:15:50"
-    },
-    {
-      "url": "https://tinbids.com/auction/261286/",
-      "name": "2011 Captain Earle's (C&D) Ten Russians, 2 oz, factory sealed",
-      "date_end": "2026-12-11 01:33:40"
-    },
-    {
-      "url": "https://tinbids.com/auction/261289/",
-      "name": "2011 Captain Earle's (C&D) Ten Russians, 2 oz, factory sealed",
-      "date_end": "2026-12-11 01:34:32"
-    },
-    {
-      "url": "https://tinbids.com/auction/261290/",
-      "name": "c.2009 Rattray's Red Rapparee (Made in EEC label), 50g, factory sealed",
-      "date_end": "2026-12-11 01:37:40"
-    },
-    {
-      "url": "https://tinbids.com/auction/261296/",
-      "name": "2006 Cornell & Diehl Rocking Chair (Butt Head Series), 2 oz, factory sealed",
-      "date_end": "2026-12-11 01:53:03"
-    },
-    {
-      "url": "https://tinbids.com/auction/261297/",
-      "name": "LOT of 3: Fribourg & Treyer Wingate (2000, 2012) + Waterloo No. 2, sealed 50g tins",
-      "date_end": "2026-12-11 01:55:29"
-    },
-    {
-      "url": "https://tinbids.com/auction/261298/",
-      "name": "Sutliff, Cringle Flake 2019,  LAST ONE!",
-      "date_end": "2026-12-11 02:03:47"
-    },
-    {
-      "url": "https://tinbids.com/auction/261299/",
-      "name": "Sutliff Cringle Flake 2020 (No Reserve) LAST ONE",
-      "date_end": "2026-12-11 02:04:02"
-    },
-    {
-      "url": "https://tinbids.com/auction/261300/",
-      "name": "Captain Black Cherry 7oz",
-      "date_end": "2026-12-11 02:04:14"
-    },
-    {
-      "url": "https://tinbids.com/auction/261301/",
-      "name": "2016 Sutliff Private Stock, Berkshire",
-      "date_end": "2026-12-11 02:04:28"
-    },
-    {
-      "url": "https://tinbids.com/auction/261302/",
-      "name": "Discontinued, Sutliff Cringle Flake 2023",
-      "date_end": "2026-12-11 02:04:38"
-    },
-    {
-      "url": "https://tinbids.com/auction/261303/",
-      "name": "Sutliff Cringle Flake 2022 (No Reserve)",
-      "date_end": "2026-12-11 02:04:53"
-    },
-    {
-      "url": "https://tinbids.com/auction/261304/",
-      "name": "Captain Earle's Nightwatch, 100g tall tin, factory sealed",
-      "date_end": "2026-12-11 02:10:12"
-    },
-    {
-      "url": "https://tinbids.com/auction/261305/",
-      "name": "2006 G.L. Pease Barbary Coast (Original Mixtures), 2 oz, factory sealed",
-      "date_end": "2026-12-11 02:12:49"
-    },
-    {
       "url": "https://tinbids.com/auction/261345/",
       "name": "2018 Hearth & Home White Knight x 4",
       "date_end": "2026-12-11 05:04:04"
@@ -198071,46 +198718,6 @@
       "url": "https://tinbids.com/auction/262036/",
       "name": "Sutliff 515 RC-1 Matured Red Va 1 pound 2022 *DISCONTINUED*",
       "date_end": "2026-12-14 17:07:59"
-    },
-    {
-      "url": "https://tinbids.com/auction/262111/",
-      "name": "(2) - 100g Tins of Orlik Golden Sliced - Aged Since November 2023",
-      "date_end": "2026-12-10 20:43:41"
-    },
-    {
-      "url": "https://tinbids.com/auction/262336/",
-      "name": "2008 Crop McCranie’s Red Ribbon 2012 Tin Date",
-      "date_end": "2026-12-11 03:45:20"
-    },
-    {
-      "url": "https://tinbids.com/auction/262337/",
-      "name": "2008 Crop McCranie’s Red Ribbon 2012 Tin Date",
-      "date_end": "2026-12-11 03:46:14"
-    },
-    {
-      "url": "https://tinbids.com/auction/262342/",
-      "name": "1983 Prime Red Virginia McCranie's Red Ribbon (1999 tin date)",
-      "date_end": "2026-12-11 03:47:24"
-    },
-    {
-      "url": "https://tinbids.com/auction/262343/",
-      "name": "2014 Dunhill Royal Yacht",
-      "date_end": "2026-12-11 03:47:58"
-    },
-    {
-      "url": "https://tinbids.com/auction/262347/",
-      "name": "2014 Escudo Navy De Luxe Lot of 2",
-      "date_end": "2026-12-11 03:48:32"
-    },
-    {
-      "url": "https://tinbids.com/auction/262348/",
-      "name": "Original Release 2016 Savinelli 140° Anniversary Blend #486/1400",
-      "date_end": "2026-12-11 03:49:24"
-    },
-    {
-      "url": "https://tinbids.com/auction/262352/",
-      "name": "RAVENWOOD - Twilight Reverie mellowed oriental",
-      "date_end": "2026-12-11 03:55:32"
     },
     {
       "url": "https://tinbids.com/auction/262134/",
@@ -200093,41 +200700,6 @@
       "date_end": "2026-12-19 16:23:30"
     },
     {
-      "url": "https://tinbids.com/auction/263323/",
-      "name": "2017 McClelland Frog Morton (Discontinued) Fantastic English Blend! BIN",
-      "date_end": "2026-12-11 01:58:02"
-    },
-    {
-      "url": "https://tinbids.com/auction/263329/",
-      "name": "2017 McClelland Frog Morton Cellar (Discontinued) Fantastic English Aromatic! BIN",
-      "date_end": "2026-12-11 02:00:28"
-    },
-    {
-      "url": "https://tinbids.com/auction/263347/",
-      "name": "Fresh 2026 Straus Sleepy Hollow Aromatic Tobacco 2oz",
-      "date_end": "2026-12-11 02:28:16"
-    },
-    {
-      "url": "https://tinbids.com/auction/263350/",
-      "name": "Low Country Carolina Christmas 2oz 2 tins",
-      "date_end": "2026-12-11 02:29:16"
-    },
-    {
-      "url": "https://tinbids.com/auction/263351/",
-      "name": "Straus Tobacco Wenceslas 2025 7.7oz",
-      "date_end": "2026-12-11 02:29:31"
-    },
-    {
-      "url": "https://tinbids.com/auction/263352/",
-      "name": "Cornell & Diehl Jolly Old St. Nicholas",
-      "date_end": "2026-12-11 02:29:49"
-    },
-    {
-      "url": "https://tinbids.com/auction/263353/",
-      "name": "50ish year old ERINMORE FLAKE Murray’s era!",
-      "date_end": "2026-12-11 02:31:08"
-    },
-    {
       "url": "https://tinbids.com/auction/263083/",
       "name": "2015 Spectre - 1 Tin NR BIN $40",
       "date_end": "2026-12-12 14:06:22"
@@ -200916,6 +201488,381 @@
       "url": "https://tinbids.com/auction/263419/",
       "name": "1920-30s HURLEY BURLEY 5-Cent Plug Cut Tobacco Unopened Package",
       "date_end": "2026-12-20 05:13:27"
+    },
+    {
+      "url": "https://tinbids.com/auction/263515/",
+      "name": "Cup o Joes Duo",
+      "date_end": "2026-12-11 17:04:07"
+    },
+    {
+      "url": "https://tinbids.com/auction/263516/",
+      "name": "Hearth & Home lot",
+      "date_end": "2026-12-11 17:05:08"
+    },
+    {
+      "url": "https://tinbids.com/auction/263517/",
+      "name": "Capstan",
+      "date_end": "2026-12-11 17:06:00"
+    },
+    {
+      "url": "https://tinbids.com/auction/263518/",
+      "name": "Mac Baren Pure VA",
+      "date_end": "2026-12-11 17:06:32"
+    },
+    {
+      "url": "https://tinbids.com/auction/263527/",
+      "name": "Germains Full Latakia",
+      "date_end": "2026-12-11 19:58:11"
+    },
+    {
+      "url": "https://tinbids.com/auction/263533/",
+      "name": "2024 Cornell & Diehl Small Batch Firebird Flake",
+      "date_end": "2026-12-11 20:00:28"
+    },
+    {
+      "url": "https://tinbids.com/auction/263534/",
+      "name": "2022 Mac Baren HH Balkan Blend x 2",
+      "date_end": "2026-12-11 20:01:25"
+    },
+    {
+      "url": "https://tinbids.com/auction/263535/",
+      "name": "2024 E. Hoffman Company Spilman Mixture (Sutliff)",
+      "date_end": "2026-12-11 20:01:58"
+    },
+    {
+      "url": "https://tinbids.com/auction/263555/",
+      "name": "Cornell & Diehl Steamworks 2026",
+      "date_end": "2026-12-11 20:16:07"
+    },
+    {
+      "url": "https://tinbids.com/auction/263565/",
+      "name": "Esoterica and so to bed",
+      "date_end": "2026-12-11 20:21:10"
+    },
+    {
+      "url": "https://tinbids.com/auction/263567/",
+      "name": "Esoterica Margate",
+      "date_end": "2026-12-11 20:22:39"
+    },
+    {
+      "url": "https://tinbids.com/auction/263569/",
+      "name": "Esoterica Margate",
+      "date_end": "2026-12-11 20:23:46"
+    },
+    {
+      "url": "https://tinbids.com/auction/263571/",
+      "name": "Germains Royal Latakia Mixture",
+      "date_end": "2026-12-11 20:26:11"
+    },
+    {
+      "url": "https://tinbids.com/auction/263573/",
+      "name": "Germains King Charles",
+      "date_end": "2026-12-11 20:28:01"
+    },
+    {
+      "url": "https://tinbids.com/auction/263575/",
+      "name": "Germains Plum Cake x 2",
+      "date_end": "2026-12-11 20:30:33"
+    },
+    {
+      "url": "https://tinbids.com/auction/263613/",
+      "name": "(2) - 100g Tins of Orlik Golden Sliced - Aged Since November 2023",
+      "date_end": "2026-12-11 22:41:49"
+    },
+    {
+      "url": "https://tinbids.com/auction/263621/",
+      "name": "Bengal Slices",
+      "date_end": "2026-12-11 23:33:19"
+    },
+    {
+      "url": "https://tinbids.com/auction/263652/",
+      "name": "RAVENWOOD - Twilight Reverie mellowed oriental",
+      "date_end": "2026-12-12 04:11:50"
+    },
+    {
+      "url": "https://tinbids.com/auction/263654/",
+      "name": "Cornell & Diehl Jolly Old St. Nicholas",
+      "date_end": "2026-12-12 04:13:00"
+    },
+    {
+      "url": "https://tinbids.com/auction/263655/",
+      "name": "Straus Tobacco Wenceslas 2025 7.7oz",
+      "date_end": "2026-12-12 04:13:48"
+    },
+    {
+      "url": "https://tinbids.com/auction/263656/",
+      "name": "Low Country Carolina Christmas 2oz 2 tins",
+      "date_end": "2026-12-12 04:14:05"
+    },
+    {
+      "url": "https://tinbids.com/auction/263657/",
+      "name": "Fresh 2026 Straus Sleepy Hollow Aromatic Tobacco 2oz",
+      "date_end": "2026-12-12 04:14:20"
+    },
+    {
+      "url": "https://tinbids.com/auction/263658/",
+      "name": "2026  Warped Scarecrow Pipe Tobacco 2oz",
+      "date_end": "2026-12-12 04:14:41"
+    },
+    {
+      "url": "https://tinbids.com/auction/263659/",
+      "name": "2 tins of Cornell & Diehl Carolina Red Flake 2oz Pipe Tobacco",
+      "date_end": "2026-12-12 04:15:07"
+    },
+    {
+      "url": "https://tinbids.com/auction/263660/",
+      "name": "Cornell & Diehl Sun Bear Bourbon Cask 2oz Pipe Tobacco",
+      "date_end": "2026-12-12 04:15:29"
+    },
+    {
+      "url": "https://tinbids.com/auction/263661/",
+      "name": "Cornell & Diehl Carolina Red Flake 2oz Pipe Tobacco",
+      "date_end": "2026-12-12 04:15:51"
+    },
+    {
+      "url": "https://tinbids.com/auction/263519/",
+      "name": "Sutliff Eastfarthing (Discontinued) Excellent English Aromatic! BIN",
+      "date_end": "2026-12-13 17:51:07"
+    },
+    {
+      "url": "https://tinbids.com/auction/263520/",
+      "name": "Chacom No. 5 - 50g",
+      "date_end": "2026-12-13 18:58:37"
+    },
+    {
+      "url": "https://tinbids.com/auction/263532/",
+      "name": "Germains Perique Mixture",
+      "date_end": "2026-12-13 19:58:53"
+    },
+    {
+      "url": "https://tinbids.com/auction/263547/",
+      "name": "2018 Smokers’ Haven In-B-Tween Mixture",
+      "date_end": "2026-12-13 20:08:56"
+    },
+    {
+      "url": "https://tinbids.com/auction/263546/",
+      "name": "McClelland Stave-Aged Virginia 35 Ribbon 2017",
+      "date_end": "2026-12-13 20:08:59"
+    },
+    {
+      "url": "https://tinbids.com/auction/263550/",
+      "name": "HH Old Dark Fired Plug Cut",
+      "date_end": "2026-12-13 20:09:17"
+    },
+    {
+      "url": "https://tinbids.com/auction/263553/",
+      "name": "Sunbear Bourbon Cask x 3",
+      "date_end": "2026-12-13 20:12:27"
+    },
+    {
+      "url": "https://tinbids.com/auction/263584/",
+      "name": "50g of Russ O's Blend Fire Storm From 2015",
+      "date_end": "2026-12-13 21:34:46"
+    },
+    {
+      "url": "https://tinbids.com/auction/263587/",
+      "name": "Camel \"Keg\" Late 90's",
+      "date_end": "2026-12-13 21:34:56"
+    },
+    {
+      "url": "https://tinbids.com/auction/263592/",
+      "name": "50g Of Former Private Flake By Dan Tobacco",
+      "date_end": "2026-12-13 21:35:13"
+    },
+    {
+      "url": "https://tinbids.com/auction/263595/",
+      "name": "100g Of G.L. Pease's Drucquer & Sons The Devil’s Own From 2016",
+      "date_end": "2026-12-13 21:35:21"
+    },
+    {
+      "url": "https://tinbids.com/auction/263631/",
+      "name": "McClelland Bulk Eastern Carolina Ribbon (2014) 64g",
+      "date_end": "2026-12-14 00:56:15"
+    },
+    {
+      "url": "https://tinbids.com/auction/263544/",
+      "name": "Rattray's Black Virginia Tobacco 1980's",
+      "date_end": "2026-12-15 20:08:15"
+    },
+    {
+      "url": "https://tinbids.com/auction/263545/",
+      "name": "Rattray's Brown Clunee Tobacco 1980's",
+      "date_end": "2026-12-15 20:08:37"
+    },
+    {
+      "url": "https://tinbids.com/auction/263600/",
+      "name": "Vintage Honest Scrap Tobacco bag 1910 stamp",
+      "date_end": "2026-12-15 21:36:05"
+    },
+    {
+      "url": "https://tinbids.com/auction/263623/",
+      "name": "Extremely Rare Sweated By Sutliff Signed By Jeremy McKenna",
+      "date_end": "2026-12-15 23:35:27"
+    },
+    {
+      "url": "https://tinbids.com/auction/263624/",
+      "name": "McClelland Mixture 14 Wax Sealed 4oz Tin",
+      "date_end": "2026-12-15 23:35:53"
+    },
+    {
+      "url": "https://tinbids.com/auction/263523/",
+      "name": "HU Dockworker (German Market) Rare Find",
+      "date_end": "2026-12-17 19:49:55"
+    },
+    {
+      "url": "https://tinbids.com/auction/263524/",
+      "name": "Hearth & Home - Home Sweet Home -  Out of Production",
+      "date_end": "2026-12-17 19:50:15"
+    },
+    {
+      "url": "https://tinbids.com/auction/263525/",
+      "name": "Hearth & Home Cerberus 50g - Out of Production",
+      "date_end": "2026-12-17 19:50:36"
+    },
+    {
+      "url": "https://tinbids.com/auction/263526/",
+      "name": "Lot of 2 - Mac Baren Virginia No 1 August 2025",
+      "date_end": "2026-12-17 19:52:32"
+    },
+    {
+      "url": "https://tinbids.com/auction/263528/",
+      "name": "2022 PRESBYTERIAN MIXTURE 50g tin",
+      "date_end": "2026-12-17 19:58:29"
+    },
+    {
+      "url": "https://tinbids.com/auction/263536/",
+      "name": "2024 ROBERT McCONNELL SCOTTISH FLAKE 50g tin",
+      "date_end": "2026-12-17 20:03:03"
+    },
+    {
+      "url": "https://tinbids.com/auction/263559/",
+      "name": "60s Era Five Brothers Pipe Smoking Tobacco NO RESERVE",
+      "date_end": "2026-12-17 20:19:32"
+    },
+    {
+      "url": "https://tinbids.com/auction/263576/",
+      "name": "From Beyond by Cornell & Diehl Limited Release!  BIN Available!",
+      "date_end": "2026-12-17 20:47:03"
+    },
+    {
+      "url": "https://tinbids.com/auction/263577/",
+      "name": "Sutliff-Eastfarthing (Discontinued) Similar to Frog Morton Cellar-No longer in production.",
+      "date_end": "2026-12-17 20:47:14"
+    },
+    {
+      "url": "https://tinbids.com/auction/263578/",
+      "name": "John Cotton's Double Pressed Virginia Sealed 50g Tin! Last Virginia Tobacco made by Sutliff! Discontinued! No longer in production or available! Get it while you still can!",
+      "date_end": "2026-12-17 20:47:25"
+    },
+    {
+      "url": "https://tinbids.com/auction/263579/",
+      "name": "Sutliff Crumble Kake Red Virginia! One of the best Red virginias Reminiscent of McC 5100 Red cake! Discontinued! No Longer in Production! Grab yours while you still can! BIN Available!",
+      "date_end": "2026-12-17 20:47:37"
+    },
+    {
+      "url": "https://tinbids.com/auction/263580/",
+      "name": "War Horse Bar! If you know then you know! What a phenomenal and stout blend this was! Discontinued grab a tin while you still can!",
+      "date_end": "2026-12-17 20:47:57"
+    },
+    {
+      "url": "https://tinbids.com/auction/263581/",
+      "name": "GL Pease 25th Anniversary Silver Jubilee! Limited Edition with superb 25 Year Old Virginias! GL Pease honor worthy blend!",
+      "date_end": "2026-12-17 20:48:18"
+    },
+    {
+      "url": "https://tinbids.com/auction/263582/",
+      "name": "Cringle Flake 2024 (last of the old Mclelland tobacco Stock) Cringle Flake Discontinued!",
+      "date_end": "2026-12-17 20:48:38"
+    },
+    {
+      "url": "https://tinbids.com/auction/263583/",
+      "name": "Cringle Flake 2023 (12 year old Virginias & 22 Year Old Perique)",
+      "date_end": "2026-12-17 20:48:50"
+    },
+    {
+      "url": "https://tinbids.com/auction/263602/",
+      "name": "Hearth & Home Fusilier's Ration - 50g",
+      "date_end": "2026-12-17 21:52:03"
+    },
+    {
+      "url": "https://tinbids.com/auction/263603/",
+      "name": "Sutliff Crumble Kake English #1 - 50g",
+      "date_end": "2026-12-17 21:52:25"
+    },
+    {
+      "url": "https://tinbids.com/auction/263604/",
+      "name": "1882 - Stokkeby 4th Generation - 100g tin - 2013",
+      "date_end": "2026-12-17 21:53:26"
+    },
+    {
+      "url": "https://tinbids.com/auction/263627/",
+      "name": "HU - InBeTween 50g",
+      "date_end": "2026-12-18 00:04:58"
+    },
+    {
+      "url": "https://tinbids.com/auction/263629/",
+      "name": "Plum Pudding Seattle Pipe Club Christmas Spirit",
+      "date_end": "2026-12-18 00:25:31"
+    },
+    {
+      "url": "https://tinbids.com/auction/263630/",
+      "name": "Seattle Pipe Club Mississippi River Special Reserve 4oz Sutliff",
+      "date_end": "2026-12-18 00:29:20"
+    },
+    {
+      "url": "https://tinbids.com/auction/263632/",
+      "name": "2017 Dunhill My Mixture 965 - 50g",
+      "date_end": "2026-12-18 01:34:10"
+    },
+    {
+      "url": "https://tinbids.com/auction/263633/",
+      "name": "Per Jensen Aftensmad 50g Limited Edition",
+      "date_end": "2026-12-18 01:51:25"
+    },
+    {
+      "url": "https://tinbids.com/auction/263648/",
+      "name": "Samuel Gawith Bothy Flake 50g Pipe Tobacco",
+      "date_end": "2026-12-18 03:31:47"
+    },
+    {
+      "url": "https://tinbids.com/auction/263649/",
+      "name": "Samuel Gawith Bothy Flake 50g Pipe Tobacco",
+      "date_end": "2026-12-18 03:32:06"
+    },
+    {
+      "url": "https://tinbids.com/auction/263650/",
+      "name": "Samuel Gawith 1792 Flake 50g Pipe Tobacco",
+      "date_end": "2026-12-18 03:32:25"
+    },
+    {
+      "url": "https://tinbids.com/auction/263651/",
+      "name": "Samuel Gawith 1792 Flake 50g Pipe Tobacco",
+      "date_end": "2026-12-18 03:32:41"
+    },
+    {
+      "url": "https://tinbids.com/auction/263543/",
+      "name": "30+ year old Mac Baren collection BIN",
+      "date_end": "2026-12-20 20:07:06"
+    },
+    {
+      "url": "https://tinbids.com/auction/263558/",
+      "name": "Mac Baren HH Latakia Flake 1 LB",
+      "date_end": "2026-12-20 20:18:07"
+    },
+    {
+      "url": "https://tinbids.com/auction/263614/",
+      "name": "3x Cornell & Diehl From Beyond Sealed Tins (2023)",
+      "date_end": "2026-12-20 22:46:29"
+    },
+    {
+      "url": "https://tinbids.com/auction/263618/",
+      "name": "3 sealed tins Cobblestone Outdoors Hiking, Camping & Burley Plug Brick",
+      "date_end": "2026-12-20 23:11:11"
+    },
+    {
+      "url": "https://tinbids.com/auction/263653/",
+      "name": "50ish year old ERINMORE FLAKE Murray’s era!",
+      "date_end": "2026-12-21 04:12:34"
     }
   ],
   "scrape_history": [
@@ -203312,6 +204259,13 @@
       "added": 7,
       "price_changed": 0,
       "total": 6583
+    },
+    {
+      "date": "2026-12-11T05:00:26.528330+00:00",
+      "found": 87,
+      "added": 47,
+      "price_changed": 17,
+      "total": 6630
     }
   ]
 }
