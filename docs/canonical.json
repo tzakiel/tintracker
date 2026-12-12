@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-12T17:10:41.393013+00:00",
+  "generated": "2026-12-12T18:54:19.176489+00:00",
   "stats": {
-    "total_listings": 11630,
-    "excluded_multipacks": 3288,
+    "total_listings": 11710,
+    "excluded_multipacks": 3297,
     "total_tins": 1530,
     "multi_member_tins": 952,
     "listings_in_groups": 6665,
@@ -4557,14 +4557,18 @@
               "name": "Balkan by Brebbia Syr. Latakia 50g tin – Year 2007",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/balkan-by-brebbia-syr-latakia-50g-tin-year-2007-2/",
-              "price": "$80.00",
-              "last_updated": "2026-11-28T18:13:32.588253+00:00",
+              "price": "$75.00",
+              "last_updated": "2026-12-12T18:29:14.013888+00:00",
               "first_seen": "2026-11-28T18:13:32.588253+00:00",
               "year": "2007",
               "price_history": [
                 {
                   "price": "$80.00",
                   "date": "2026-11-28T18:13:32.588253+00:00"
+                },
+                {
+                  "price": "$75.00",
+                  "date": "2026-12-12T18:29:14.013888+00:00"
                 }
               ]
             },
@@ -32137,15 +32141,19 @@
             {
               "name": "A&C Petersen era Dobie’s Four Square London Mixture 50g tin – Year 1994",
               "source": "pipestud.com",
-              "url": "https://www.pipestud.com/product/tobacco-tins/ac-petersen-era-dobies-four-square-london-mixture-50g-tin-year-1994/",
-              "price": "$175.00",
-              "last_updated": "2026-10-10T17:13:34.526548+00:00",
+              "url": "https://www.pipestud.com/product/tobacco-tins/ac-petersen-era-dobies-four-square-london-mixture-50g-tin-year-1994-2/",
+              "price": "$150.00",
+              "last_updated": "2026-12-12T18:29:14.013888+00:00",
               "first_seen": "2026-10-10T17:13:34.526548+00:00",
               "year": "1994",
               "price_history": [
                 {
                   "price": "$175.00",
                   "date": "2026-10-10T17:13:34.526548+00:00"
+                },
+                {
+                  "price": "$150.00",
+                  "date": "2026-12-12T18:29:14.013888+00:00"
                 }
               ]
             }
@@ -37923,15 +37931,19 @@
             {
               "name": "Dunhill Nightcap 50g tins – First Year 2005 Orlik Production",
               "source": "pipestud.com",
-              "url": "https://www.pipestud.com/product/tobacco-tins/dunhill-nightcap-50g-tins-first-year-2005-orlik-production/",
-              "price": "$65.00",
-              "last_updated": "2026-11-14T18:13:30.731190+00:00",
+              "url": "https://www.pipestud.com/product/tobacco-tins/dunhill-nightcap-50g-tins-first-year-2005-orlik-production-2/",
+              "price": "$70.00",
+              "last_updated": "2026-12-12T18:29:14.013888+00:00",
               "first_seen": "2026-11-14T18:13:30.731190+00:00",
               "year": "2005",
               "price_history": [
                 {
                   "price": "$65.00",
                   "date": "2026-11-14T18:13:30.731190+00:00"
+                },
+                {
+                  "price": "$70.00",
+                  "date": "2026-12-12T18:29:14.013888+00:00"
                 }
               ]
             },
@@ -130764,7 +130776,7 @@
             {
               "name": "PCCA Dulcet Two Virginia Flake in a 50g tin – Year 1995 Production & Made by McClelland’s",
               "source": "pipestud.com",
-              "url": "https://www.pipestud.com/product/tobacco-tins/pcca-dulcet-two-virginia-flake-in-a-50g-tin-year-1995-production-made-by-mcclellands-2/",
+              "url": "https://www.pipestud.com/product/tobacco-tins/pcca-dulcet-two-virginia-flake-in-a-50g-tin-year-1995-production-made-by-mcclellands-3/",
               "price": "$90.00",
               "last_updated": "2026-10-10T17:13:34.526548+00:00",
               "first_seen": "2026-10-10T17:13:34.526548+00:00",
@@ -163059,6 +163071,25 @@
           "quantity": "50g",
           "members": [
             {
+              "name": "Sutliff Cringle Flake Holiday Edition 50g tins – Year 2021",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/sutliff-cringle-flake-holiday-edition-50g-tins-year-2021/",
+              "price": "$45.00",
+              "last_updated": "2026-12-12T18:29:14.013888+00:00",
+              "first_seen": "2026-10-10T17:13:34.526548+00:00",
+              "year": "2021",
+              "price_history": [
+                {
+                  "price": "$40.00",
+                  "date": "2026-10-10T17:13:34.526548+00:00"
+                },
+                {
+                  "price": "$45.00",
+                  "date": "2026-12-12T18:29:14.013888+00:00"
+                }
+              ]
+            },
+            {
               "name": "Sutliff Cringle Flake Holiday Edition 50g tin – Year 2021",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/sutliff-cringle-flake-holiday-edition-50g-tin-year-2021-2/",
@@ -163070,21 +163101,6 @@
                 {
                   "price": "$40.00",
                   "date": "2026-10-31T17:13:39.398675+00:00"
-                }
-              ]
-            },
-            {
-              "name": "Sutliff Cringle Flake Holiday Edition 50g tins – Year 2021",
-              "source": "pipestud.com",
-              "url": "https://www.pipestud.com/product/tobacco-tins/sutliff-cringle-flake-holiday-edition-50g-tins-year-2021/",
-              "price": "$40.00",
-              "last_updated": "2026-10-10T17:13:34.526548+00:00",
-              "first_seen": "2026-10-10T17:13:34.526548+00:00",
-              "year": "2021",
-              "price_history": [
-                {
-                  "price": "$40.00",
-                  "date": "2026-10-10T17:13:34.526548+00:00"
                 }
               ]
             },
@@ -173264,8 +173280,8 @@
               "name": "Von Eicken’s Black & Gold English Blend 2oz tins – 1990’s era",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/von-eickens-black-gold-english-blend-2oz-tins-1990s-era-2/",
-              "price": "$65.00",
-              "last_updated": "2026-11-07T18:13:33.441945+00:00",
+              "price": "$45.00",
+              "last_updated": "2026-12-12T18:29:14.013888+00:00",
               "first_seen": "2026-06-27T19:29:21.362652+00:00",
               "year": "1990",
               "price_history": [
@@ -173276,6 +173292,10 @@
                 {
                   "price": "$65.00",
                   "date": "2026-11-07T18:13:33.441945+00:00"
+                },
+                {
+                  "price": "$45.00",
+                  "date": "2026-12-12T18:29:14.013888+00:00"
                 }
               ]
             }
@@ -178326,6 +178346,11 @@
     }
   ],
   "name_to_id": {
+    "Balkan by Brebbia Syr. Latakia 50g tin – Year 2007": "brebbia|balkan",
+    "Dunhill Nightcap 50g tins – First Year 2005 Orlik Production": "dunhill|nightcap",
+    "Von Eicken’s Black & Gold English Blend 2oz tins – 1990’s era": "voneicken|blackgoldmixture",
+    "A&C Petersen era Dobie’s Four Square London Mixture 50g tin – Year 1994": "dobies|foursquarelondonmixture",
+    "Sutliff Cringle Flake Holiday Edition 50g tins – Year 2021": "sutliff|cringleflakeholidayedition",
     "McClelland’s Personal Reserve Series Blackwoods Flake 100g tin – Year 2005": "mcclelland|blackwoodsflake",
     "McClelland’s Frog Morton On the Town 50g tin – Year 2017": "mcclelland|frogmortononthetown",
     "McClelland’s Syr. Latakia Super Balkan 50g tin -Year 2004": "mcclelland|syriansuperbalkan",
@@ -178367,7 +178392,6 @@
     "McClelland’s Frog Morton On the Town 100g tin – Year 2008": "mcclelland|frogmortononthetown",
     "Ashton Syr. Latakia Artisan’s Blend 50g tins – Year 2012": "ashton|artisansblend",
     "Murray’s Erinmore Flake 100g tin – Year 2008": "erinmore|flake",
-    "Balkan by Brebbia Syr. Latakia 50g tin – Year 2007": "brebbia|balkan",
     "Seattle Pipe Club Deception Pass 2oz tins – Years 2015 & 2016": "sutliff|spcdeceptionpass",
     "Hearth & Home Fusilier’s Ration 50g tin – Year 2015": "hearthhome|fusiliersration",
     "G.L. Pease Classic Collection Kensington 8oz Mylar Bags – First Year 2002 Production": "glpease|kensington",
@@ -178422,7 +178446,6 @@
     "McClelland’s Original Frog Morton 100g tin – Year 2005": "mcclelland|frogmorton",
     "McClelland’s Personal Reserve Series Dark Star 100g tin – Year 2005": "mcclelland|darkstar",
     "Rattray’s Marlin Flake 50g tins – Year 2010": "rattrays|marlinflake",
-    "Dunhill Nightcap 50g tins – First Year 2005 Orlik Production": "dunhill|nightcap",
     "Rattray’s Old Gowrie 100g tin – Year 2007": "rattrays|oldgowrie",
     "Rattray’s Hal O’ The Wynd 100g tin – Year 2010": "rattrays|halothewynd",
     "Friedman & Pease Fez 2oz tins- Year 1999": "friedmanpease|fez",
@@ -178451,7 +178474,6 @@
     "PCCA JAZZ 50g tin – Year 1995 & Made by McClelland’s": "pcca|jazz",
     "Wessex Classic Virginia 50g tin – Year 2012": "wessex|classicva",
     "G.L. Pease Classic Collection Stratford 2oz tin – First Year 2003 Production": "glpease|stratford",
-    "Von Eicken’s Black & Gold English Blend 2oz tins – 1990’s era": "voneicken|blackgoldmixture",
     "Sutliff Villiger 1888 Late Night 50g tins – Year 2011": "villiger|1888latenight",
     "Samuel Gawith Best Brown Flake 50g tin – Year 2014": "samuelgawith|bestbrownflake",
     "Sutliff Villiger 1888 After Dinner Virginia/Perique 50g tins – Year 2011": "villiger|1888afterdinner",
@@ -178660,14 +178682,12 @@
     "Sutliff Cringle Flake Holiday Edition 50g tin – Year 2024": "sutliff|cringleflakeholidayedition",
     "Seattle Pipe Club Hogshead 2oz tins – First Year 2022 Production": "sutliff|spchogshead",
     "Sutliff Cringle Flake Holiday Edition 2oz tin – Year 2023": "sutliff|cringleflakeholidayedition",
-    "A&C Petersen era Dobie’s Four Square London Mixture 50g tin – Year 1994": "dobies|foursquarelondonmixture",
     "A&C Petersen era Dobie’s Four Square Curlies 50g tin – Year 1994": "dobies|foursquarecurlies",
     "Dobie’s Four Square Original Mixture 50g tin – Year 1994": "dobies|foursquareoriginalmixture",
     "Mac Baren’s Plum Cake 7oz tin – 1970’s early 1980’s Fireside Industries Import era": "macbaren|plumcake",
     "Mac Baren’s Golden Extra 7oz tins – 1970’s early 1980’s Fireside Industries Import era": "macbaren|goldenextra",
     "Mac Baren Limited Edition Latakia Rolls 3-1/2oz tin – Year 2020 (Lot #2)": "macbaren|latakiarolls",
     "Mac Baren’s Limited Edition Royal Twist De Luxe Roll Cake 100g tin – Year 2023 (Lot #2)": "macbaren|royaltwist",
-    "Sutliff Cringle Flake Holiday Edition 50g tins – Year 2021": "sutliff|cringleflakeholidayedition",
     "Seattle Pipe Club Plum Pudding Bourbon Barrel Aged 2oz tins – Year 2021": "sutliff|spcplumpuddingbourbonbarrelaged",
     "Stokkebye’s Balkan Sasieni 200g tin – No Less Than 24-years old": "stg|balkansasieni",
     "McClelland’s Beacon 50g tins – Year 2017": "mcclelland|beacon",
