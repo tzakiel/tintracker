@@ -30,8 +30,8 @@ DATA_FILE = os.path.join(os.path.dirname(__file__), "docs", "products.json")
 PER_PAGE = 100     # Store API maximum
 MAX_PAGES = 30     # hard ceiling — prevents an infinite walk if the site misbehaves
 PAGE_DELAY = 2.0   # politeness between requests
-RUN_ATTEMPTS = 3
-RUN_RETRY_WAIT = 90
+RUN_ATTEMPTS = 6        # Cloudflare lets cloudscraper through only some of the time
+RUN_RETRY_WAIT = 300     # 5 min between tries, ~25 min total
 
 
 def _format_price(prices):
