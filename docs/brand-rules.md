@@ -419,3 +419,14 @@ User-approved new brands: **Super Value** (Black and Gold), **A. Broches & Co.**
 - Untagged **"In Between Mixture"** → Smokers' Haven / In-B-Tween Mixture.
 - **Unbranded bulk bags** ("Bulk <flavour> - 1lb Bag" with no maker) → is_tin: false (user approved).
 - HU Tobacco "Hommage to my friends - My Red Fox" / "Red Fox" → "My Red Fox".
+
+## Session Learnings (2026-12-12, Tinbids round, batch 3)
+
+- User-approved new brands (vintage tins): **Carrols** (Old Road), **Holger Danske** (Black & Bourbon), **Pipo** (Turkish), **State Express** (London Mixture, Ardath), **Sullivans** (Cavendish).
+- Russ Ouellette **"GT-11"** is a typo of **GP-11** (his Perique Blend).
+- PCCA 1996 McClelland "Perique" tin → existing "Blending Perique".
+- A&C Petersen Caledonian "Melange No. 466" → "Caledonian Melange No. 466 Grand Reserve".
+- Missouri Meerschaum 150th tins → "150th Anniversary". Brindley English tins → "English Mixture".
+- Per Jensen **Birds of a Feather** and **Pipe Force** → Sutliff (matches the catalog). Aftensmad and Harbour Dreams stay Per Jensen.
+- Douwe Egberts **"House Blend"** kept as its own blend, separate from Holland House Blend Regular/Aromatic.
+- Hearth & Home **"LJ Heart Virginia"** approved as a blend (overrides the batch 1 retirement for clear listings).
