@@ -58924,5 +58924,635 @@
     "blend": "Special Cavendish",
     "is_tin": true,
     "confidence": 0.95
+  },
+  "Ashton Celebrated Sovereign 1998 - 50g Sealed Tin (McClelland-Made w/ Syrian Latakia)": {
+    "brand": "Ashton",
+    "blend": "Celebrated Sovereign",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Billy Budd by Cornell & Diehl, mostly full jar and approx 4 oz tobacco weight": {
+    "brand": "Cornell & Diehl",
+    "blend": "Billy Budd",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Cornell and Diehl: Small Batch - Folklore 2oz Custom Jar": {
+    "brand": "Cornell & Diehl",
+    "blend": "Folklore",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Cornell and Diehl: Small Batch - FROM BEYOND 2025": {
+    "brand": "Cornell & Diehl",
+    "blend": "From Beyond",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2024 Palmetto Balkan - Cornell and Diehl": {
+    "brand": "Cornell & Diehl",
+    "blend": "Palmetto Balkan",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Cornell and Diehl: Small Batch - Carolina Red Flake 2022": {
+    "brand": "Cornell & Diehl",
+    "blend": "Small Batch Carolina Red Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Cornell and Diehl: Small Batch - Carolina Red Flake 2024": {
+    "brand": "Cornell & Diehl",
+    "blend": "Small Batch Carolina Red Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Cornell and Diehl: Small Batch - Carolina Red Flake 2026": {
+    "brand": "Cornell & Diehl",
+    "blend": "Small Batch Carolina Red Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Cornell & Diehl Steamworks 2026": {
+    "brand": "Cornell & Diehl",
+    "blend": "Steamworks",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Cornell and Diehl: Small Batch - Steamworks 2026": {
+    "brand": "Cornell & Diehl",
+    "blend": "Steamworks",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Dunhill - Elizabethan - 2016": {
+    "brand": "Dunhill",
+    "blend": "Elizabethan Mixture",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Dunhill Elizabethan (out of production)": {
+    "brand": "Dunhill",
+    "blend": "Elizabethan Mixture",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Dunhill Light Flake 50g (2008) – Sealed – Pre-2018 Dunhill": {
+    "brand": "Dunhill",
+    "blend": "Light Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Esoterica and so to bed": {
+    "brand": "Esoterica",
+    "blend": "And So To Bed",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "(2020) Fribourg & Treyer Vintage": {
+    "brand": "Fribourg & Treyer",
+    "blend": "Vintage Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2021 Fribourg & Treyer Vintage 50g": {
+    "brand": "Fribourg & Treyer",
+    "blend": "Vintage Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Fribourg & Treyer - Vintage - 50g": {
+    "brand": "Fribourg & Treyer",
+    "blend": "Vintage Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Fribourg & Treyer: VINTAGE FLAKE 50g 2004": {
+    "brand": "Fribourg & Treyer",
+    "blend": "Vintage Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2015 G.L. PEASE VIRGINIA CREAM approx. 1.9 ounces": {
+    "brand": "G.L. Pease",
+    "blend": "The Virginia Cream",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Westminster by G.L. Pease (from 2024), mostly full jar and approx 5 oz tobacco weight": {
+    "brand": "G.L. Pease",
+    "blend": "Westminster",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Dark Flake by Gawith Hoggarth & Co, 500 gram sealed (plastic) in opened box": {
+    "brand": "Gawith, Hoggarth & Co.",
+    "blend": "Dark Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Unannounced Limited Release *Small Batch * 2026 Red Virginia Flake 2oz Low Country Crescent Rising by Cornell & Diehl": {
+    "brand": "Low Country",
+    "blend": "Crescent Rising",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Full Sleeve - Mac Baren Burley London Blend": {
+    "brand": "Mac Baren",
+    "blend": "Burley London Blend",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "MAC BAREN BURLEY LONDON 100g 2012 (14 YEARS-OLD)": {
+    "brand": "Mac Baren",
+    "blend": "Burley London Blend",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Collectible Mac Baren Bold Kentucky Cake 1.75 oz Sealed Pipe Tobacco Tin 2015": {
+    "brand": "Mac Baren",
+    "blend": "HH Bold Kentucky",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Collectible Mac Baren Bold Kentucky Pressed Cake 3.5 oz Sealed Pipe Tobacco Tin 2022": {
+    "brand": "Mac Baren",
+    "blend": "HH Bold Kentucky",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2012 Mac Baren Old Dark Fired 3.5oz": {
+    "brand": "Mac Baren",
+    "blend": "HH Old Dark Fired",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2015 Mac Baren Old Dark Fired flakes 300g bulk from 1lb bag": {
+    "brand": "Mac Baren",
+    "blend": "HH Old Dark Fired",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2024 Mac Baren Old Dark Fired 3.5 oz tin": {
+    "brand": "Mac Baren",
+    "blend": "HH Old Dark Fired",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Collectible MacBaren Old Dark Fired Cake 1.75 oz Sealed Pipe Tobacco Tin 2023": {
+    "brand": "Mac Baren",
+    "blend": "HH Old Dark Fired",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Mac Baren 2012 H&H Old Dark Fired 100g Tin": {
+    "brand": "Mac Baren",
+    "blend": "HH Old Dark Fired",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Mac Baren Old Dark Fired 100g": {
+    "brand": "Mac Baren",
+    "blend": "HH Old Dark Fired",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Mac Baren Old Dark Fired 50g": {
+    "brand": "Mac Baren",
+    "blend": "HH Old Dark Fired",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "MacBaren Old Dark Fired 2017 1/2 lb": {
+    "brand": "Mac Baren",
+    "blend": "HH Old Dark Fired",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Old Dark Fired Plug Cut Mac Baren Limited Edition HH 2019 Tin #125 of 2000": {
+    "brand": "Mac Baren",
+    "blend": "HH Old Dark Fired Plug Cut",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2015 Mac Baren HH Pure Virginia - 1 Tin NR BIN $85": {
+    "brand": "Mac Baren",
+    "blend": "HH Pure Virginia",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Aged Mac Baren H&H Pure Virginia": {
+    "brand": "Mac Baren",
+    "blend": "HH Pure Virginia",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2006 Mac Baren Vintage Syrian 3.5 oz": {
+    "brand": "Mac Baren",
+    "blend": "HH Vintage Syrian",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2015 Mac Baren Vintage Syrian - 1 Tin NR BIN $125": {
+    "brand": "Mac Baren",
+    "blend": "HH Vintage Syrian",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "L348 Mac Baren Vintage Syrian 16oz Bag 2012": {
+    "brand": "Mac Baren",
+    "blend": "HH Vintage Syrian",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "L379 Mac Baren Vintage Syrian 1lb 2012": {
+    "brand": "Mac Baren",
+    "blend": "HH Vintage Syrian",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Mac Baren Navy Flake 2001": {
+    "brand": "Mac Baren",
+    "blend": "Navy Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2018 McCLELLAND No. 2010 CLASSIC VIRGINIA BULK 2.12 oz jarred": {
+    "brand": "McClelland",
+    "blend": "2010 Classic Virginia",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2015 McClelland’s 5100 1.5 Ounce - 1 Jar NR BIN $125": {
+    "brand": "McClelland",
+    "blend": "5100 Red Cake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "McClelland 5100  Sealed 2018  4.2 ounce or 120 grams": {
+    "brand": "McClelland",
+    "blend": "5100 Red Cake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "No Reserve-168 grams 2017 McClelland’s 5100": {
+    "brand": "McClelland",
+    "blend": "5100 Red Cake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2016 McClelland CPCC Rich Virginia Ribbon 50g unopened tin": {
+    "brand": "McClelland",
+    "blend": "CPCC Rich Virginia Ribbon",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "McClelland Club Selection Rich Virginia Ribbon 50g (2012)": {
+    "brand": "McClelland",
+    "blend": "CPCC Rich Virginia Ribbon",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "McClelland: CPCC RICH VIRGINIA RIBBON 2011": {
+    "brand": "McClelland",
+    "blend": "CPCC Rich Virginia Ribbon",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2012 McClelland’s Frog Morton - 1 Tin NR BIN $220": {
+    "brand": "McClelland",
+    "blend": "Frog Morton",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2017 McClelland’s Frog Morton Cellar - 1 tin NR BIN $225": {
+    "brand": "McClelland",
+    "blend": "Frog Morton's Cellar",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Grand Oriental Yenidje Highlander by McClelland": {
+    "brand": "McClelland",
+    "blend": "Grand Orientals Yenidje Highlander",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Grand Oriental Yenidje Highlander by McClelland 2009": {
+    "brand": "McClelland",
+    "blend": "Grand Orientals Yenidje Highlander",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "McClelland Grand Oriental Yenidje Highlander": {
+    "brand": "McClelland",
+    "blend": "Grand Orientals Yenidje Highlander",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "McClelland Yenidje Highlander with Syrian Latakia": {
+    "brand": "McClelland",
+    "blend": "Grand Orientals Yenidje Highlander",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "McClelland No. 24 Virginia 2016": {
+    "brand": "McClelland",
+    "blend": "No. 24 Matured Virginia",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "McClelland No. 27 Virginia": {
+    "brand": "McClelland",
+    "blend": "No. 27 Matured Virginia",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "McClelland Virginia 35 Ribbon Stave Aged  2017 Sealed 3.5 Ounce Tin": {
+    "brand": "McClelland",
+    "blend": "Stave Aged Virginia",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Vintage STAVE AGED McClelland Virginia 35 Ribbon 50g Tin": {
+    "brand": "McClelland",
+    "blend": "Stave Aged Virginia",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2011 Crop McCranie’s Red Ribbon 2017 Tin Date": {
+    "brand": "McCranie's",
+    "blend": "Red Ribbon",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "50g Of McClelland-made Erik Nording Retriever Blend From 2001!": {
+    "brand": "Nording",
+    "blend": "Hunter Blend Retriever",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Ravenwood Frog Morton's Chalet - 50g": {
+    "brand": "Ravenwood",
+    "blend": "Frog Morton's Chalet",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Ravenwood Frog Morton’s Chalet 50g": {
+    "brand": "Ravenwood",
+    "blend": "Frog Morton's Chalet",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Aged Samuel Gawith 1792 Flake - Full 8oz Box packed in Labelled Jar": {
+    "brand": "Samuel Gawith",
+    "blend": "1792 Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Samuel Gawith Commonwealth 50g Tin SEALED – 2015 – Full Strength Mixture – RARE": {
+    "brand": "Samuel Gawith",
+    "blend": "Commonwealth Mixture",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Samuel Gawith Commonwealth Full Strength Mixture — 2018 Cellared Tin": {
+    "brand": "Samuel Gawith",
+    "blend": "Commonwealth Mixture",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Aged Samuel Gawith Full Virginia Flake Burnt Ends - Full 8oz Box packed in Labelled Jar": {
+    "brand": "Samuel Gawith",
+    "blend": "Full Virginia Flake Burnt Ends",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Aged Samuel Gawith St. James Flake - Full 8oz Box packed in Labelled Jar": {
+    "brand": "Samuel Gawith",
+    "blend": "St. James Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Savinelli Doblone d’ Oro 11/19": {
+    "brand": "Savinelli",
+    "blend": "Doblone d'Oro",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Sir Walter Raleigh Aromatic 2022 7oz QTY 1": {
+    "brand": "Sir Walter Raleigh",
+    "blend": "Aromatic",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Solani Blend 656 Aged Burley Flake - 50g": {
+    "brand": "Solani",
+    "blend": "Aged Burley Flake 656",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Solani Blend 660 Silver Flake - 100g": {
+    "brand": "Solani",
+    "blend": "Silver 660",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Solani Silver Flake 660- 3.5oz": {
+    "brand": "Solani",
+    "blend": "Silver 660",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "St. Bruno Flake 2016": {
+    "brand": "St. Bruno",
+    "blend": "Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Maple Street by Sutliff, mostly full jar and approx 4 - 5 oz tobacco weight": {
+    "brand": "Sutliff",
+    "blend": "Maple Street",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Sutliff - Red Virginia - Discontinued NO RESERVE": {
+    "brand": "Sutliff",
+    "blend": "Red Virginia",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2026  Warped Scarecrow Pipe Tobacco 2oz": {
+    "brand": "Warped",
+    "blend": "Scarecrow",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "WARPED - The Haunting 2020": {
+    "brand": "Warped",
+    "blend": "The Haunting",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "WARPED - The Haunting 2025": {
+    "brand": "Warped",
+    "blend": "The Haunting",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Wessex-Campaign Dark Flake": {
+    "brand": "Wessex",
+    "blend": "Brigade Campaign Dark Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "Wessex Red Virginia Flake 50g 2005": {
+    "brand": "Wessex",
+    "blend": "Red Virginia Flake",
+    "is_tin": true,
+    "confidence": 0.92
+  },
+  "2 Cornell & Diehl Star of the East 2005": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "2 New 2026 Unopened Tins Of Warped Scarecrow Pipe Tobacco 2oz": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Aged Dunhill Dark Flake sleeve": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Aged Dunhill Flake Sleeve": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Aged Dunhill Flake sleeve": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Esoterica - 2 Margate Tins": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L325 Dunhill London Mixture 50gr 2011 Sleeve of 5": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L326 Dunhill Standard Mixture 50gr 2011 Sleeve of 5": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L327 Dunhill Dark Flake 50gr 2016 Sleeve of 5": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L329 Dunhill Elizabethan Mixture 50gr 2013 Sleeve of 5": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L330 Dunhill Flake 50gr 2011 Sleeve of 5": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L332 STG Escudo Navy De Luxe 50gr 2017 Sleeve of 5": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L357 McClelland's 50gr Stave Aged 35 Ribbon 2017 & Smyrna No.1 2015": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L380 Dunhill Flake 50gr 2011 Sleeve of 5": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L419 Dunhill Flake 50gr 2011 Sleeve of 5": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L421 Solani 50gr Aged Burley Flake & Virginia Flake 2016": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L439 McClelland 50gr Tudor Castle 2012 & Beacon Extra 2016": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L440 McClelland 50gr Rose of Latakia 2015 & Sovereign 2014": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L441 McClelland 50gr CPCC New Century 2011 & Black Shag 221B Series 2017": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L443 McClelland 50gr Smyrna No.1 2015 & Holiday Spirit 2016": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L444 McClelland 100gr Dominican Glory 2013 & Mixture No. 14 2017": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "McClelland Beacon (2007) + Aurora (2008) – 2 Sealed Tins – Discontinued": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Sleeve of 5 50g Sealed Tins - 2019 Peterson University Flake - NR BIN $150": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Very Nice Sealed Sleeve of 5 2018 Dunhill De Luxe Navy Rolls 50g. Tins": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
   }
 }

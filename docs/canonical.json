@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-12T22:08:30.079685+00:00",
+  "generated": "2026-12-12T22:35:14.790428+00:00",
   "stats": {
     "total_listings": 11710,
-    "excluded_multipacks": 3297,
+    "excluded_multipacks": 3321,
     "total_tins": 1533,
-    "multi_member_tins": 957,
-    "listings_in_groups": 6738,
+    "multi_member_tins": 961,
+    "listings_in_groups": 6823,
     "cross_source_tins": 737
   },
   "tins": [
@@ -1641,6 +1641,21 @@
                 {
                   "price": "$100.00",
                   "date": "2026-07-25T17:13:37.916898+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Ashton Celebrated Sovereign 1998 - 50g Sealed Tin (McClelland-Made w/ Syrian Latakia)",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/261104/",
+              "price": "$176.00",
+              "last_updated": "2026-12-12T17:00:26.251957+00:00",
+              "first_seen": "2026-12-12T06:02:59+00:00",
+              "year": "1998",
+              "price_history": [
+                {
+                  "price": "$176.00",
+                  "date": "2026-12-12T06:02:59+00:00"
                 }
               ]
             },
@@ -13062,6 +13077,29 @@
           ]
         },
         {
+          "quantity": "4oz",
+          "members": [
+            {
+              "name": "Billy Budd by Cornell & Diehl, mostly full jar and approx 4 oz tobacco weight",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/259364/",
+              "price": "$17.00",
+              "last_updated": "2026-12-12T17:00:26.251957+00:00",
+              "first_seen": "2026-12-12T15:59:31+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$17.00",
+                  "date": "2026-12-12T15:59:31+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        },
+        {
           "quantity": "8oz",
           "members": [
             {
@@ -17933,6 +17971,49 @@
       ],
       "sizes": [
         {
+          "quantity": "2oz",
+          "members": [
+            {
+              "name": "Cornell and Diehl: Small Batch - Folklore 2oz Custom Jar",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/261092/",
+              "price": "$19.00",
+              "last_updated": "2026-12-12T17:00:26.251957+00:00",
+              "first_seen": "2026-12-12T05:24:24+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$19.00",
+                  "date": "2026-12-12T05:24:24+00:00"
+                },
+                {
+                  "price": "$15.00",
+                  "date": "2026-12-12T17:00:26.251957+00:00"
+                },
+                {
+                  "price": "$19.00",
+                  "date": "2026-12-12T17:00:26.251957+00:00"
+                },
+                {
+                  "price": "$15.50",
+                  "date": "2026-12-12T17:00:26.251957+00:00"
+                },
+                {
+                  "price": "$15.00",
+                  "date": "2026-12-12T17:00:26.251957+00:00"
+                },
+                {
+                  "price": "$19.00",
+                  "date": "2026-12-12T17:00:26.251957+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        },
+        {
           "quantity": "4oz",
           "members": [
             {
@@ -18318,6 +18399,29 @@
                 {
                   "price": "$20",
                   "date": "2026-03-15T10:18:31+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Cornell and Diehl: Small Batch - FROM BEYOND 2025",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/260793/",
+              "price": "$27.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-12T03:04:31+00:00",
+              "year": "2025",
+              "price_history": [
+                {
+                  "price": "$27.00",
+                  "date": "2026-12-12T03:04:31+00:00"
+                },
+                {
+                  "price": "$21.00",
+                  "date": "2026-12-12T05:00:25.679755+00:00"
+                },
+                {
+                  "price": "$27.00",
+                  "date": "2026-12-12T05:00:25.679755+00:00"
                 }
               ]
             },
@@ -21660,6 +21764,21 @@
               ]
             },
             {
+              "name": "2024 Palmetto Balkan - Cornell and Diehl",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/261096/",
+              "price": "$76.00",
+              "last_updated": "2026-12-12T17:00:26.251957+00:00",
+              "first_seen": "2026-12-12T05:28:14+00:00",
+              "year": "2024",
+              "price_history": [
+                {
+                  "price": "$76.00",
+                  "date": "2026-12-12T05:28:14+00:00"
+                }
+              ]
+            },
+            {
               "name": "Palmetto Balkan - Cornell and Diehl SMALL BATCH 2026",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/246114/",
@@ -22848,6 +22967,36 @@
               ]
             },
             {
+              "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2022",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/261005/",
+              "price": "$39.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-12T04:53:05+00:00",
+              "year": "2022",
+              "price_history": [
+                {
+                  "price": "$39.00",
+                  "date": "2026-12-12T04:53:05+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2024",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/260985/",
+              "price": "$35.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-12T04:50:29+00:00",
+              "year": "2024",
+              "price_history": [
+                {
+                  "price": "$35.00",
+                  "date": "2026-12-12T04:50:29+00:00"
+                }
+              ]
+            },
+            {
               "name": "Cornell & Diehl Small Batch Carolina Red Flake 2024",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/251633/",
@@ -22923,6 +23072,21 @@
               ]
             },
             {
+              "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/260975/",
+              "price": "$25.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-12T04:43:02+00:00",
+              "year": "2026",
+              "price_history": [
+                {
+                  "price": "$25.00",
+                  "date": "2026-12-12T04:43:02+00:00"
+                }
+              ]
+            },
+            {
               "name": "2026 C&D Carolina Red Flake Small Batch — Sealed",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/237886/",
@@ -22963,6 +23127,7 @@
         "2019",
         "2020",
         "2021",
+        "2022",
         "2024",
         "2025",
         "2026"
@@ -24708,6 +24873,48 @@
                 {
                   "price": "$15",
                   "date": "2026-06-24T02:02:09.029335+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Cornell & Diehl Steamworks 2026",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/263555/",
+              "price": "$23.50",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-11T20:16:07+00:00",
+              "year": "2026",
+              "price_history": [
+                {
+                  "price": "$23.50",
+                  "date": "2026-12-11T20:16:07+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Cornell and Diehl: Small Batch - Steamworks 2026",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/260854/",
+              "price": "$22.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-12T03:42:55+00:00",
+              "year": "2026",
+              "price_history": [
+                {
+                  "price": "$21.00",
+                  "date": "2026-12-12T03:42:55+00:00"
+                },
+                {
+                  "price": "$22.00",
+                  "date": "2026-12-12T05:00:25.679755+00:00"
+                },
+                {
+                  "price": "$21.00",
+                  "date": "2026-12-12T05:00:25.679755+00:00"
+                },
+                {
+                  "price": "$22.00",
+                  "date": "2026-12-12T05:00:25.679755+00:00"
                 }
               ]
             },
@@ -35448,6 +35655,21 @@
           "quantity": "",
           "members": [
             {
+              "name": "Dunhill Elizabethan (out of production)",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/244463/",
+              "price": "$200.00",
+              "last_updated": "2026-10-25T04:00:26.015621+00:00",
+              "first_seen": "2026-10-25T00:07:18+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$200.00",
+                  "date": "2026-10-25T00:07:18+00:00"
+                }
+              ]
+            },
+            {
               "name": "Peterson.    Elizabethan Mixture",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/228108/",
@@ -35722,6 +35944,21 @@
                 {
                   "price": "$50.00",
                   "date": "2026-12-05T05:00:26.154148+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Dunhill - Elizabethan - 2016",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/233351/",
+              "price": "$59.00",
+              "last_updated": "2026-09-21T04:00:28.452285+00:00",
+              "first_seen": "2026-09-20T23:40:13+00:00",
+              "year": "2016",
+              "price_history": [
+                {
+                  "price": "$59.00",
+                  "date": "2026-09-20T23:40:13+00:00"
                 }
               ]
             },
@@ -36317,6 +36554,21 @@
                 {
                   "price": "$274.00",
                   "date": "2026-11-03T05:00:37.350494+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Dunhill Light Flake 50g (2008) – Sealed – Pre-2018 Dunhill",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/259158/",
+              "price": "$315.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-12T01:18:30+00:00",
+              "year": "2008",
+              "price_history": [
+                {
+                  "price": "$315.00",
+                  "date": "2026-12-12T01:18:30+00:00"
                 }
               ]
             },
@@ -44078,6 +44330,21 @@
         {
           "quantity": "",
           "members": [
+            {
+              "name": "Esoterica and so to bed",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/263565/",
+              "price": "$81.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-11T20:21:10+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$81.00",
+                  "date": "2026-12-11T20:21:10+00:00"
+                }
+              ]
+            },
             {
               "name": "Esoterica And so to Bed",
               "source": "Tinbids Auction (Sold)",
@@ -57207,6 +57474,25 @@
           "quantity": "50g",
           "members": [
             {
+              "name": "Fribourg & Treyer - Vintage - 50g",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/252992/",
+              "price": "$34.00",
+              "last_updated": "2026-11-23T05:00:24.189300+00:00",
+              "first_seen": "2026-11-15T17:04:43+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$24.00",
+                  "date": "2026-11-15T17:04:43+00:00"
+                },
+                {
+                  "price": "$34.00",
+                  "date": "2026-11-23T05:00:24.189300+00:00"
+                }
+              ]
+            },
+            {
               "name": "Fribourg & Treyer Vintage 50g tin SEALED",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/199116/",
@@ -57267,6 +57553,21 @@
               ]
             },
             {
+              "name": "Fribourg & Treyer: VINTAGE FLAKE 50g 2004",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/260468/",
+              "price": "$62.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-11T20:16:15+00:00",
+              "year": "2004",
+              "price_history": [
+                {
+                  "price": "$62.00",
+                  "date": "2026-12-11T20:16:15+00:00"
+                }
+              ]
+            },
+            {
               "name": "Fribourg & Treyer: VINTAGE FLAKE 50g 2004 - C",
               "source": "4noggins.com",
               "url": "https://www.4noggins.com/products/fribourg-treyer-vintage-flake-50g-2004-c",
@@ -57308,6 +57609,21 @@
                 {
                   "price": "$50.00",
                   "date": "2026-07-11T17:13:37.793839+00:00"
+                }
+              ]
+            },
+            {
+              "name": "2021 Fribourg & Treyer Vintage 50g",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/224217/",
+              "price": "$1.60",
+              "last_updated": "2026-09-07T04:00:22.007870+00:00",
+              "first_seen": "2026-09-06T21:06:14+00:00",
+              "year": "2021",
+              "price_history": [
+                {
+                  "price": "$1.60",
+                  "date": "2026-09-06T21:06:14+00:00"
                 }
               ]
             }
@@ -57397,6 +57713,21 @@
               ]
             },
             {
+              "name": "(2020) Fribourg & Treyer Vintage",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/250854/",
+              "price": "$35.00",
+              "last_updated": "2026-11-16T05:00:40.860583+00:00",
+              "first_seen": "2026-11-16T02:16:48+00:00",
+              "year": "2020",
+              "price_history": [
+                {
+                  "price": "$35.00",
+                  "date": "2026-11-16T02:16:48+00:00"
+                }
+              ]
+            },
+            {
               "name": "(2020) Fribourg & Treyer - Vintage",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/206517/",
@@ -57457,6 +57788,7 @@
         "2017",
         "2018",
         "2020",
+        "2021",
         "2025"
       ],
       "source": "Multiple sources"
@@ -68678,6 +69010,29 @@
           ]
         },
         {
+          "quantity": "2015g",
+          "members": [
+            {
+              "name": "2015 G.L. PEASE VIRGINIA CREAM approx. 1.9 ounces",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/221934/",
+              "price": "$8.00",
+              "last_updated": "2026-08-30T04:00:22.435289+00:00",
+              "first_seen": "2026-08-29T19:10:28+00:00",
+              "year": "2015",
+              "price_history": [
+                {
+                  "price": "$8.00",
+                  "date": "2026-08-29T19:10:28+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        },
+        {
           "quantity": "",
           "members": [
             {
@@ -68702,6 +69057,7 @@
         }
       ],
       "years": [
+        "2015",
         "2016",
         "2017",
         "2025"
@@ -69264,6 +69620,29 @@
           ]
         },
         {
+          "quantity": "5oz",
+          "members": [
+            {
+              "name": "Westminster by G.L. Pease (from 2024), mostly full jar and approx 5 oz tobacco weight",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/259360/",
+              "price": "$18.50",
+              "last_updated": "2026-12-12T17:00:26.251957+00:00",
+              "first_seen": "2026-12-12T15:52:20+00:00",
+              "year": "2024",
+              "price_history": [
+                {
+                  "price": "$18.50",
+                  "date": "2026-12-12T15:52:20+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        },
+        {
           "quantity": "8oz",
           "members": [
             {
@@ -69450,7 +69829,8 @@
         "2009",
         "2010",
         "2013",
-        "2020"
+        "2020",
+        "2024"
       ],
       "source": "Multiple sources"
     },
@@ -72080,6 +72460,21 @@
           "quantity": "500g",
           "members": [
             {
+              "name": "Dark Flake by Gawith Hoggarth & Co, 500 gram sealed (plastic) in opened box",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/239795/",
+              "price": "$137.00",
+              "last_updated": "2026-10-18T16:00:24.505832+00:00",
+              "first_seen": "2026-10-18T15:09:07+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$137.00",
+                  "date": "2026-10-18T15:09:07+00:00"
+                }
+              ]
+            },
+            {
               "name": "Gawith Hoggarth Dark Flake Factory Vacuum Sealed 500g box – Year 2015",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/gawith-hoggarth-dark-flake-factory-vacuum-sealed-500g-box-year-2015/",
@@ -72096,7 +72491,8 @@
             }
           ],
           "sources": [
-            "pipestud.com"
+            "pipestud.com",
+            "Tinbids Auction (Sold)"
           ]
         }
       ],
@@ -92250,6 +92646,21 @@
           "quantity": "2oz",
           "members": [
             {
+              "name": "Unannounced Limited Release *Small Batch * 2026 Red Virginia Flake 2oz Low Country Crescent Rising by Cornell & Diehl",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/218676/",
+              "price": "$30.00",
+              "last_updated": "2026-08-25T04:00:21.172735+00:00",
+              "first_seen": "2026-08-25T03:50:50+00:00",
+              "year": "2026",
+              "price_history": [
+                {
+                  "price": "$30.00",
+                  "date": "2026-08-25T03:50:50+00:00"
+                }
+              ]
+            },
+            {
               "name": "Unannounced Limited Release *Small Batch * Low Country Crescent Rising by Cornell & Diehl 2026 2oz",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/218680/",
@@ -92800,6 +93211,21 @@
               ]
             },
             {
+              "name": "MAC BAREN BURLEY LONDON 100g 2012 (14 YEARS-OLD)",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/222474/",
+              "price": "$58.00",
+              "last_updated": "2026-08-31T04:00:30.610637+00:00",
+              "first_seen": "2026-08-30T23:56:10+00:00",
+              "year": "2012",
+              "price_history": [
+                {
+                  "price": "$58.00",
+                  "date": "2026-08-30T23:56:10+00:00"
+                }
+              ]
+            },
+            {
               "name": "Very Nice Sealed 2020 Mac Baren Burley London Blend 100g. Tin",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/241505/",
@@ -92871,6 +93297,21 @@
           "quantity": "",
           "members": [
             {
+              "name": "Full Sleeve - Mac Baren Burley London Blend",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/245149/",
+              "price": "$310.00",
+              "last_updated": "2026-11-02T05:00:25.029003+00:00",
+              "first_seen": "2026-11-01T21:12:07+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$310.00",
+                  "date": "2026-11-01T21:12:07+00:00"
+                }
+              ]
+            },
+            {
               "name": "Mac B. Burley '24 release",
               "source": "Speak-Easy.Club",
               "url": "https://speak-easy.club/threads/mc-mac-sale.41030/",
@@ -92926,6 +93367,7 @@
         "1976",
         "1990",
         "2011",
+        "2012",
         "2015",
         "2020",
         "2021",
@@ -95947,6 +96389,21 @@
           "quantity": "1.75oz",
           "members": [
             {
+              "name": "Collectible Mac Baren Bold Kentucky Cake 1.75 oz Sealed Pipe Tobacco Tin 2015",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/251184/",
+              "price": "$52.00",
+              "last_updated": "2026-11-17T05:00:30.182475+00:00",
+              "first_seen": "2026-11-16T23:17:25+00:00",
+              "year": "2015",
+              "price_history": [
+                {
+                  "price": "$52.00",
+                  "date": "2026-11-16T23:17:25+00:00"
+                }
+              ]
+            },
+            {
               "name": "2015 MAC BAREN HH BOLD KENTUCKY 1.75 oz. tin",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/243504/",
@@ -96267,6 +96724,21 @@
                 {
                   "price": "$70.00",
                   "date": "2026-11-22T22:17:45+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Collectible Mac Baren Bold Kentucky Pressed Cake 3.5 oz Sealed Pipe Tobacco Tin 2022",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/224208/",
+              "price": "$60.01",
+              "last_updated": "2026-09-04T04:00:23.148171+00:00",
+              "first_seen": "2026-09-03T20:38:24+00:00",
+              "year": "2022",
+              "price_history": [
+                {
+                  "price": "$60.01",
+                  "date": "2026-09-03T20:38:24+00:00"
                 }
               ]
             }
@@ -97909,6 +98381,21 @@
               ]
             },
             {
+              "name": "Collectible MacBaren Old Dark Fired Cake 1.75 oz Sealed Pipe Tobacco Tin 2023",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/251196/",
+              "price": "$38.00",
+              "last_updated": "2026-11-17T05:00:30.182475+00:00",
+              "first_seen": "2026-11-16T23:33:10+00:00",
+              "year": "2023",
+              "price_history": [
+                {
+                  "price": "$38.00",
+                  "date": "2026-11-16T23:33:10+00:00"
+                }
+              ]
+            },
+            {
               "name": "Collectible Mac Baren Old Dark Fired Cake 1.75 oz Sealed Pipe Tobacco Tin 2023",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/226866/",
@@ -97948,6 +98435,21 @@
                 {
                   "price": "$49.00",
                   "date": "2026-11-29T19:29:55+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Mac Baren Old Dark Fired 50g",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/225906/",
+              "price": "$60.00",
+              "last_updated": "2026-09-08T16:00:28.412810+00:00",
+              "first_seen": "2026-09-08T12:32:06+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$60.00",
+                  "date": "2026-09-08T12:32:06+00:00"
                 }
               ]
             },
@@ -98124,6 +98626,29 @@
               ]
             },
             {
+              "name": "2012 Mac Baren Old Dark Fired 3.5oz",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/237590/",
+              "price": "$100.00",
+              "last_updated": "2026-10-07T04:00:27.438668+00:00",
+              "first_seen": "2026-09-12T01:31:55+00:00",
+              "year": "2012",
+              "price_history": [
+                {
+                  "price": "$100.00",
+                  "date": "2026-09-12T01:31:55+00:00"
+                },
+                {
+                  "price": "$104.00",
+                  "date": "2026-10-01T04:00:22.299982+00:00"
+                },
+                {
+                  "price": "$100.00",
+                  "date": "2026-10-07T04:00:27.438668+00:00"
+                }
+              ]
+            },
+            {
               "name": "2012 Mac Baren HH Old Dark Fired 3.5oz",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/217830/",
@@ -98248,6 +98773,21 @@
               ]
             },
             {
+              "name": "2024 Mac Baren Old Dark Fired 3.5 oz tin",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/224962/",
+              "price": "$64.00",
+              "last_updated": "2026-09-07T04:00:22.007870+00:00",
+              "first_seen": "2026-09-06T05:51:47+00:00",
+              "year": "2024",
+              "price_history": [
+                {
+                  "price": "$64.00",
+                  "date": "2026-09-06T05:51:47+00:00"
+                }
+              ]
+            },
+            {
               "name": "Mac Baren Old Dark Fired 3.5 ounce 2024",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/215700/",
@@ -98321,6 +98861,21 @@
           "quantity": "100g",
           "members": [
             {
+              "name": "Mac Baren Old Dark Fired 100g",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/232953/",
+              "price": "$64.00",
+              "last_updated": "2026-09-29T04:00:24.401426+00:00",
+              "first_seen": "2026-09-28T19:50:08+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$64.00",
+                  "date": "2026-09-28T19:50:08+00:00"
+                }
+              ]
+            },
+            {
               "name": "Mac Baren’s HH Old Dark Fired 100g tin – First Year 2012 Production",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/mac-barens-hh-old-dark-fired-100g-tin-first-year-2012-production/",
@@ -98347,6 +98902,21 @@
                 {
                   "price": "$65.00",
                   "date": "2026-09-19T17:13:30.056012+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Mac Baren 2012 H&H Old Dark Fired 100g Tin",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/245693/",
+              "price": "$110.00",
+              "last_updated": "2026-10-30T04:00:25.227293+00:00",
+              "first_seen": "2026-10-30T01:41:25+00:00",
+              "year": "2012",
+              "price_history": [
+                {
+                  "price": "$110.00",
+                  "date": "2026-10-30T01:41:25+00:00"
                 }
               ]
             },
@@ -98412,7 +98982,8 @@
             }
           ],
           "sources": [
-            "pipestud.com"
+            "pipestud.com",
+            "Tinbids Auction (Sold)"
           ]
         },
         {
@@ -98436,6 +99007,29 @@
           ],
           "sources": [
             "Speak-Easy.Club"
+          ]
+        },
+        {
+          "quantity": "300g",
+          "members": [
+            {
+              "name": "2015 Mac Baren Old Dark Fired flakes 300g bulk from 1lb bag",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/252660/",
+              "price": "$120.00",
+              "last_updated": "2026-11-22T05:00:24.171383+00:00",
+              "first_seen": "2026-11-21T22:54:24+00:00",
+              "year": "2015",
+              "price_history": [
+                {
+                  "price": "$120.00",
+                  "date": "2026-11-21T22:54:24+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
           ]
         },
         {
@@ -98543,6 +99137,21 @@
                 {
                   "price": "$175.00",
                   "date": "2026-12-06T22:15:03+00:00"
+                }
+              ]
+            },
+            {
+              "name": "MacBaren Old Dark Fired 2017 1/2 lb",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/241882/",
+              "price": "$122.00",
+              "last_updated": "2026-10-23T04:00:25.258057+00:00",
+              "first_seen": "2026-10-22T21:20:10+00:00",
+              "year": "2017",
+              "price_history": [
+                {
+                  "price": "$122.00",
+                  "date": "2026-10-22T21:20:10+00:00"
                 }
               ]
             },
@@ -98747,6 +99356,21 @@
         {
           "quantity": "",
           "members": [
+            {
+              "name": "Old Dark Fired Plug Cut Mac Baren Limited Edition HH 2019 Tin #125 of 2000",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/237402/",
+              "price": "$102.00",
+              "last_updated": "2026-10-02T16:00:29.846074+00:00",
+              "first_seen": "2026-10-02T05:12:09+00:00",
+              "year": "2019",
+              "price_history": [
+                {
+                  "price": "$102.00",
+                  "date": "2026-10-02T05:12:09+00:00"
+                }
+              ]
+            },
             {
               "name": "2019 MAC BAREN HH OLD DARK FIRED PLUG CUT",
               "source": "Tinbids Auction (Sold)",
@@ -99202,6 +99826,21 @@
               ]
             },
             {
+              "name": "Aged Mac Baren H&H Pure Virginia",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/243199/",
+              "price": "$50.00",
+              "last_updated": "2026-10-25T16:00:27.256215+00:00",
+              "first_seen": "2026-10-25T12:19:09+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$50.00",
+                  "date": "2026-10-25T12:19:09+00:00"
+                }
+              ]
+            },
+            {
               "name": "HH Pure Virginia 1lb Box (",
               "source": "Speak-Easy.Club",
               "url": "https://speak-easy.club/threads/va-va-per-lot.45594/unread",
@@ -99243,6 +99882,21 @@
                 {
                   "price": "$25",
                   "date": "2026-06-14T20:50:09+00:00"
+                }
+              ]
+            },
+            {
+              "name": "2015 Mac Baren HH Pure Virginia - 1 Tin NR BIN $85",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/263065/",
+              "price": "$85.00",
+              "last_updated": "2026-12-12T17:00:26.251957+00:00",
+              "first_seen": "2026-12-12T14:01:22+00:00",
+              "year": "2015",
+              "price_history": [
+                {
+                  "price": "$85.00",
+                  "date": "2026-12-12T14:01:22+00:00"
                 }
               ]
             },
@@ -100238,6 +100892,21 @@
               ]
             },
             {
+              "name": "2006 Mac Baren Vintage Syrian 3.5 oz",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/234484/",
+              "price": "$176.00",
+              "last_updated": "2026-09-28T04:00:22.631646+00:00",
+              "first_seen": "2026-09-27T16:51:51+00:00",
+              "year": "2006",
+              "price_history": [
+                {
+                  "price": "$176.00",
+                  "date": "2026-09-27T16:51:51+00:00"
+                }
+              ]
+            },
+            {
               "name": "3.5oz Sealed Tin - Mac Baren HH Vintage Syrian - 2010",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/202208/",
@@ -100442,6 +101111,29 @@
           ]
         },
         {
+          "quantity": "16oz",
+          "members": [
+            {
+              "name": "L348 Mac Baren Vintage Syrian 16oz Bag 2012",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/247275/",
+              "price": "$705.00",
+              "last_updated": "2026-11-06T05:00:28.205229+00:00",
+              "first_seen": "2026-11-06T00:41:32+00:00",
+              "year": "2012",
+              "price_history": [
+                {
+                  "price": "$705.00",
+                  "date": "2026-11-06T00:41:32+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        },
+        {
           "quantity": "",
           "members": [
             {
@@ -100535,6 +101227,21 @@
               ]
             },
             {
+              "name": "L379 Mac Baren Vintage Syrian 1lb 2012",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/252455/",
+              "price": "$400.00",
+              "last_updated": "2026-11-21T05:00:25.396620+00:00",
+              "first_seen": "2026-11-21T02:20:54+00:00",
+              "year": "2012",
+              "price_history": [
+                {
+                  "price": "$400.00",
+                  "date": "2026-11-21T02:20:54+00:00"
+                }
+              ]
+            },
+            {
               "name": "Mac Baren’s HH Vintage Syr. Latakia One-Pound Vacuum Sealed Bag – Year 2014",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/mac-barens-hh-vintage-syr-latakia-one-pound-vacuum-sealed-bag-year-2014/",
@@ -100561,6 +101268,25 @@
                 {
                   "price": "$275.00",
                   "date": "2026-11-14T18:13:30.731190+00:00"
+                }
+              ]
+            },
+            {
+              "name": "2015 Mac Baren Vintage Syrian - 1 Tin NR BIN $125",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/237737/",
+              "price": "$125.00",
+              "last_updated": "2026-10-09T16:00:27.710606+00:00",
+              "first_seen": "2026-10-02T13:31:38+00:00",
+              "year": "2015",
+              "price_history": [
+                {
+                  "price": "$120.00",
+                  "date": "2026-10-02T13:31:38+00:00"
+                },
+                {
+                  "price": "$125.00",
+                  "date": "2026-10-09T16:00:27.710606+00:00"
                 }
               ]
             },
@@ -101933,6 +102659,21 @@
                   "date": "2026-10-19T12:58:59+00:00"
                 }
               ]
+            },
+            {
+              "name": "Mac Baren Navy Flake 2001",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/260475/",
+              "price": "$80.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-11T20:20:00+00:00",
+              "year": "2001",
+              "price_history": [
+                {
+                  "price": "$80.00",
+                  "date": "2026-12-11T20:20:00+00:00"
+                }
+              ]
             }
           ],
           "sources": [
@@ -101943,6 +102684,7 @@
       "years": [
         "1970",
         "1989",
+        "2001",
         "2007",
         "2009",
         "2018",
@@ -105525,6 +106267,29 @@
       ],
       "sizes": [
         {
+          "quantity": "2.12oz",
+          "members": [
+            {
+              "name": "2018 McCLELLAND No. 2010 CLASSIC VIRGINIA BULK 2.12 oz jarred",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/260567/",
+              "price": "$79.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-12T00:49:24+00:00",
+              "year": "2018",
+              "price_history": [
+                {
+                  "price": "$79.00",
+                  "date": "2026-12-12T00:49:24+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        },
+        {
           "quantity": "4oz",
           "members": [
             {
@@ -105549,7 +106314,8 @@
         }
       ],
       "years": [
-        "2012"
+        "2012",
+        "2018"
       ],
       "source": "Tinbids Auction (Sold)"
     },
@@ -107407,6 +108173,29 @@
           ]
         },
         {
+          "quantity": "1.5oz",
+          "members": [
+            {
+              "name": "2015 McClelland’s 5100 1.5 Ounce - 1 Jar NR BIN $125",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/227145/",
+              "price": "$125.00",
+              "last_updated": "2026-09-05T16:00:21.475738+00:00",
+              "first_seen": "2026-09-05T12:38:09+00:00",
+              "year": "2015",
+              "price_history": [
+                {
+                  "price": "$125.00",
+                  "date": "2026-09-05T12:38:09+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        },
+        {
           "quantity": "2oz",
           "members": [
             {
@@ -107465,6 +108254,52 @@
           ],
           "sources": [
             "4noggins.com"
+          ]
+        },
+        {
+          "quantity": "4.2oz",
+          "members": [
+            {
+              "name": "McClelland 5100  Sealed 2018  4.2 ounce or 120 grams",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/256503/",
+              "price": "$102.00",
+              "last_updated": "2026-12-06T05:00:27.244207+00:00",
+              "first_seen": "2026-12-06T01:18:23+00:00",
+              "year": "2018",
+              "price_history": [
+                {
+                  "price": "$102.00",
+                  "date": "2026-12-06T01:18:23+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        },
+        {
+          "quantity": "168g",
+          "members": [
+            {
+              "name": "No Reserve-168 grams 2017 McClelland’s 5100",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/234152/",
+              "price": "$393.88",
+              "last_updated": "2026-09-27T04:00:22.532979+00:00",
+              "first_seen": "2026-09-26T20:19:34+00:00",
+              "year": "2017",
+              "price_history": [
+                {
+                  "price": "$393.88",
+                  "date": "2026-09-26T20:19:34+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
           ]
         },
         {
@@ -107565,7 +108400,9 @@
         "2010",
         "2012",
         "2014",
-        "2017"
+        "2015",
+        "2017",
+        "2018"
       ],
       "source": "Multiple sources"
     },
@@ -114518,6 +115355,21 @@
               ]
             },
             {
+              "name": "McClelland Club Selection Rich Virginia Ribbon 50g (2012)",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/258020/",
+              "price": "$100.00",
+              "last_updated": "2026-12-07T05:00:33.461235+00:00",
+              "first_seen": "2026-12-06T19:45:48+00:00",
+              "year": "2012",
+              "price_history": [
+                {
+                  "price": "$100.00",
+                  "date": "2026-12-06T19:45:48+00:00"
+                }
+              ]
+            },
+            {
               "name": "McClelland: CPCC RICH VIRGINIA RIBBON 50g 2015 - C",
               "source": "4noggins.com",
               "url": "https://www.4noggins.com/products/mcclelland-cpcc-rich-virginia-ribbon-50g-2015-c",
@@ -114546,6 +115398,25 @@
                   "date": "2026-07-11T17:13:37.793839+00:00"
                 }
               ]
+            },
+            {
+              "name": "2016 McClelland CPCC Rich Virginia Ribbon 50g unopened tin",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/239761/",
+              "price": "$99.00",
+              "last_updated": "2026-10-15T16:00:27.508081+00:00",
+              "first_seen": "2026-09-22T22:52:57+00:00",
+              "year": "2016",
+              "price_history": [
+                {
+                  "price": "$97.00",
+                  "date": "2026-09-22T22:52:57+00:00"
+                },
+                {
+                  "price": "$99.00",
+                  "date": "2026-10-15T16:00:27.508081+00:00"
+                }
+              ]
             }
           ],
           "sources": [
@@ -114571,6 +115442,21 @@
                   "date": "2026-08-02T21:01:00+00:00"
                 }
               ]
+            },
+            {
+              "name": "McClelland: CPCC RICH VIRGINIA RIBBON 2011",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/245282/",
+              "price": "$104.00",
+              "last_updated": "2026-11-02T17:00:26.458991+00:00",
+              "first_seen": "2026-11-02T07:32:10+00:00",
+              "year": "2011",
+              "price_history": [
+                {
+                  "price": "$104.00",
+                  "date": "2026-11-02T07:32:10+00:00"
+                }
+              ]
             }
           ],
           "sources": [
@@ -114580,6 +115466,7 @@
       ],
       "years": [
         "2008",
+        "2011",
         "2012",
         "2015",
         "2016"
@@ -116425,6 +117312,21 @@
                 {
                   "price": "$225.00",
                   "date": "2026-10-02T13:48:19+00:00"
+                }
+              ]
+            },
+            {
+              "name": "2012 McClelland’s Frog Morton - 1 Tin NR BIN $220",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/263090/",
+              "price": "$215.00",
+              "last_updated": "2026-12-12T17:00:26.251957+00:00",
+              "first_seen": "2026-12-12T14:12:06+00:00",
+              "year": "2012",
+              "price_history": [
+                {
+                  "price": "$215.00",
+                  "date": "2026-12-12T14:12:06+00:00"
                 }
               ]
             },
@@ -119089,6 +119991,21 @@
               ]
             },
             {
+              "name": "2017 McClelland’s Frog Morton Cellar - 1 tin NR BIN $225",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/263092/",
+              "price": "$220.00",
+              "last_updated": "2026-12-12T17:00:26.251957+00:00",
+              "first_seen": "2026-12-12T14:12:06+00:00",
+              "year": "2017",
+              "price_history": [
+                {
+                  "price": "$220.00",
+                  "date": "2026-12-12T14:12:06+00:00"
+                }
+              ]
+            },
+            {
               "name": "Frog Morton's Cellar Pipe Tobacco (2017 tin)",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/247771/",
@@ -120213,6 +121130,51 @@
           "quantity": "",
           "members": [
             {
+              "name": "McClelland Yenidje Highlander with Syrian Latakia",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/253426/",
+              "price": "$175.00",
+              "last_updated": "2026-11-24T05:00:29.063814+00:00",
+              "first_seen": "2026-11-23T20:26:26+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$175.00",
+                  "date": "2026-11-23T20:26:26+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Grand Oriental Yenidje Highlander by McClelland",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/244303/",
+              "price": "$120.00",
+              "last_updated": "2026-10-30T04:00:25.227293+00:00",
+              "first_seen": "2026-10-30T02:28:47+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$120.00",
+                  "date": "2026-10-30T02:28:47+00:00"
+                }
+              ]
+            },
+            {
+              "name": "McClelland Grand Oriental Yenidje Highlander",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/240499/",
+              "price": "$117.00",
+              "last_updated": "2026-10-15T04:00:24.821868+00:00",
+              "first_seen": "2026-10-14T19:29:27+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$117.00",
+                  "date": "2026-10-14T19:29:27+00:00"
+                }
+              ]
+            },
+            {
               "name": "McClelland Grand Orientals - Yenidje Highlander",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/196355/",
@@ -120226,6 +121188,21 @@
                   "date": "2026-06-25T16:29:57+00:00"
                 }
               ]
+            },
+            {
+              "name": "Grand Oriental Yenidje Highlander by McClelland 2009",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/249459/",
+              "price": "$140.00",
+              "last_updated": "2026-11-12T05:00:26.380197+00:00",
+              "first_seen": "2026-11-12T01:04:16+00:00",
+              "year": "2009",
+              "price_history": [
+                {
+                  "price": "$140.00",
+                  "date": "2026-11-12T01:04:16+00:00"
+                }
+              ]
             }
           ],
           "sources": [
@@ -120235,6 +121212,7 @@
       ],
       "years": [
         "2007",
+        "2009",
         "2011",
         "2012"
       ],
@@ -121857,6 +122835,21 @@
               ]
             },
             {
+              "name": "McClelland No. 24 Virginia 2016",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/240548/",
+              "price": "$227.00",
+              "last_updated": "2026-10-17T16:00:24.842030+00:00",
+              "first_seen": "2026-10-17T15:03:55+00:00",
+              "year": "2016",
+              "price_history": [
+                {
+                  "price": "$227.00",
+                  "date": "2026-10-17T15:03:55+00:00"
+                }
+              ]
+            },
+            {
               "name": "McClelland No. 24 Matured Virginia 2017",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/248389/",
@@ -122528,6 +123521,21 @@
         {
           "quantity": "",
           "members": [
+            {
+              "name": "McClelland No. 27 Virginia",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/248004/",
+              "price": "$127.00",
+              "last_updated": "2026-11-09T05:00:23.942517+00:00",
+              "first_seen": "2026-11-08T17:50:33+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$127.00",
+                  "date": "2026-11-08T17:50:33+00:00"
+                }
+              ]
+            },
             {
               "name": "McClelland No. 27 Virginia. (1996)  30 Years Vintage!",
               "source": "Tinbids Auction (Sold)",
@@ -125027,6 +126035,7 @@
       "display_name": "McClelland Stave Aged Virginia",
       "sources": [
         "pipestud.com",
+        "Tinbids Auction (Sold)",
         "4noggins.com",
         "Speak-Easy.Club"
       ],
@@ -125034,6 +126043,21 @@
         {
           "quantity": "50g",
           "members": [
+            {
+              "name": "Vintage STAVE AGED McClelland Virginia 35 Ribbon 50g Tin",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/237573/",
+              "price": "$82.00",
+              "last_updated": "2026-10-09T04:00:24.073768+00:00",
+              "first_seen": "2026-10-08T22:46:21+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$82.00",
+                  "date": "2026-10-08T22:46:21+00:00"
+                }
+              ]
+            },
             {
               "name": "McClelland’s Stave-Aged Virginia Ribbon 50g tins – First Year 2012 Production",
               "source": "pipestud.com",
@@ -125101,7 +126125,31 @@
           ],
           "sources": [
             "pipestud.com",
+            "Tinbids Auction (Sold)",
             "4noggins.com"
+          ]
+        },
+        {
+          "quantity": "3.5oz",
+          "members": [
+            {
+              "name": "McClelland Virginia 35 Ribbon Stave Aged  2017 Sealed 3.5 Ounce Tin",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/247880/",
+              "price": "$103.67",
+              "last_updated": "2026-11-08T05:00:23.676576+00:00",
+              "first_seen": "2026-11-08T00:35:12+00:00",
+              "year": "2017",
+              "price_history": [
+                {
+                  "price": "$103.67",
+                  "date": "2026-11-08T00:35:12+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
           ]
         },
         {
@@ -127861,6 +128909,21 @@
               ]
             },
             {
+              "name": "2011 Crop McCranie’s Red Ribbon 2017 Tin Date",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/263148/",
+              "price": "$165.00",
+              "last_updated": "2026-12-12T17:00:26.251957+00:00",
+              "first_seen": "2026-12-12T16:53:09+00:00",
+              "year": "2011",
+              "price_history": [
+                {
+                  "price": "$165.00",
+                  "date": "2026-12-12T16:53:09+00:00"
+                }
+              ]
+            },
+            {
               "name": "2015 McCranie’s Red Ribbon Prime 2008 Virginias",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/241563/",
@@ -129490,6 +130553,29 @@
       ],
       "sizes": [
         {
+          "quantity": "50g",
+          "members": [
+            {
+              "name": "50g Of McClelland-made Erik Nording Retriever Blend From 2001!",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/259907/",
+              "price": "$62.00",
+              "last_updated": "2026-12-07T05:00:33.461235+00:00",
+              "first_seen": "2026-12-06T22:41:49+00:00",
+              "year": "2001",
+              "price_history": [
+                {
+                  "price": "$62.00",
+                  "date": "2026-12-06T22:41:49+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        },
+        {
           "quantity": "",
           "members": [
             {
@@ -129513,7 +130599,9 @@
           ]
         }
       ],
-      "years": [],
+      "years": [
+        "2001"
+      ],
       "source": "Tinbids Auction (Sold)"
     },
     {
@@ -141072,6 +142160,25 @@
           "quantity": "50g",
           "members": [
             {
+              "name": "Ravenwood Frog Morton's Chalet - 50g",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/256943/",
+              "price": "$54.00",
+              "last_updated": "2026-12-04T05:00:27.428934+00:00",
+              "first_seen": "2026-10-16T15:08:16+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$55.00",
+                  "date": "2026-10-16T15:08:16+00:00"
+                },
+                {
+                  "price": "$54.00",
+                  "date": "2026-12-04T05:00:27.428934+00:00"
+                }
+              ]
+            },
+            {
               "name": "Frog Mortons Chalet\" 50g sealed tin",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/244238/",
@@ -141083,6 +142190,21 @@
                 {
                   "price": "$55.00",
                   "date": "2026-10-24T00:50:09+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Ravenwood Frog Morton’s Chalet 50g",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/242397/",
+              "price": "$60.00",
+              "last_updated": "2026-10-16T04:00:25.007087+00:00",
+              "first_seen": "2026-10-15T18:52:36+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$60.00",
+                  "date": "2026-10-15T18:52:36+00:00"
                 }
               ]
             },
@@ -145457,6 +146579,21 @@
           "quantity": "8oz",
           "members": [
             {
+              "name": "Aged Samuel Gawith 1792 Flake - Full 8oz Box packed in Labelled Jar",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/260663/",
+              "price": "$80.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-12T02:38:44+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$80.00",
+                  "date": "2026-12-12T02:38:44+00:00"
+                }
+              ]
+            },
+            {
               "name": "1792 Flake 8 oz Factory box (stored in Mylar, seal intact)",
               "source": "Speak-Easy.Club",
               "url": "https://speak-easy.club/threads/cellar-reduction-sale-all-proceeds-go-to-save-chonkers.44728/unread",
@@ -148363,6 +149500,21 @@
               ]
             },
             {
+              "name": "Samuel Gawith Commonwealth 50g Tin SEALED – 2015 – Full Strength Mixture – RARE",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/258169/",
+              "price": "$25.00",
+              "last_updated": "2026-12-07T05:00:33.461235+00:00",
+              "first_seen": "2026-12-06T22:38:54+00:00",
+              "year": "2015",
+              "price_history": [
+                {
+                  "price": "$25.00",
+                  "date": "2026-12-06T22:38:54+00:00"
+                }
+              ]
+            },
+            {
               "name": "Commonwealth Mixture 50g 2018",
               "source": "Speak-Easy.Club",
               "url": "https://speak-easy.club/threads/lots-of-tins.29798/",
@@ -148380,6 +149532,7 @@
           ],
           "sources": [
             "pipestud.com",
+            "Tinbids Auction (Sold)",
             "4noggins.com",
             "Speak-Easy.Club"
           ]
@@ -148479,6 +149632,21 @@
               ]
             },
             {
+              "name": "Samuel Gawith Commonwealth Full Strength Mixture — 2018 Cellared Tin",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/238441/",
+              "price": "$35.00",
+              "last_updated": "2026-10-08T04:00:28.732075+00:00",
+              "first_seen": "2026-10-08T02:49:35+00:00",
+              "year": "2018",
+              "price_history": [
+                {
+                  "price": "$35.00",
+                  "date": "2026-10-08T02:49:35+00:00"
+                }
+              ]
+            },
+            {
               "name": "2024 SAMUEL GAWITH COMMONWEALTH MIXTURE",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/236022/",
@@ -148506,6 +149674,7 @@
         "2012",
         "2013",
         "2014",
+        "2015",
         "2017",
         "2018",
         "2020",
@@ -149977,6 +151146,21 @@
         {
           "quantity": "8oz",
           "members": [
+            {
+              "name": "Aged Samuel Gawith Full Virginia Flake Burnt Ends - Full 8oz Box packed in Labelled Jar",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/260638/",
+              "price": "$90.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-12T02:31:10+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$90.00",
+                  "date": "2026-12-12T02:31:10+00:00"
+                }
+              ]
+            },
             {
               "name": "Gawith Full Virginia Flake-Burnt Ends \"Caramelized Virginia Flake\" (8 oz sealed box) BIN Available! Extraordinary tobacco caramalized by the heat pressing process!",
               "source": "Tinbids Auction (Sold)",
@@ -153775,6 +154959,21 @@
           "quantity": "8oz",
           "members": [
             {
+              "name": "Aged Samuel Gawith St. James Flake - Full 8oz Box packed in Labelled Jar",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/260646/",
+              "price": "$90.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-12T02:35:35+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$90.00",
+                  "date": "2026-12-12T02:35:35+00:00"
+                }
+              ]
+            },
+            {
               "name": "'24 SG St James Flake 8oz",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/238897/",
@@ -155216,6 +156415,21 @@
           "quantity": "",
           "members": [
             {
+              "name": "Savinelli Doblone d’ Oro 11/19",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/257834/",
+              "price": "$50.99",
+              "last_updated": "2026-12-06T17:00:39.208169+00:00",
+              "first_seen": "2026-12-06T16:58:31+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$50.99",
+                  "date": "2026-12-06T16:58:31+00:00"
+                }
+              ]
+            },
+            {
               "name": "SAVINELLI DOBLONE D'ORO",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/236563/",
@@ -156102,6 +157316,29 @@
       ],
       "sizes": [
         {
+          "quantity": "7oz",
+          "members": [
+            {
+              "name": "Sir Walter Raleigh Aromatic 2022 7oz QTY 1",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/225357/",
+              "price": "$20.00",
+              "last_updated": "2026-09-07T04:00:22.007870+00:00",
+              "first_seen": "2026-09-07T00:28:14+00:00",
+              "year": "2022",
+              "price_history": [
+                {
+                  "price": "$20.00",
+                  "date": "2026-09-07T00:28:14+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        },
+        {
           "quantity": "12oz",
           "members": [
             {
@@ -156125,7 +157362,9 @@
           ]
         }
       ],
-      "years": [],
+      "years": [
+        "2022"
+      ],
       "source": "Tinbids Auction (Sold)"
     },
     {
@@ -158499,6 +159738,25 @@
           "quantity": "50g",
           "members": [
             {
+              "name": "Solani Blend 656 Aged Burley Flake - 50g",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/255364/",
+              "price": "$45.00",
+              "last_updated": "2026-11-30T05:00:31.907686+00:00",
+              "first_seen": "2026-10-26T14:09:58+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$50.00",
+                  "date": "2026-10-26T14:09:58+00:00"
+                },
+                {
+                  "price": "$45.00",
+                  "date": "2026-11-30T05:00:31.907686+00:00"
+                }
+              ]
+            },
+            {
               "name": "Tobacco Tin Solani 656 Aged Burley Flake 50 g Sealed Tin",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/251219/",
@@ -158964,8 +160222,46 @@
       ],
       "sizes": [
         {
+          "quantity": "3.5oz",
+          "members": [
+            {
+              "name": "Solani Silver Flake 660- 3.5oz",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/252656/",
+              "price": "$80.00",
+              "last_updated": "2026-11-22T05:00:24.171383+00:00",
+              "first_seen": "2026-11-21T21:06:40+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$80.00",
+                  "date": "2026-11-21T21:06:40+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        },
+        {
           "quantity": "100g",
           "members": [
+            {
+              "name": "Solani Blend 660 Silver Flake - 100g",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/233684/",
+              "price": "$90.00",
+              "last_updated": "2026-09-28T04:00:22.631646+00:00",
+              "first_seen": "2026-09-27T20:21:52+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$90.00",
+                  "date": "2026-09-27T20:21:52+00:00"
+                }
+              ]
+            },
             {
               "name": "Solani Silver Flake Blend 660 / 4.8 Out Of 5 Stars Rating / Red Virginia & Dark Fire Kentucky Tobacco 100g Tin",
               "source": "Tinbids Auction (Sold)",
@@ -159318,6 +160614,21 @@
               ]
             },
             {
+              "name": "St. Bruno Flake 2016",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/227882/",
+              "price": "$39.00",
+              "last_updated": "2026-09-13T04:00:23.967538+00:00",
+              "first_seen": "2026-09-13T02:51:30+00:00",
+              "year": "2016",
+              "price_history": [
+                {
+                  "price": "$39.00",
+                  "date": "2026-09-13T02:51:30+00:00"
+                }
+              ]
+            },
+            {
               "name": "x st Bruno 2018",
               "source": "Speak-Easy.Club",
               "url": "https://speak-easy.club/threads/blownout-sale.43411/",
@@ -159356,6 +160667,7 @@
       ],
       "years": [
         "1992",
+        "2016",
         "2018",
         "2021"
       ],
@@ -166319,6 +167631,29 @@
           ]
         },
         {
+          "quantity": "5oz",
+          "members": [
+            {
+              "name": "Maple Street by Sutliff, mostly full jar and approx 4 - 5 oz tobacco weight",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/259368/",
+              "price": "$24.50",
+              "last_updated": "2026-12-12T17:00:26.251957+00:00",
+              "first_seen": "2026-12-12T16:04:27+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$24.50",
+                  "date": "2026-12-12T16:04:27+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        },
+        {
           "quantity": "",
           "members": [
             {
@@ -167772,6 +169107,29 @@
                 {
                   "price": "$30.00",
                   "date": "2026-12-11T05:00:26.528330+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        },
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Sutliff - Red Virginia - Discontinued NO RESERVE",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/256584/",
+              "price": "$32.00",
+              "last_updated": "2026-11-29T05:00:27.087180+00:00",
+              "first_seen": "2026-11-29T01:48:48+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$32.00",
+                  "date": "2026-11-29T01:48:48+00:00"
                 }
               ]
             }
@@ -175153,6 +176511,21 @@
           "quantity": "2oz",
           "members": [
             {
+              "name": "2026  Warped Scarecrow Pipe Tobacco 2oz",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/263658/",
+              "price": "$40.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-12T04:14:41+00:00",
+              "year": "2026",
+              "price_history": [
+                {
+                  "price": "$40.00",
+                  "date": "2026-12-12T04:14:41+00:00"
+                }
+              ]
+            },
+            {
               "name": "New Unopened 2026 Tin of Warped Scarecrow Pipe Tobacco 2oz",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/258924/",
@@ -175308,6 +176681,40 @@
               ]
             },
             {
+              "name": "WARPED - The Haunting 2020",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/261025/",
+              "price": "$39.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-12T04:58:54+00:00",
+              "year": "2020",
+              "price_history": [
+                {
+                  "price": "$39.00",
+                  "date": "2026-12-12T04:58:54+00:00"
+                }
+              ]
+            },
+            {
+              "name": "WARPED - The Haunting 2025",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/261019/",
+              "price": "$29.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-12T04:56:47+00:00",
+              "year": "2025",
+              "price_history": [
+                {
+                  "price": "$25.00",
+                  "date": "2026-12-12T04:56:47+00:00"
+                },
+                {
+                  "price": "$29.00",
+                  "date": "2026-12-12T05:00:25.679755+00:00"
+                }
+              ]
+            },
+            {
               "name": "Warped - The Haunting Cake 2025",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/246135/",
@@ -175331,6 +176738,7 @@
       ],
       "years": [
         "2000",
+        "2020",
         "2023",
         "2025"
       ],
@@ -177320,6 +178728,21 @@
         {
           "quantity": "",
           "members": [
+            {
+              "name": "Wessex-Campaign Dark Flake",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/232897/",
+              "price": "$33.50",
+              "last_updated": "2026-09-26T04:00:29.993323+00:00",
+              "first_seen": "2026-09-25T16:12:11+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$33.50",
+                  "date": "2026-09-25T16:12:11+00:00"
+                }
+              ]
+            },
             {
               "name": "22 Years Vintage - Wessex Campaign Dark Flake Super Aged Dream Tobacco!",
               "source": "Tinbids Auction (Sold)",
@@ -179313,6 +180736,21 @@
           "quantity": "50g",
           "members": [
             {
+              "name": "Wessex Red Virginia Flake 50g 2005",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/260469/",
+              "price": "$80.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-12-11T20:16:47+00:00",
+              "year": "2005",
+              "price_history": [
+                {
+                  "price": "$80.00",
+                  "date": "2026-12-11T20:16:47+00:00"
+                }
+              ]
+            },
+            {
               "name": "Wessex Red Virginia Flake 50g tin – Year 2012",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/wessex-red-virginia-flake-50g-tin-year-2012/",
@@ -179464,6 +180902,7 @@
         }
       ],
       "years": [
+        "2005",
         "2012",
         "2015",
         "2017",
@@ -181056,7 +182495,35 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Cornell and Diehl: Small Batch - Folklore 2oz Custom Jar": "cornelldiehl|folklore",
+    "2024 Palmetto Balkan - Cornell and Diehl": "cornelldiehl|palmettobalkan",
+    "Ashton Celebrated Sovereign 1998 - 50g Sealed Tin (McClelland-Made w/ Syrian Latakia)": "ashton|celebratedsovereign",
+    "2015 Mac Baren HH Pure Virginia - 1 Tin NR BIN $85": "macbaren|hhpurevirginia",
+    "2012 McClelland’s Frog Morton - 1 Tin NR BIN $220": "mcclelland|frogmorton",
+    "2017 McClelland’s Frog Morton Cellar - 1 tin NR BIN $225": "mcclelland|frogmortonscellar",
+    "Westminster by G.L. Pease (from 2024), mostly full jar and approx 5 oz tobacco weight": "glpease|westminster",
+    "Billy Budd by Cornell & Diehl, mostly full jar and approx 4 oz tobacco weight": "cornelldiehl|billybudd",
+    "Maple Street by Sutliff, mostly full jar and approx 4 - 5 oz tobacco weight": "sutliff|maplestreet",
+    "2011 Crop McCranie’s Red Ribbon 2017 Tin Date": "mccranies|redribbon",
     "Esoterica Margate": "esoterica|margate",
+    "Cornell & Diehl Steamworks 2026": "cornelldiehl|steamworks",
+    "Fribourg & Treyer: VINTAGE FLAKE 50g 2004": "fribourgtreyer|vintageflake",
+    "Wessex Red Virginia Flake 50g 2005": "wessex|redvirginiaflake",
+    "Mac Baren Navy Flake 2001": "macbaren|navyflake",
+    "Esoterica and so to bed": "esoterica|andsotobed",
+    "2018 McCLELLAND No. 2010 CLASSIC VIRGINIA BULK 2.12 oz jarred": "mcclelland|2010classicvirginia",
+    "Dunhill Light Flake 50g (2008) – Sealed – Pre-2018 Dunhill": "dunhill|lightflake",
+    "Aged Samuel Gawith Full Virginia Flake Burnt Ends - Full 8oz Box packed in Labelled Jar": "samuelgawith|fullvirginiaflakeburntends",
+    "Aged Samuel Gawith St. James Flake - Full 8oz Box packed in Labelled Jar": "samuelgawith|stjamesflake",
+    "Aged Samuel Gawith 1792 Flake - Full 8oz Box packed in Labelled Jar": "samuelgawith|1792flake",
+    "Cornell and Diehl: Small Batch - FROM BEYOND 2025": "cornelldiehl|frombeyond",
+    "Cornell and Diehl: Small Batch - Steamworks 2026": "cornelldiehl|steamworks",
+    "2026  Warped Scarecrow Pipe Tobacco 2oz": "warped|scarecrow",
+    "Cornell and Diehl: Small Batch - Carolina Red Flake 2026": "cornelldiehl|smallbatchcarolinaredflake",
+    "Cornell and Diehl: Small Batch - Carolina Red Flake 2024": "cornelldiehl|smallbatchcarolinaredflake",
+    "Cornell and Diehl: Small Batch - Carolina Red Flake 2022": "cornelldiehl|smallbatchcarolinaredflake",
+    "WARPED - The Haunting 2025": "warped|thehaunting",
+    "WARPED - The Haunting 2020": "warped|thehaunting",
     "Cornell and Diehl: Small Batch 8 Eight State Burley": "cornelldiehl|smallbatcheightstateburley",
     "Cobblestone Café - Black Coffee - 50g": "cobblestone|blackcoffee",
     "Bengal Slices White Label - 50g": "sutliff|bengalsliceswhite",
@@ -181157,6 +182624,7 @@
     "McClelland Blackwoods Flake 100g (2014)": "mcclelland|blackwoodsflake",
     "Davidoff Royalty - 50g": "davidoff|royalty",
     "McClelland Beacon 50g (2013)": "mcclelland|beacon",
+    "McClelland Club Selection Rich Virginia Ribbon 50g (2012)": "mcclelland|cpccrichvirginiaribbon",
     "Smokers' Haven Our Best Blend 2oz Tin (J.F. Germain and Sons)": "smokershaven|ourbestblend",
     "50g Of Lane Limited LEO From 2013": "lanelimited|leo",
     "(McClelland) Benjamin Hartwell Private Reserve Signature Blend 50g (2009)": "benjaminhartwell|signatureblend",
@@ -181169,8 +182637,10 @@
     "L417 Butera Pelican 50gr Tin 2012": "butera|pelican",
     "50g Of Hearth & Home (discontinued) Anniversary FLAKE from 2012!": "hearthhome|anniversaryflake",
     "L418 Esoterica Penzance 50gr Tin 2016": "esoterica|penzance",
+    "Samuel Gawith Commonwealth 50g Tin SEALED – 2015 – Full Strength Mixture – RARE": "samuelgawith|commonwealthmixture",
     "Samuel Gawith Squadron Leader 50g Tin SEALED – 2015 – RARE": "samuelgawith|squadronleader",
     "Mac Baren HH Latakia Flake 100g Tin SEALED – 2014 – RARE": "macbaren|hhlatakiaflake",
+    "50g Of McClelland-made Erik Nording Retriever Blend From 2001!": "nording|hunterblendretriever",
     "2020 Hearth & Home Marquee Viprati - 1.75oz": "hearthhome|viprati",
     "2019 C&D Bayou Morning 8oz": "cornelldiehl|bayoumorning",
     "2018 C&D Bayou Morning Flake 8oz": "cornelldiehl|bayoumorningflake",
@@ -181179,6 +182649,7 @@
     "(McClelland) Butera Royal Vintage Matured Ribbon 50g (2013)": "butera|royalvintagematuredribbon",
     "Orlik Golden Sliced from 2021": "orlik|goldensliced",
     "John Cotton's Double Pressed Virginia 2022": "johncottons|doublepressedvirginia",
+    "Savinelli Doblone d’ Oro 11/19": "savinelli|doblonedoro",
     "Excellent Sealed Seattle Pipe Club Plum Pudding 4oz. Tin": "sutliff|spcplumpudding",
     "McClelland, Syrian Full Balkan Reserve PCCA (2000). 50 gr sealed tin": "pcca|fullbalkanreserve",
     "Carter Hall by John Middleton, 1 1/2 oz sealed box in original plastic overwrap": "johnmiddleton|carterhall",
@@ -181222,6 +182693,7 @@
     "Nice Sealed 2016 Borkum Riff No. 11 Mixture w/Trinidad Rum Limited Edition 100g. Tin - BIN $49": "borkumriff|limitededition11mixturewithtrinidadrum",
     "Firebird Flake from C&D (2025)": "cornelldiehl|firebirdflake",
     "MacBaren Dark Twist Sealed 2018  4.2 ounce or 120 grams": "macbaren|darktwist",
+    "McClelland 5100  Sealed 2018  4.2 ounce or 120 grams": "mcclelland|5100redcake",
     "Robert McConnell Latakia Flake Sealed Tin 2018  1.75 ounce or 50 grams": "robertmcconnell|latakiaflake",
     "Cornell & Diehl Dreams of Kadath Sealed Tin 2018  2.0 ounce or 57 grams": "cornelldiehl|dreamsofkadath",
     "Cornell & Diehl Mad Fiddler Flake Sealed Tin  2017 2.0 ounce or 57 grams": "cornelldiehl|madfiddlerflake",
@@ -181245,6 +182717,7 @@
     "2017 McClelland Balkan Blue (Discontinued) Fantastic Balkan Blend! BIN": "mcclelland|balkanblue",
     "2011 McClelland St. James Woods (Discontinued) Excellent Virginia Perique! BIN": "mcclelland|stjameswoods",
     "Heath & Home Fusilier's Ration 50g": "hearthhome|fusiliersration",
+    "Ravenwood Frog Morton's Chalet - 50g": "ravenwood|frogmortonschalet",
     "100g Wessex Gold Brick Virginia Plug Tobacco": "wessex|goldbrick",
     "G. L. Pease Caravan 2005": "glpease|caravan",
     "2 oz Tin of Limited Edition Low Country Carolina Christmas": "cornelldiehl|carolinachristmas",
@@ -181306,6 +182779,7 @@
     "2008 Dunhill Light Flake": "dunhill|lightflake",
     "2008 Dunhill Early Morning Pipe": "dunhill|earlymorningpipe",
     "2007 Escudo Navy De Luxe": "stg|escudonavydeluxe",
+    "Solani Blend 656 Aged Burley Flake - 50g": "solani|agedburleyflake656",
     "Low Country Cooper 2017": "lowcountry|cooper",
     "Bengal Slices 2017": "sutliff|bengalslices",
     "Hearth & Home Black House 2017": "hearthhome|blackhouse",
@@ -181362,6 +182836,7 @@
     "2016 Esoterica Penzance": "esoterica|penzance",
     "2021 Stonehenge flake": "glpease|stonehengeflake",
     "2016 C&D bijou": "cornelldiehl|bijou",
+    "Sutliff - Red Virginia - Discontinued NO RESERVE": "sutliff|redvirginia",
     "2013 Mac Baren Scottish mixture (3.5oz)": "macbaren|scottishmixture",
     "Very Old DUNHILL THE \"ROYAL YACHT\" MIXTURE Pipe Tobacco (1970s-80s?) - 50gm Sealed Tin": "dunhill|royalyacht",
     "Very Old DUNHILL GOLD BLEND Pipe Tobacco (1991?) - 1 3/4 oz Sealed Tin": "dunhill|goldblend",
@@ -181438,6 +182913,7 @@
     "McClelland 2040 Cyprian mixture 6.8 oz aged 22 years": "mcclelland|2040",
     "1988 Craven Mixture | The Legendary Tobacco Behind J. M. Barrie's Arcadia | Factory Sealed": "houseofcraven|cravenmixture",
     "2017 Dunhill Ye Olde Signe *Discontinued*": "dunhill|yeoldesigne",
+    "McClelland Yenidje Highlander with Syrian Latakia": "mcclelland|grandorientalsyenidjehighlander",
     "2019 Esoterica bag of St Ives $450": "esoterica|stives",
     "2019 Esoterica Dorchester 8oz bag BIN 500": "esoterica|dorchester",
     "2019 Esoterica bag of Pembroke $425": "esoterica|pembroke",
@@ -181456,6 +182932,7 @@
     "Only Once Per Year Release Fresh 2026 The Country Squire Christmas / Holiday Aromatic Tobacco Blend Figgy Pudding 2oz": "countrysquire|figgypudding",
     "Esoterica And So to Bed - 50g": "esoterica|andsotobed",
     "Germain's - Uncle Toms' Smoking Mixture - 50g": "jfgermain|uncletomssmokingmixture",
+    "Fribourg & Treyer - Vintage - 50g": "fribourgtreyer|vintageflake",
     "Excellent Sealed 2018 Dunhill Nightcap 50g. Tin": "dunhill|nightcap",
     "Excellent Sealed 2020 Fribourg & Treyer Cut Virginia Plug 50g. Tin": "fribourgtreyer|cutvirginiaplug",
     "Very Nice Sealed 2019 Schurch Onyx 50g. Tin": "schrch|onyx128",
@@ -181519,6 +182996,8 @@
     "C&D Haunted Bookshop- 5oz": "cornelldiehl|hauntedbookshop",
     "Carter Hall- 4.5oz": "johnmiddleton|carterhall",
     "HH Rustica 4183 of 7100- 3.5oz": "macbaren|hhrustica",
+    "Solani Silver Flake 660- 3.5oz": "solani|silver660",
+    "2015 Mac Baren Old Dark Fired flakes 300g bulk from 1lb bag": "macbaren|hholddarkfired",
     "2014 SAMUEL GAWITH WINTER TIME FLAKE approx. 1.5 oz jarred": "samuelgawith|wintertimeflake",
     "Very Nice Sealed 2017 McClelland's 221 S Series Black Shag 50g. Tin": "mcclelland|221bblackshag",
     "Very Nice Sealed 2017 C&D Star of the East Flake 2oz. Tin": "cornelldiehl|staroftheeast",
@@ -181569,6 +183048,7 @@
     "Lombard by G.L. Pease (dated 2022), 50 gr sealed bulging tin": "glpease|lombard",
     "Samuel Gawith Full Virginia Flake BIN $55 NR!": "samuelgawith|fullvirginiaflake",
     "McClelland’s 221B Series Arcadia 50g 1999": "mcclelland|221barcadia",
+    "L379 Mac Baren Vintage Syrian 1lb 2012": "macbaren|hhvintagesyrian",
     "2017 Hearth and Home Magnum Opus.": "hearthhome|magnumopus",
     "100g Tin of Mac Baren Plumcake Navy Blend": "macbaren|plumcake",
     "McClelland Frog Morton On The Town 2017": "mcclelland|frogmortononthetown",
@@ -181606,7 +183086,9 @@
     "Esoterica Pembroke 2024 8oz Bag": "esoterica|pembroke",
     "Collectible G.L. Pease Penny-Farthing 50g Sealed Pipe Tobacco Tin 2019": "glpease|pennyfarthing",
     "Dan Tobacco - The Mallard Flake Plus Perique - 50g - (German Market) - RARE FIND": "dantobacco|themallardflakeplusperique",
+    "Collectible Mac Baren Bold Kentucky Cake 1.75 oz Sealed Pipe Tobacco Tin 2015": "macbaren|hhboldkentucky",
     "Collectible Mac Baren HH Latakia Flake Blend a 1.75 oz’s Sealed Pipe Tobacco Tin 2015": "macbaren|hhlatakiaflake",
+    "Collectible MacBaren Old Dark Fired Cake 1.75 oz Sealed Pipe Tobacco Tin 2023": "macbaren|hholddarkfired",
     "2010 by McClelland for McCranies Pipe Shop Somerled Pipe Blend 2 oz’s Sealed Pipe Tobacco Tin": "mccranies|somerled",
     "Tobacco Tin Solani 656 Aged Burley Flake 50 g Sealed Tin": "solani|agedburleyflake656",
     "*SEATTLE PIPE CLUB DECEPTION PASS*": "sutliff|spcdeceptionpass",
@@ -181643,6 +183125,7 @@
     "(2020) Fribourg & Treyer Special Brown Flake": "fribourgtreyer|specialbrownflake",
     "(2019) Fribourg & Treyer Cut Blended Plug": "fribourgtreyer|cutblendedplug",
     "Aged  DTM SALTY DOGS": "dantobacco|saltydogs",
+    "(2020) Fribourg & Treyer Vintage": "fribourgtreyer|vintageflake",
     "(2020) Rattray’s Wallace Flake": "rattrays|wallaceflake",
     "Astley’s No. 109 Medium Flake": "astleys|no109mediumvirginiaflake",
     "Stonehaven 2017": "esoterica|stonehaven",
@@ -181737,6 +183220,7 @@
     "McClelland ANNIVERSARY 2005 -- 100 grams --Green Wax Seal": "mcclelland|anniversary",
     "McClelland BLACKWOODS FLAKE -- 2001 -- 100 grams": "mcclelland|blackwoodsflake",
     "McConnell - Folded Flake 1.75 oz / 50g 2004": "robertmcconnell|foldedflake",
+    "Grand Oriental Yenidje Highlander by McClelland 2009": "mcclelland|grandorientalsyenidjehighlander",
     "G. L. Pease Montgomery 8oz Tub (2005) - Aged 21 Yrs Sealed⁠ NR - Inaugural First-Year Release": "glpease|montgomery",
     "Aged 3 yrs - 2023 Esoterica DORCHESTER Virginia Perique VaPer blend": "esoterica|dorchester",
     "8yrs old 2018 Dunhill “Ready Rubbed” 1.76 oz 50g": "dunhill|readyrubbed",
@@ -181768,6 +183252,7 @@
     "Sealed 2024 Samuel Gawith Best Brown Flake 8oz. Sealed Box": "samuelgawith|bestbrownflake",
     "Very Nice Sealed 2012 Hearth & Home International Pipe Smoking Day 2012 50g. Tin": "hearthhome|internationalpipesmokingday",
     "Discontinued 2018 Sutliff 507C Virginia Slices 15.3 oz.": "sutliff|virginiaslices",
+    "McClelland No. 27 Virginia": "mcclelland|no27maturedvirginia",
     "C&D Sun Bear Navy Cask - 2025: (BIN $70)": "cornelldiehl|sunbearnavycask",
     "Aged Dunhill The Aperitif": "dunhill|aperitif",
     "Sealed 2024 Samuel Gawith Full Virginia Plug 8oz. Sealed Box": "samuelgawith|fullvirginiaplug",
@@ -181801,6 +183286,7 @@
     "Sun Bear - Tupelo (2023) - Cornell & Diehl": "cornelldiehl|sunbeartupelo",
     "McClelland Blackwoods Flake 2017 Sealed 3.5 Ounce": "mcclelland|blackwoodsflake",
     "McClelland Boston 1776 Virginia Flake  2017 Sealed 3.5 Ounce Tin": "mcclelland|boston1776",
+    "McClelland Virginia 35 Ribbon Stave Aged  2017 Sealed 3.5 Ounce Tin": "mcclelland|staveagedvirginia",
     "Borkum Riff Limited Edition 11°N Trinidad Rum 3.5oz 2016 Sealed 3.5 Ounce Tin": "borkumriff|limitededition11mixturewithtrinidadrum",
     "Dunhill Royal Yacht  2016 Sealed 1.75 Ounce Tin": "dunhill|royalyacht",
     "John Cotton's Smyrna 2016 Sealed 1.75 Ounce Tin": "johncottons|smyrna",
@@ -181851,6 +183337,7 @@
     "L344 Captain Black Grape 12oz Tin 2020": "captainblack|grape",
     "L345 Hearth & Home Black House 8oz Tin 2015": "hearthhome|blackhouse",
     "L346 Butera Pelican 2oz Tin 2012": "butera|pelican",
+    "L348 Mac Baren Vintage Syrian 16oz Bag 2012": "macbaren|hhvintagesyrian",
     "1950s Bell’s Three Nuns ~1/4 lb (Mason Jar + Original Cutter Tin) - Historic J&F Bell Perique VaPer (Pipe Appeal Video Provenance)": "bells|threenuns",
     "Ashton 2010 Artisan’s Blend -Syrian-": "ashton|artisansblend",
     "2018 Samuel Gawith St. James Flake bulk - 6.1  oz. - BIN for $119": "samuelgawith|stjamesflake",
@@ -181918,6 +183405,7 @@
     "SG Golden Glow": "samuelgawith|goldenglow",
     "McClelland Syrian Full Balkan Sealed 50g 2009": "mcclelland|syrianfullbalkan",
     "McClelland: SYRIAN SUPER BALKAN 50g 2009": "mcclelland|syriansuperbalkan",
+    "McClelland: CPCC RICH VIRGINIA RIBBON 2011": "mcclelland|cpccrichvirginiaribbon",
     "G.L. Pease Renaissance 2004": "glpease|renaissance",
     "Esoterica Pembroke - 50g": "esoterica|pembroke",
     "Gawith Hoggarth-Bob's Chocolate Flake": "gawithhoggarthco|bobschocolateflake",
@@ -181932,6 +183420,7 @@
     "50g Of Original McClelland's Murdock's Pipe From 2000!": "mccranies|murdockspipe",
     "2oz/57g Of Low Country Pipe & Cigar Cooper From 2008!": "lowcountry|cooper",
     "2oz G.L. Pease NASPC SMAUGWEED From 2003!": "glpease|smaugweed",
+    "Full Sleeve - Mac Baren Burley London Blend": "macbaren|burleylondonblend",
     "50g Of John Cotton's Numbers 1&2 From 2015": "johncottons|numbers12",
     "Samuel Gawith Brown Sugar Flake - Sealed 50g From 2016": "samuelgawith|brownsugarflake",
     "2019 SAMUEL GAWITH HANSOM FLAKE approx. 1.6 ounces": "samuelgawith|hansomflake",
@@ -182008,7 +183497,9 @@
     "Esoterica 2010 Margate 2oz Tin “16 YEARS AGED”": "esoterica|margate",
     "Rattray’s 2010 Old Gowrie 100g Tin": "rattrays|oldgowrie",
     "Rattray’s 2012 Hal O’ The Wind 100g Tin": "rattrays|halothewynd",
+    "Mac Baren 2012 H&H Old Dark Fired 100g Tin": "macbaren|hholddarkfired",
     "2024 Paladin Black Cherry - 1 Tin NR BIN $30": "paladin|blackcherry",
+    "Grand Oriental Yenidje Highlander by McClelland": "mcclelland|grandorientalsyenidjehighlander",
     "5.8 oz Esoterica Margate aged 22 years": "esoterica|margate",
     "2005 McClelland’s Frog Morton Across the Pond Syrian Latakia - 1 Tin NR BIN $300": "mcclelland|frogmortonacrossthepond",
     "Rare Esoterica Tobacciana: And So To Bed 1999": "esoterica|andsotobed",
@@ -182117,6 +183608,7 @@
     "8/1/2013–Samuel Gawith Best Brown Flake 4 oz": "samuelgawith|bestbrownflake",
     "McClelland 40th Anniversary - NR BIN $225": "mcclelland|40thanniversary",
     "Sealed 50 year old Velvet tin 14oz": "velvet|velvet",
+    "Aged Mac Baren H&H Pure Virginia": "macbaren|hhpurevirginia",
     "McClelland CHRISTMAS CHEER 2005": "mcclelland|christmascheer",
     "2025 Samuel Gawith 1792 Flake - 8oz": "samuelgawith|1792flake",
     "2025 Samuel Gawith Full Virginia Flake Burnt Ends": "samuelgawith|fullvirginiaflakeburntends",
@@ -182135,6 +183627,7 @@
     "Voodoo Queen Blend (same as Sutliff 523) by Altadis, full jar and approx 4 oz weight": "sutliff|voodooqueen",
     "Epiphany (2021) by Cornell & Diehl, full jar and approx 4.5 oz weight": "cornelldiehl|epiphany",
     "2014 BALKAN BY BREBBIA": "brebbia|balkan",
+    "Dunhill Elizabethan (out of production)": "dunhill|elizabethanmixture",
     "Samuel Gawith Chocolate Flake Burnt Ends 8oz Box": "samuelgawith|chocolateflakeburntends",
     "Birgham 2014 Legend Series Klondike Gold": "brigham|klondikegold",
     "2005 McClelland’s Frog Morton Across the Pond Syrian Latakia": "mcclelland|frogmortonacrossthepond",
@@ -182150,6 +183643,7 @@
     "McClelland Blakeney’s Best: Tawny Flake 2005 NR": "mcclelland|blakeneysbesttawnyflake",
     "Sutliff Blackthorn Shillelagh 8 oz. tin, \"St. Patricks Day Blend\" Limited Edition!  This is a rare treat and will never be made again! BIN Available": "sutliff|blackthorn",
     "McClelland 5100 Red Cake 2017": "mcclelland|5100redcake",
+    "MacBaren Old Dark Fired 2017 1/2 lb": "macbaren|hholddarkfired",
     "Estoterica Stonehaven 2019": "esoterica|stonehaven",
     "Solani Aged Burley Flake 2017": "solani|agedburleyflake656",
     "MacBaren HH Bold Kentucky 2015 3.5oz": "macbaren|hhboldkentucky",
@@ -182232,6 +183726,7 @@
     "Seattle Pipe Club Deception Pass": "sutliff|spcdeceptionpass",
     "Kentucky club, 1.5 ounce sealed box": "kentuckyclub|kentuckyclub",
     "Walnut, John Middleton Co (Dated 2006), 12 oz sealed tin": "johnmiddleton|walnut",
+    "Dark Flake by Gawith Hoggarth & Co, 500 gram sealed (plastic) in opened box": "gawithhoggarthco|darkflake",
     "McClelland, Full Balkan Reserve made for PCCA 2003, 50 gram sealed tin": "pcca|fullbalkanreserve",
     "Astleys, No 109 Medium Flake (2001), 50 gr sealed tin": "astleys|no109mediumvirginiaflake",
     "McClelland's Anniversary 2005-Green Wax seal": "mcclelland|anniversary",
@@ -182245,6 +183740,7 @@
     "Aged Orlik Golden Sliced": "orlik|goldensliced",
     "C&D Small Batch 2019 Carolina Red Flake": "cornelldiehl|smallbatchcarolinaredflake",
     "2012 Dunhill Nightcap 50g sealed tin": "dunhill|nightcap",
+    "McClelland No. 24 Virginia 2016": "mcclelland|no24maturedvirginia",
     "McClelland 40th Anniversary 2018": "mcclelland|40thanniversary",
     "Sutliff Private Stock Eastfarthing (Discontinued)": "sutliff|eastfarthing",
     "McClelland's Christmas Cheer 2014": "mcclelland|christmascheer",
@@ -182261,6 +183757,7 @@
     "C&D Folklore 2025 16oz (Only 2000 released)": "cornelldiehl|folklore",
     "Balkan Sobranie": "jfgermain|balkansobranie",
     "Hearth & Home Cerberus (Out of Production)": "hearthhome|cerberus",
+    "Ravenwood Frog Morton’s Chalet 50g": "ravenwood|frogmortonschalet",
     "2025 Solani 763 White & Black 50g": "solani|763",
     "Limited Release C&D Palmetto Balkan 8oz tin Small Batch": "cornelldiehl|palmettobalkan",
     "Butera Golden Cake 2016": "butera|goldencake",
@@ -182272,6 +183769,7 @@
     "JF Germain Plum Cake 50g Square Tin (2017)": "jfgermain|plumcake",
     "Smoker's Haven 20th Anniversary Mixture 8oz Tin Opened Vintage Columbus Ohio Pipe Shop": "smokershaven|20thanniversarymixture",
     "Sealed Gallaher's Rich Dark Honeydew Flake 50g Tin Belfast London Vintage Pipe Tobacco": "gallahers|richdarkhoneydew",
+    "2016 McClelland CPCC Rich Virginia Ribbon 50g unopened tin": "mcclelland|cpccrichvirginiaribbon",
     "Germain's Plum Cake Mixture - 50g": "jfgermain|plumcake",
     "CAO Flavours 4-Cherrybomb": "cao|cherrybomb",
     "Solani Blend 633 Virgina Flake with Perique - 100g": "solani|633",
@@ -182284,6 +183782,7 @@
     "WCC - Rouxgaroux - 2024 *Discontinued*": "watchcity|rouxgaroux",
     "Cornell & Diehl Small Batch “From Beyond” — October 2023 Limited Release": "cornelldiehl|frombeyond",
     "Sutliff Maple Shadows II - 2024  *Discontinued*": "sutliff|mapleshadowsii",
+    "McClelland Grand Oriental Yenidje Highlander": "mcclelland|grandorientalsyenidjehighlander",
     "2023 Mac Baren HH Rustica Limited Edition": "macbaren|hhrustica",
     "The Country Squire Tobacconist Figgy Pudding 2025 3.3oz": "countrysquire|figgypudding",
     "2014 LATAKIA FLAKE No. 9 BY BREBBIA": "brebbia|latakiaflakeno9",
@@ -182376,6 +183875,7 @@
     "Nording 4/2017 Labrador Hunter’s Bland": "nording|labrador",
     "GL Pease-Westminster": "glpease|westminster",
     "Edgeworth Extra High Grade Sliced 100gm/3.5oz": "larusbroco|edgeworthextrahighgradesliced",
+    "2015 Mac Baren Vintage Syrian - 1 Tin NR BIN $125": "macbaren|hhvintagesyrian",
     "Mac Baren Golden Extra - 1lb NR BIN $125": "macbaren|goldenextra",
     "2022 Mac Baren HH Burley Flake - 1 Tin NR BIN $65": "macbaren|hhburleyflake",
     "McClelland 221B Series: Honeydew 2015 NR": "mcclelland|221bhoneydew",
@@ -182403,6 +183903,7 @@
     "Esoterica Penzance 2011 8.5 oz": "esoterica|penzance",
     "Esoterica PENZANCE 8oz Sealed Bag": "esoterica|penzance",
     "McClelland ANNIVERSARY 100g Sealed Tin from 2002": "mcclelland|anniversary",
+    "Vintage STAVE AGED McClelland Virginia 35 Ribbon 50g Tin": "mcclelland|staveagedvirginia",
     "Vintage McClelland FROG MORTON 100g Sealed Tin": "mcclelland|frogmorton",
     "50g Ravenwood Bristlecone Small Batch Tobacco - Sold Out Everywhere": "ravenwood|bristlecone",
     "McClelland 3 Oaks Syrian 2016": "mcclelland|3oakssyrian",
@@ -182416,10 +183917,12 @@
     "Peterson The Royal Yacht Mixture — 2019 Cellared Tin": "peterson|royalyacht",
     "Samuel Gawith 1792 Flake — 2018 Cellared Tin": "samuelgawith|1792flake",
     "Samuel Gawith St. James Flake — 2018 Cellared Tin": "samuelgawith|stjamesflake",
+    "Samuel Gawith Commonwealth Full Strength Mixture — 2018 Cellared Tin": "samuelgawith|commonwealthmixture",
     "2019 )Aged 7 yrs) Magnum Opus “Masterpiece” by Hearth & Home": "hearthhome|magnumopus",
     "2025 - 100g tin HU Tobacco Dark Moor": "hutobacco|darkmoor",
     "Sutliff Private Stock- States of Virginia": "sutliff|statesofvirginia",
     "8 oz. Bag of Esoterica Pembroke from 2016. No Reserve!!": "esoterica|pembroke",
+    "2012 Mac Baren Old Dark Fired 3.5oz": "macbaren|hholddarkfired",
     "McClelland Legends Pipe Tobacco": "mcclelland|legends",
     "McClelland Contest Blend": "mcclelland|contestblend",
     "McClelland Jubilee": "mcclelland|jubilee",
@@ -182516,6 +184019,7 @@
     "Rattray’s Hal O’ the Wynd - sealed & aged 15 years": "rattrays|halothewynd",
     "GRANGER (1981?) ROUGH CUT Pipe Tobacco - 14 OZ. Sealed Tin": "granger|granger",
     "Sutliff Cringle Flake 2022 (No Reserve)": "sutliff|cringleflake",
+    "Old Dark Fired Plug Cut Mac Baren Limited Edition HH 2019 Tin #125 of 2000": "macbaren|hholddarkfiredplugcut",
     "2016 Esoterica Stonehaven - 1.1 ounces NR BIN $150": "esoterica|stonehaven",
     "2015 Mac Baren HH Pure Virginia 3.5 ounce - 1 Tin NR BIN $120": "macbaren|hhpurevirginia",
     "War Horse Green - 1 Tin NR BIN $75": "sutliff|warhorsegreen",
@@ -182573,6 +184077,7 @@
     "Sam Gawith Cabbies Mixture - Sealed 2017 - 50G": "samuelgawith|cabbiesmixture",
     "Samuel Gawith Golden Glow - Broken Virginia Flake - Sealed 2010 - 50G": "samuelgawith|goldenglow",
     "Samuel Gawith 1792 flake - 2012 sealed - 50G": "samuelgawith|1792flake",
+    "Mac Baren Old Dark Fired 100g": "macbaren|hholddarkfired",
     "C&D Sun Bear Tupelo 2oz": "cornelldiehl|sunbeartupelo",
     "Germains Royal Jersey Original Latakia Mixture 50g": "jfgermain|royaljerseyoriginallatakiamixture",
     "McClelland Frog Morton Cellar 100g": "mcclelland|frogmortonscellar",
@@ -182589,11 +184094,13 @@
     "Captain Black Premium Edition: Black Sea - Discontinued Rare Sealed 50g Tin": "captainblack|blacksea",
     "Captain Black: Grape - Discontinued Rare Sealed Vintage 12oz Tub": "captainblack|grape",
     "Esoterica Tobacciana Margate 2oz": "esoterica|margate",
+    "2006 Mac Baren Vintage Syrian 3.5 oz": "macbaren|hhvintagesyrian",
     "St Patricks Day 2023": "peterson|stpatricksday",
     "GL Pease Union Square - Sealed 2010 - 2 oz": "glpease|unionsquare",
     "McClelland's Christmas Cheer 2007.": "mcclelland|christmascheer",
     "7.6oz/215g of Sutliff/Hearth & Home Larry's Blend From 2012!": "hearthhome|larrysblend",
     "2oz/57g Of G.L. Pease NASPC Invasion! from 2016": "glpease|invasion",
+    "Solani Blend 660 Silver Flake - 100g": "solani|silver660",
     "50g Of Hearth & Home Heart of Darkness From 2016": "hearthhome|heartofdarkness",
     "2oz/57g Of G. L. Pease NASPC Black Rider From 2010": "glpease|blackrider",
     "2012 McCLELLAND FROG MORTON'S CELLAR approx. 1.45 ounces": "mcclelland|frogmortonscellar",
@@ -182616,6 +184123,7 @@
     "Ken Byron Ventures & Eldritch Pipes --Goblin City - 3.5 oz -- 2023": "kenbyronventures|goblincity",
     "Esoterica Margate - sealed 2011 - 56.7g": "esoterica|margate",
     "John Middleton WALNUT - 8oz - 2014": "johnmiddleton|walnut",
+    "No Reserve-168 grams 2017 McClelland’s 5100": "mcclelland|5100redcake",
     "Esoterica Dorchester Tobacco": "esoterica|dorchester",
     "And So To Bed Esoterica Tobacco": "esoterica|andsotobed",
     "2026 Limited Release *Sun Bear Bourbon Cask* Tobacco 2oz Tin": "cornelldiehl|sunbearbourboncask",
@@ -182629,6 +184137,7 @@
     "C&D Father The Flame / Straight Up English 50g Limited Edition (2017)": "cornelldiehl|fathertheflame",
     "Sutliff States of Virginia  1.5 oz. tin - BIN for $55": "sutliff|statesofvirginia",
     "Sutliff Cringle Flake 2024": "sutliff|cringleflake",
+    "Wessex-Campaign Dark Flake": "wessex|brigadecampaigndarkflake",
     "War Horse Bar! If you know then you know! What a phenomenal and stout blend this was! Discontinued grab a tin while you still can!": "sutliff|warhorsebar",
     "HU - Krater Plug 100g": "hutobacco|kraterplug",
     "2020 MAC BAREN LATAKIA ROLLS LIMITED EDITION 3.5 oz. tin": "macbaren|latakiarolls",
@@ -182712,6 +184221,7 @@
     "2oz/57g Of NASPC G. L. Pease Night Wraith From 2016": "glpease|nightwraith",
     "Very Nice Sealed 2023 Gawith Hoggarth Black Irish X 500g. in Box": "gawithhoggarthco|blackirishx",
     "Cornell & Diehl Star of the East Flake - 2024": "cornelldiehl|staroftheeast",
+    "Dunhill - Elizabethan - 2016": "dunhill|elizabethanmixture",
     "Samuel Gawith FVF/ Full Virginia Flake from 2013- 2.9 oz": "samuelgawith|fullvirginiaflake",
     "Excellent GL Pease Triple Play from 4/2011": "glpease|tripleplay",
     "9/2014- Bell’s Three Nuns": "bells|threenuns",
@@ -182851,6 +184361,7 @@
     "Cornell & Diehl Sansepolcro 2017": "cornelldiehl|sansepolcro",
     "Cornell & Diehl Carolina Red Flake 2016": "cornelldiehl|carolinaredflake",
     "Drucquer & Sons First Amendment 2021": "drucquersons|firstamendment",
+    "St. Bruno Flake 2016": "stbruno|flake",
     "5.5yrs old Margate Esoterica ,2oz 56.7g": "esoterica|margate",
     "2016 Cornell & Diehl Old Joe Krantz - 1 Tin NR BIN $100": "cornelldiehl|oldjoekrantz",
     "1983 McCranie's Red Ribbon (1999 tin date) - 1 Tin NR BIN $175": "mccranies|redribbon",
@@ -182943,6 +184454,7 @@
     "2024 - 16oz jar - Watch City Rouxgaroux or Roux Ga Roux": "watchcity|rouxgaroux",
     "Esoterica - Pembroke - 50g": "esoterica|pembroke",
     "8oz Samuel Gawith Full Virginia Plug 2024 BIN - Delicious Straight VA Plug!": "samuelgawith|fullvirginiaplug",
+    "Mac Baren Old Dark Fired 50g": "macbaren|hholddarkfired",
     "Limited Edition C&D Palmetto Balkan 8 ounce tin BIN 120": "cornelldiehl|palmettobalkan",
     "Esoterica Tobacciana Butera’s Margate 8 oz. Sealed Pipe Tobacco Germain & Son, UK": "esoterica|margate",
     "McClelland 2016 Holiday Spirit - No longer produced 50g": "mcclelland|holidayspirit",
@@ -182970,6 +184482,7 @@
     "Sobranie of London — The Balkan Sobranie Smoking Mixture, 200g, circa 1980–1985": "sobranieoflondon|balkansobranieoriginalsmokingmixture",
     "Esoterica Penzance 2016 | 8oz Bag | La Clave Collection": "esoterica|penzance",
     "Midnight Orchard 2oz Pipe Tobacco": "cornelldiehl|midnightorchard",
+    "2024 Mac Baren Old Dark Fired 3.5 oz tin": "macbaren|hholddarkfired",
     "2023 Mac Baren’s Stockton Spun Cut 3.5 oz tin": "macbaren|stocktonspuncut",
     "2021 Mac Baren’s Royal Twist DeLuxe 3.5 oz tin": "macbaren|royaltwist",
     "Esoterica Stonehaven Blend - 2oz. Tin 2024": "esoterica|stonehaven",
@@ -182982,9 +184495,11 @@
     "50g Of McClelland Blue Mountain/Balkan Blue From 2011!": "mcclelland|bluemountain",
     "2oz/57g Of Cornell & Diehl Interlude From 2016": "cornelldiehl|interlude",
     "50g Of DUNHILL MY MIXTURE BB1938 From 2017": "dunhill|mymixturebb1938",
+    "2021 Fribourg & Treyer Vintage 50g": "fribourgtreyer|vintageflake",
     "2012 Stanwell Melange 50g": "stanwell|melange",
     "Cornell and Diehl Small Batch Fires on the Levee": "cornelldiehl|firesonthelevee",
     "Mac Baren HH Burley Flake": "macbaren|hhburleyflake",
+    "Sir Walter Raleigh Aromatic 2022 7oz QTY 1": "sirwalterraleigh|aromatic",
     "72 Hour Auction!!! McClelland Christmas Cheer 2016 – 100g": "mcclelland|christmascheer",
     "72 Hour Auction - 2013 Capstan Yellow – Gold Navy Cut Ready Rubbed – Vintage Aged Pipe Tobacco": "macbaren|capstanyellow",
     "72 Hour Auction - 2019 Peterson Irish Flake – 50g – Sealed Aged Pipe Tobacco": "peterson|irishflake",
@@ -183012,6 +184527,7 @@
     "2014 McCLELLAND No. 5125 COYOTE CLASSIC FULL approx. 1.1 ounces": "mcclelland|5125coyoteclassicfull",
     "Excellent Sealed 2022 Mac Baren HH Bold Kentucky 1.75oz. Tin": "macbaren|hhboldkentucky",
     "Excellent Sealed 2022 Hearth & Home 10th Anniversary White Knight 50g. Tin": "hearthhome|whiteknight10thanniversary",
+    "2015 McClelland’s 5100 1.5 Ounce - 1 Jar NR BIN $125": "mcclelland|5100redcake",
     "2014 Balkan Sobranie - 1 Tin NR BIN $180": "jfgermain|balkansobranie",
     "2015 Esoterica Stonehaven - 1 Bag NR BIN $1350": "esoterica|stonehaven",
     "McClelland’s 5100 Red Cake - 1 Tin NR BIN $200": "mcclelland|5100redcake",
@@ -183026,6 +184542,7 @@
     "Māc Baren HH Rustica (3.5oz)": "macbaren|hhrustica",
     "2025 Samuel Gawith Brown No. 4 Kendal Twist - 8oz vacuum sealed": "samuelgawith|brownno4",
     "500g Dan Tobacco Devils Holiday vacuum sealed": "dantobacco|devilsholiday",
+    "Collectible Mac Baren Bold Kentucky Pressed Cake 3.5 oz Sealed Pipe Tobacco Tin 2022": "macbaren|hhboldkentucky",
     "N/R: 17 Year Vintage Mac Baren Dark Twist Roll Cake. Jar/sealed 3 ozo. May 2009.": "macbaren|darktwistrollcake",
     "Cringle Flake 2024 (last of the old Mclelland tobacco Stock) Cringle Flake Discontinued!": "sutliff|cringleflake",
     "Cornell and Diehl's Small Batch Steamworks 2024 2 oz Tin! Limited Edition & such a Great Tobacco! Steam Processed to enhance the blend!": "cornelldiehl|steamworks",
@@ -183097,6 +184614,7 @@
     "McClelland Personal Reserve Series St. James Woods 1991": "mcclelland|stjameswoods",
     "SAMUEL GAWITH FULL VIRGINIA FLAKE 50g 2012 (14 YEARS-OLD)": "samuelgawith|fullvirginiaflake",
     "McClelland Personal Reserve Series English Woods 1991": "mcclelland|englishwoods",
+    "MAC BAREN BURLEY LONDON 100g 2012 (14 YEARS-OLD)": "macbaren|burleylondonblend",
     "McClelland St. James Woods 2015 50g": "mcclelland|stjameswoods",
     "Esoterica tobacco Margate": "esoterica|margate",
     "Margate Esoterica Tobacco": "esoterica|margate",
@@ -183127,6 +184645,7 @@
     "Balkan Sobranie 50g": "jfgermain|balkansobranie",
     "Gawith Squadron Leader 50g 2005": "samuelgawith|squadronleader",
     "Fribourg & Treyer Cut Virginia Plug, 50g 2004": "fribourgtreyer|cutvirginiaplug",
+    "2015 G.L. PEASE VIRGINIA CREAM approx. 1.9 ounces": "glpease|thevirginiacream",
     "2019 CORNELL & DIEHL SMALL BATCH SANSEPOLCRO": "cornelldiehl|smallbatchsansepolcro",
     "2019 CORNELL & DIEHL SMALL BATCH CAROLINA RED FLAKE": "cornelldiehl|smallbatchcarolinaredflake",
     "2024 Mississippi River 8oz Seattle Pipe Club": "sutliff|spcmississippiriver",
@@ -183236,6 +184755,7 @@
     "Esoterica Tobacciana: And so to bed. 2018": "esoterica|andsotobed",
     "Esoterica Tobacciana: Pembroke 2018 #2": "esoterica|pembroke",
     "Tobacco Tin Mc Clelland Syrian Super Balkan 2005 Out of Production": "mcclelland|syriansuperbalkan",
+    "Unannounced Limited Release *Small Batch * 2026 Red Virginia Flake 2oz Low Country Crescent Rising by Cornell & Diehl": "lowcountry|crescentrising",
     "C&D Sun Bear Navy Cask 2025": "cornelldiehl|sunbearnavycask",
     "C&D Sun Bear Black Locust 2024": "cornelldiehl|sunbearblacklocust",
     "Seattle Pipe Club Plum Pudding Sutliff SPC 2023 Tin": "sutliff|spcplumpudding",
