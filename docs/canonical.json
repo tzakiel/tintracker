@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-12T01:19:49.834768+00:00",
+  "generated": "2026-12-12T05:12:35.536818+00:00",
   "stats": {
-    "total_listings": 11570,
-    "excluded_multipacks": 3285,
+    "total_listings": 11613,
+    "excluded_multipacks": 3287,
     "total_tins": 1502,
     "multi_member_tins": 936,
     "listings_in_groups": 6565,
@@ -48907,6 +48907,45 @@
           "quantity": "",
           "members": [
             {
+              "name": "Esoterica Margate",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/263569/",
+              "price": "$77.00",
+              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "first_seen": "2026-07-16T02:57:15+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$100.00",
+                  "date": "2026-07-16T02:57:15+00:00"
+                },
+                {
+                  "price": "$330.00",
+                  "date": "2026-09-06T16:00:23.036865+00:00"
+                },
+                {
+                  "price": "$73.00",
+                  "date": "2026-09-13T04:00:23.967538+00:00"
+                },
+                {
+                  "price": "$345.00",
+                  "date": "2026-09-15T16:00:22.998890+00:00"
+                },
+                {
+                  "price": "$343.00",
+                  "date": "2026-09-21T04:00:28.452285+00:00"
+                },
+                {
+                  "price": "$202.00",
+                  "date": "2026-09-24T04:00:22.231651+00:00"
+                },
+                {
+                  "price": "$77.00",
+                  "date": "2026-12-12T05:00:25.679755+00:00"
+                }
+              ]
+            },
+            {
               "name": "Esoterica Tobacciana Margate",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/254204/",
@@ -48994,41 +49033,6 @@
                 {
                   "price": "$100.00",
                   "date": "2026-09-27T02:16:55+00:00"
-                }
-              ]
-            },
-            {
-              "name": "Esoterica Margate",
-              "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/232078/",
-              "price": "$202.00",
-              "last_updated": "2026-09-24T04:00:22.231651+00:00",
-              "first_seen": "2026-07-16T02:57:15+00:00",
-              "year": "",
-              "price_history": [
-                {
-                  "price": "$100.00",
-                  "date": "2026-07-16T02:57:15+00:00"
-                },
-                {
-                  "price": "$330.00",
-                  "date": "2026-09-06T16:00:23.036865+00:00"
-                },
-                {
-                  "price": "$73.00",
-                  "date": "2026-09-13T04:00:23.967538+00:00"
-                },
-                {
-                  "price": "$345.00",
-                  "date": "2026-09-15T16:00:22.998890+00:00"
-                },
-                {
-                  "price": "$343.00",
-                  "date": "2026-09-21T04:00:28.452285+00:00"
-                },
-                {
-                  "price": "$202.00",
-                  "date": "2026-09-24T04:00:22.231651+00:00"
                 }
               ]
             },
@@ -177077,6 +177081,7 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Esoterica Margate": "esoterica|margate",
     "Cornell and Diehl: Small Batch 8 Eight State Burley": "cornelldiehl|smallbatcheightstateburley",
     "Cobblestone Café - Black Coffee - 50g": "cobblestone|blackcoffee",
     "Bengal Slices White Label - 50g": "sutliff|bengalsliceswhite",
@@ -178591,7 +178596,6 @@
     "Older Rattrays Hal O The Wynd 100g": "rattrays|halothewynd",
     "2017 Hearth & Home Viprati 50g": "hearthhome|viprati",
     "8yrs old- 2018 Balkan -Sasieni": "stg|balkansasieni",
-    "Esoterica Margate": "esoterica|margate",
     "McClelland Dominican Glory": "mcclelland|dominicanglory",
     "2015 Davidoff Red Mixture": "davidoff|redmixture",
     "GL Pease Laurel Heights, 2015 Sealed Tin": "glpease|laurelheights",
