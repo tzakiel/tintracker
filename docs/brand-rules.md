@@ -394,3 +394,15 @@ User-approved new brands: **Super Value** (Black and Gold), **A. Broches & Co.**
 - Paul Olsen "Kong Frederik Mild" → existing blend "Kong Fredrik's Mild Blanding".
 - Gawith Hoggarth "Aromatic Brown Flake" → "Brown Flake Aromatic".
 - Solani "No 763 … White & Black" → blend "763".
+
+## Session Learnings (2026-12-12, Tinbids round, batch 1)
+
+- User-approved new brands: **Milan Tobacconists** (401 Burley Mixture, Christmas Blend), **Bennington Tobacconist** (Pirates Gold), **House of Windsor** (Barking Dog), **London Dock** (London Dock).
+- **Per G Jensen** = existing brand **Per Jensen** (e.g. Aftensmad).
+- **Capstan "Ready Rubbed" with no colour** is not conclusive (Blue/Yellow/Gold all come ready rubbed): leave unresolved.
+- Untagged **"Brown Sugar Flake"** → Samuel Gawith (BS Flake rule).
+- G.L. Pease **NASPC club tins** (Tolkien names: Area 51, Isengard, Tree Beard, Ranger, Southern Star, Southlinch, Blend of the White Hand, Goblin's Weed Brown, Fellowship I/II) → brand G.L. Pease, blend = the tin name. "Gollum's Preciousss" → existing "Golum's Precioussss".
+- Cornell & Diehl: Burley Flake **#1/#3/#4** are separate blends from #2; Vintage blends Brigadier, Black Dawg, Old Hollywood, Adagio, Rocking Chair (Butt Head Series) each get their own blend; "Mule Town" → "Muletown Mixture"; ACPC "Heady Doctrine" → C&D.
+- Mac Baren **7 Seas** colours are separate blends: Black, Red, Gold, Royal, Blackened. "The Solent English Mixture" → "Solent Mixture".
+- McClelland "PCCA Winter" → brand **PCCA**, blend "Winter" (PCCA club rule). "5125 Coyote Classic" → "5125 Coyote Classic Full". Astley's "No. 109" → "No. 109 Medium Virginia Flake". Dunhill "Night Cap" → "Nightcap". Vauen "Auenland - The Shire" → "Auenland". Newminster "#403" → "No. 403 Superior Round Slices".
+- Retired after two deferrals: "50g Honore", "H&H LJ Heart Virginia", "BBB London Old Guards Mixture".
