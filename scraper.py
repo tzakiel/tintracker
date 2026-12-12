@@ -11,7 +11,8 @@ Output matches what the old HTML scraper produced, so existing records keep
 matching by name:
   - names have HTML entities decoded (&#8217; -> ’)
   - prices are formatted like the shop shows them ("$1,140.00")
-  - only in-stock items are kept (the shop listing hides sold-out tins)
+  - every listed tin is kept, sold or not (the feed marks most consignment
+    tins out of stock, but they're all valid listings)
 """
 import html
 import os
@@ -60,7 +61,7 @@ def fetch():
     session = cloudscraper.create_scraper()
     found = []
     seen = set()
-    skipped_oos = 0
+    out_of_stock = 0
     total_pages = None
 
     for page in range(1, MAX_PAGES + 1):
@@ -90,8 +91,7 @@ def fetch():
                 continue
             seen.add(name)
             if p.get("is_in_stock") is False:
-                skipped_oos += 1
-                continue
+                out_of_stock += 1
             found.append({
                 "name": name,
                 "price": _format_price(p.get("prices")),
@@ -99,12 +99,12 @@ def fetch():
                 "source": SOURCE,
             })
 
-        print(f"[{SOURCE}] page {page}: {len(items)} items (running total in stock: {len(found)})")
+        print(f"[{SOURCE}] page {page}: {len(items)} items (running total: {len(found)})")
         if len(items) < PER_PAGE or (total_pages and page >= total_pages):
             break
 
-    print(f"[{SOURCE}] collected {len(found)} in-stock products "
-          f"(skipped {skipped_oos} out of stock).")
+    print(f"[{SOURCE}] collected {len(found)} products "
+          f"({out_of_stock} marked out of stock, kept anyway).")
     return found
 
 
