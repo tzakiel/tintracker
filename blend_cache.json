@@ -22651,8 +22651,8 @@
     "source": "llm"
   },
   "Excellent Sealed 2018 Exotique Mixture Smokers' Haven 2oz. Tin": {
-    "blend": "Exotique",
-    "brand": "Smoker's Haven",
+    "blend": "Exotique Mixture",
+    "brand": "Smokers' Haven",
     "confidence": 0.7,
     "is_tin": true,
     "source": "llm"
@@ -23420,8 +23420,8 @@
     "source": "llm"
   },
   "Germain’s Smoker’s Haven Exotique 2oz tins – Year 2018": {
-    "blend": "Exotique",
-    "brand": "Smoker's Haven",
+    "blend": "Exotique Mixture",
+    "brand": "Smokers' Haven",
     "confidence": 0.7,
     "is_tin": true,
     "source": "llm"
@@ -25813,7 +25813,7 @@
   },
   "Germain’s Smoker’s Haven Our Best Blend 2oz tins – Year 2018": {
     "blend": "Our Best Blend",
-    "brand": "Smoker's Haven",
+    "brand": "Smokers' Haven",
     "confidence": 0.85,
     "is_tin": true,
     "source": "llm"
@@ -27680,8 +27680,8 @@
     "confidence": 0.85
   },
   "Smoker's Haven Exotique - NR BIN $135": {
-    "brand": "Smoker's Haven",
-    "blend": "Exotique",
+    "brand": "Smokers' Haven",
+    "blend": "Exotique Mixture",
     "is_tin": true,
     "confidence": 0.85
   },
@@ -28531,7 +28531,7 @@
     "source": "llm"
   },
   "2007 Smokers Haven Cognac 8oz": {
-    "blend": "Cognac",
+    "blend": "Cognac Blend",
     "brand": "Smokers' Haven",
     "confidence": 0.6,
     "is_tin": true,
@@ -31772,7 +31772,7 @@
     "source": "llm"
   },
   "2005 Smokers' Haven Our Best Blend - Made by Germain's using Syrian Latakia - 8 oz tin": {
-    "brand": "Smoker's Haven",
+    "brand": "Smokers' Haven",
     "blend": "Our Best Blend",
     "is_tin": true,
     "confidence": 0.75,
@@ -33054,7 +33054,7 @@
   },
   "Cognac mixture by smokers haven": {
     "brand": "Smokers' Haven",
-    "blend": "Cognac",
+    "blend": "Cognac Blend",
     "is_tin": true,
     "confidence": 0.6,
     "source": "llm"
@@ -36262,7 +36262,7 @@
     "source": "llm"
   },
   "Germain’s Smoker’s Haven Our Best Blend 2oz tin – Year 2016": {
-    "brand": "Smoker's Haven",
+    "brand": "Smokers' Haven",
     "blend": "Our Best Blend",
     "is_tin": true,
     "confidence": 0.85,
@@ -38208,7 +38208,7 @@
     "source": "llm"
   },
   "Germain’s Smoker’s Haven Our Best Blend 2oz tin – Year 2018": {
-    "brand": "Smoker's Haven",
+    "brand": "Smokers' Haven",
     "blend": "Our Best Blend",
     "is_tin": true,
     "confidence": 0.95,
@@ -41820,36 +41820,36 @@
     "source": "llm"
   },
   "Germain’s Smoker’s Haven 20th Anniversary Mixture 2oz tin – Year 2018": {
-    "brand": "Smoker's Haven",
+    "brand": "Smokers' Haven",
     "blend": "20th Anniversary Mixture",
     "is_tin": true,
     "confidence": 0.88,
     "source": "llm"
   },
   "Germain’s Smoker’s Haven 20th Anniversary Mixture 2oz tin – Year 2019": {
-    "brand": "Smoker's Haven",
+    "brand": "Smokers' Haven",
     "blend": "20th Anniversary Mixture",
     "is_tin": true,
     "confidence": 0.88,
     "source": "llm"
   },
   "Germain’s Smoker’s Haven IN – B-TWEEN Mixture 2oz tin – Year 2018": {
-    "brand": "Smoker's Haven",
+    "brand": "Smokers' Haven",
     "blend": "In-B-Tween Mixture",
     "is_tin": true,
     "confidence": 0.88,
     "source": "llm"
   },
   "Germain’s Smoker’s Haven IN – B-TWEEN Mixture 2oz tin – Year 2019": {
-    "brand": "Smoker's Haven",
+    "brand": "Smokers' Haven",
     "blend": "In-B-Tween Mixture",
     "is_tin": true,
     "confidence": 0.88,
     "source": "llm"
   },
   "Germain’s Smoker’s Haven Syr. Latakia Cognac 2oz tins – Year 2018": {
-    "brand": "Smoker's Haven",
-    "blend": "Cognac",
+    "brand": "Smokers' Haven",
+    "blend": "Cognac Blend",
     "is_tin": true,
     "confidence": 0.88,
     "source": "llm"
@@ -45864,14 +45864,14 @@
     "confidence": 0.85
   },
   "2013 Smoker's Haven Exotique - 1 Tin NR BIN $135": {
-    "brand": "Smoker's Haven",
-    "blend": "Exotique",
+    "brand": "Smokers' Haven",
+    "blend": "Exotique Mixture",
     "is_tin": true,
     "confidence": 0.9
   },
   "2013 Smokers' Haven Exotique - 1 Tin NR BIN $135": {
-    "brand": "Smoker's Haven",
-    "blend": "Exotique",
+    "brand": "Smokers' Haven",
+    "blend": "Exotique Mixture",
     "is_tin": true,
     "confidence": 0.9
   },
@@ -46896,13 +46896,13 @@
     "confidence": 0.85
   },
   "2018 Smokers’ Haven Cognac Mixture": {
-    "brand": "Smoker's Haven",
-    "blend": "Cognac",
+    "brand": "Smokers' Haven",
+    "blend": "Cognac Blend",
     "is_tin": true,
     "confidence": 0.9
   },
   "2018 Smokers’ Haven In-B-Tween Mixture": {
-    "brand": "Smoker's Haven",
+    "brand": "Smokers' Haven",
     "blend": "In-B-Tween Mixture",
     "is_tin": true,
     "confidence": 0.9
@@ -56640,62 +56640,62 @@
     "confidence": 0.85
   },
   "Smoker's Haven 20th Anniversary Mixture 8oz Tin Opened Vintage Columbus Ohio Pipe Shop": {
-    "brand": "Smoker's Haven",
+    "brand": "Smokers' Haven",
     "blend": "20th Anniversary Mixture",
     "is_tin": true,
     "confidence": 0.85
   },
   "Smoker's Haven Our Best Blend - NR BIN $125": {
-    "brand": "Smoker's Haven",
+    "brand": "Smokers' Haven",
     "blend": "Our Best Blend",
     "is_tin": true,
     "confidence": 0.9
   },
   "Smokers Haven Exotique 8oz (2012)": {
-    "brand": "Smoker's Haven",
-    "blend": "Exotique",
+    "brand": "Smokers' Haven",
+    "blend": "Exotique Mixture",
     "is_tin": true,
     "confidence": 0.9
   },
   "Smokers' Haven Our Best Blend - NR BIN $125": {
-    "brand": "Smoker's Haven",
+    "brand": "Smokers' Haven",
     "blend": "Our Best Blend",
     "is_tin": true,
     "confidence": 0.9
   },
   "Smokers' Haven Our Best Blend 2oz Tin (J.F. Germain and Sons)": {
-    "brand": "Smoker's Haven",
+    "brand": "Smokers' Haven",
     "blend": "Our Best Blend",
     "is_tin": true,
     "confidence": 0.85
   },
   "Smokers’ Haven Cognac Mixture - 2018": {
-    "brand": "Smoker's Haven",
-    "blend": "Cognac",
+    "brand": "Smokers' Haven",
+    "blend": "Cognac Blend",
     "is_tin": true,
     "confidence": 0.9
   },
   "Smokers’ Haven In-B-Tween Mixture- 2018": {
-    "brand": "Smoker's Haven",
+    "brand": "Smokers' Haven",
     "blend": "In-B-Tween Mixture",
     "is_tin": true,
     "confidence": 0.9
   },
   "Smoker’s Haven, 20th Anniversary Mixture, 8 oz sealed tin (2003)": {
-    "brand": "Smoker's Haven",
+    "brand": "Smokers' Haven",
     "blend": "20th Anniversary Mixture",
     "is_tin": true,
     "confidence": 0.9
   },
   "Smoker’s Haven, Exotique (2013), 50 gr sealed tin": {
-    "brand": "Smoker's Haven",
-    "blend": "Exotique",
+    "brand": "Smokers' Haven",
+    "blend": "Exotique Mixture",
     "is_tin": true,
     "confidence": 0.9
   },
   "Smoker’s Haven, Exotique (from 2013), 50 gr sealed tin": {
-    "brand": "Smoker's Haven",
-    "blend": "Exotique",
+    "brand": "Smokers' Haven",
+    "blend": "Exotique Mixture",
     "is_tin": true,
     "confidence": 0.9
   },
@@ -57372,7 +57372,7 @@
     "confidence": 0.9
   },
   "Very Nice Sealed 2016 Our Best Blend by Smokers Haven 2oz. Tin": {
-    "brand": "Smoker's Haven",
+    "brand": "Smokers' Haven",
     "blend": "Our Best Blend",
     "is_tin": true,
     "confidence": 0.9
@@ -58498,5 +58498,431 @@
     "blend": "Voodoo Queen",
     "is_tin": true,
     "confidence": 0.88
+  },
+  "A&C Petersen Escudo Navy De Luxe 50g tins – Years 2007 & 2008": {
+    "brand": "STG",
+    "blend": "Escudo Navy De Luxe",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Balkan by Brebbia Syr. Latakia 50g tin – Year 2007 (Lot #2)": {
+    "brand": "Brebbia",
+    "blend": "Balkan",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "C&D’s Small Batch Carolina Red Flake 2oz tin – Year 2019": {
+    "brand": "Cornell & Diehl",
+    "blend": "Small Batch Carolina Red Flake",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Capstan Blue Navy Cut Flake 50g tins – Year 2018 Mac Baren’s Production": {
+    "brand": "Mac Baren",
+    "blend": "Capstan Blue",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Capstan Gold Navy Cut Flake 50g tins – Years 2018 & 2021": {
+    "brand": "Mac Baren",
+    "blend": "Capstan Gold Flake",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Dan Tobacco’s Syr. Latakia Bill Bailey’s Best Blend – Year 2004": {
+    "brand": "Dan Tobacco",
+    "blend": "Bill Bailey's Best Blend",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Davidoff Flake Medallions 50g tin – Year 2011": {
+    "brand": "Davidoff",
+    "blend": "Flake Medallions",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Dunhill My Mixture 965 in a 50g tin – Year 2006": {
+    "brand": "Dunhill",
+    "blend": "My Mixture No. 965",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Dunhill Painted label Early Morning Pipe 50g tins – Year 2005": {
+    "brand": "Dunhill",
+    "blend": "Early Morning Pipe",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Ferndown Mild Brown 50g tins – Year 2010": {
+    "brand": "Ferndown",
+    "blend": "Mild Brown",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Fribourg & Treyer Cut Virginia Plug 50g tins – Year 2017": {
+    "brand": "Fribourg & Treyer",
+    "blend": "Cut Virginia Plug",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Friedman & Pease Fez 2oz tin- Year 1999": {
+    "brand": "Friedman & Pease",
+    "blend": "Fez",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Friedman & Pease Winter’s Tale 2oz tins- Year 1999": {
+    "brand": "Friedman & Pease",
+    "blend": "Winter's Tale",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease Cairo 2oz tins – First Year 2000 Production": {
+    "brand": "G.L. Pease",
+    "blend": "Cairo",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease Chelsea Morning 8oz tin – Year 2010": {
+    "brand": "Cornell & Diehl",
+    "blend": "Chelsea Morning",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "G.L. Pease Classic Collection Abingdon 8oz tin – Year 2010": {
+    "brand": "G.L. Pease",
+    "blend": "Abingdon",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Gawith Hoggarth Aromatic Brown Flake 500g tins – Year 2012": {
+    "brand": "Gawith, Hoggarth & Co.",
+    "blend": "Brown Flake Aromatic",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Germain’s Smoker’s Haven IN – B-TWEEN Mixture 2oz tin – Year 2013": {
+    "brand": "Smokers' Haven",
+    "blend": "In-B-Tween Mixture",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Hearth & Home Award Winning Black House 50g tins – Year 2015": {
+    "brand": "Hearth & Home",
+    "blend": "Black House",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Hearth & Home Magnum Opus 50g tins – Year 2015": {
+    "brand": "Hearth & Home",
+    "blend": "Magnum Opus",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Hearth & Home White Knight 50g tins – Year 2015": {
+    "brand": "Hearth & Home",
+    "blend": "White Knight",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Lane Ltd. Eringold 2oz tin – Made in the 1970’s": {
+    "brand": "Lane Limited",
+    "blend": "Eringold",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Leonard’s Matured Virginia Cut Plug 4oz tin – 1980’s era & Made by Fribourg & Treyer": {
+    "brand": "Leonard's",
+    "blend": "Matured Virginia Cut Plug",
+    "is_tin": true,
+    "confidence": 0.65
+  },
+  "Mac Baren’s Golden Extra Ready Rubbed 3.5oz tins- Year 2017": {
+    "brand": "Mac Baren",
+    "blend": "Golden Extra",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s 221B Series Black Shag 50g tin – Year 1998": {
+    "brand": "McClelland",
+    "blend": "221B Black Shag",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s Blakeney’s Best Tawny Flake 50g tin – First Year 2005 Production": {
+    "brand": "McClelland",
+    "blend": "Blakeney's Best Tawny Flake",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s Butera’s Royal Vintage Golden Cake 50g tins – Year 2012": {
+    "brand": "Butera",
+    "blend": "Golden Cake",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s Christmas Cheer 100g tins – Year 2006": {
+    "brand": "McClelland",
+    "blend": "Christmas Cheer",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s Frog Morton Cellar 50g tins – Year 2014": {
+    "brand": "McClelland",
+    "blend": "Frog Morton's Cellar",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s Grand Oriental Series Black Sea Sokhoum 50g tin – Year 2013": {
+    "brand": "McClelland",
+    "blend": "Grand Orientals Black Sea Sokhoum",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s Grand Oriental Series Classic Samsun 50g tins – Year 2014": {
+    "brand": "McClelland",
+    "blend": "Grand Orientals Classic Samsun",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s Grand Oriental Series Smyrna No.1 in 50g tins – Years 2012 & 2014": {
+    "brand": "McClelland",
+    "blend": "Grand Orientals Smyrna No. 1",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s Navy Cavendish Mature Virginia 50g tins – Year 2011": {
+    "brand": "McClelland",
+    "blend": "Navy Cavendish",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s No. 27 Matured Virginia 50g tins – Year 2011": {
+    "brand": "McClelland",
+    "blend": "No. 27 Matured Virginia",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s Original Frog Morton 50g tin – Year 1999": {
+    "brand": "McClelland",
+    "blend": "Frog Morton",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s Original Frog Morton 50g tins – Year 2014": {
+    "brand": "McClelland",
+    "blend": "Frog Morton",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s Personal Reserve Series Blackwoods Flake 50g tins – Year 2013": {
+    "brand": "McClelland",
+    "blend": "Blackwoods Flake",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s Personal Reserve Series Bombay Extra 50g tin – Year 1999": {
+    "brand": "McClelland",
+    "blend": "Bombay Extra",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s Personal Reserve Series Dark Star 50g tins – Year 2011": {
+    "brand": "McClelland",
+    "blend": "Dark Star",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s Syr. Latakia Full Balkan 50g tin – Second Year 2005": {
+    "brand": "McClelland",
+    "blend": "Syrian Full Balkan",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s Syr. Latakia Full Balkan 50g tins With Dents – Year 2016": {
+    "brand": "McClelland",
+    "blend": "Syrian Full Balkan",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "McClelland’s Tudor Castle 50g tins – Year 2015": {
+    "brand": "McClelland",
+    "blend": "Tudor Castle",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Nat Sherman Blend 536 in 50g tins – Year 2010": {
+    "brand": "Nat Sherman",
+    "blend": "536",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Orlik Golden Sliced 50g tin – Year 2005": {
+    "brand": "Orlik",
+    "blend": "Golden Sliced",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Paul Olsen Juletobak 25g tin – Year 2001 and Made by Orlik": {
+    "brand": "Paul Olsen",
+    "blend": "Juletobak",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Paul Olsen Kong Frederik Mild 25g tin – Year 2001 and Made by Orlik": {
+    "brand": "Paul Olsen",
+    "blend": "Kong Fredrik's Mild Blanding",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Peterson’s Old Dublin 50g tin – Year 2015": {
+    "brand": "Peterson",
+    "blend": "Old Dublin",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Peterson’s Perfect Plug 50g tins – Year 2015": {
+    "brand": "Peterson",
+    "blend": "Perfect Plug",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Presbyerian Mixture 50g tins – Year 2012": {
+    "brand": "Mac Baren",
+    "blend": "Presbyterian Mixture",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Presbyterian Mixture Early Production Painted Label 50g tin – Year 1997": {
+    "brand": "Mac Baren",
+    "blend": "Presbyterian Mixture",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Rattray’s Hal O’ The Wynd 100g tins – Year 2010": {
+    "brand": "Rattray's",
+    "blend": "Hal O' The Wynd",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Rattray’s Marlin Flake 100g tin – Year 2012": {
+    "brand": "Rattray's",
+    "blend": "Marlin Flake",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Rattray’s Marlin Flake 50g tin – Year 2005": {
+    "brand": "Rattray's",
+    "blend": "Marlin Flake",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Rattray’s Old Gowrie 100g tin – Year 2020": {
+    "brand": "Rattray's",
+    "blend": "Old Gowrie",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Rattray’s Old Gowrie 100g tins – Year 2010": {
+    "brand": "Rattray's",
+    "blend": "Old Gowrie",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Rattray’s Red Rapparee 100g tin – Year 2019": {
+    "brand": "Rattray's",
+    "blend": "Red Rapparee",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Robert Lewis Orcilla Mixture 50g tins – Year 2018": {
+    "brand": "Robert Lewis",
+    "blend": "Orcilla Mixture",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Robert Lewis Wingfield Mixture 50g tins – Year 2018": {
+    "brand": "Robert Lewis",
+    "blend": "Wingfield Mixture",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Robert McConnell’s Maduro 50g tin – Year 2019": {
+    "brand": "Robert McConnell",
+    "blend": "Original Maduro",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Robert McConnell’s Original Red Virginia 50g tin – Year 2001": {
+    "brand": "Robert McConnell",
+    "blend": "Red Virginia",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Samuel Gawith 1792 Flake 50g tin – Year 2010": {
+    "brand": "Samuel Gawith",
+    "blend": "1792 Flake",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Samuel Gawith Limited Edition Bothy Flake 50g tin – Year 2015": {
+    "brand": "Samuel Gawith",
+    "blend": "Bothy Flake",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Samuel Gawith Limited Edition Hansom Flake 50g tins – Year 2019": {
+    "brand": "Samuel Gawith",
+    "blend": "Hansom Flake",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Samuel Gawith Squadron Leader 50g tins – Year 2007": {
+    "brand": "Samuel Gawith",
+    "blend": "Squadron Leader",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Savinelli Doblone d’ Oro 100g tin –  Year 2014 & Made by Mac Baren": {
+    "brand": "Savinelli",
+    "blend": "Doblone d'Oro",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Seattle Pipe Club Plum Pudding 8oz tin – First Year 2014 Production": {
+    "brand": "Seattle Pipe Club",
+    "blend": "Plum Pudding",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Solani No 763 Syr. Latakia White & Black 50g tin – Year 2009": {
+    "brand": "Solani",
+    "blend": "763",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Tavern Tobacco Company’s Limited Edition Laurel Flake Flake 50g tins – Year 2003 & Made by Samuel Gawith": {
+    "brand": "Tavern Tobacco Company",
+    "blend": "Laurel Flake",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "The Original Banker’s 4oz tins – 1970’s era & Made in Ireland James J. Fox.": {
+    "brand": "James J. Fox",
+    "blend": "Bankers",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "The Original Campanile Mixture 4oz tin – 1970’s era & Made in Ireland James J. Fox.": {
+    "brand": "James J. Fox",
+    "blend": "Campanile",
+    "is_tin": true,
+    "confidence": 0.95
+  },
+  "Van Rossem’s Troost Special Cavendish 3-1/2 oz tin- 1980’s era": {
+    "brand": "Troost",
+    "blend": "Special Cavendish",
+    "is_tin": true,
+    "confidence": 0.95
   }
 }

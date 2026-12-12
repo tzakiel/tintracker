@@ -107,6 +107,7 @@ Note: "H&H Anniversary Flake" = Hearth & Home (not Mac Baren). "HH Anniversary K
 - **Robert Lewis** — London tobacconist; blend: "Tree Mixture"
 - **F & K** — St. Louis private-label brand (founded 1926); blend: "Lancer Slices"
 - **SHPC** — Sherlock Holmes Pipe Club (of Boston); club blend "Great Hiatus" (English mixture, made by Pipes & Cigars / Russ Ouellette). Brand = "SHPC" per TobaccoReviews.
+- **Smokers' Haven** — always spelled `Smokers' Haven` (user confirmed 2026-12-12); never "Smoker's Haven" or "Smokers Haven" (brand aliases exist for both). "Germain's Smoker's Haven …" titles are Smokers' Haven. Blends: "In-B-Tween Mixture", "Cognac Blend" (not "Cognac"), "Exotique Mixture" (not "Exotique"), "Our Best Blend", "20th Anniversary Mixture", "65th Anniversary Flake", "Krumble Kake", "Select Mixture".
 
 ### German / European brands
 
@@ -385,3 +386,11 @@ User-approved new brands: **Super Value** (Black and Gold), **A. Broches & Co.**
 - "Frog Morton Across the Bayou" is a misspelling of Frog Morton On the Bayou.
 - Hearth & Home Louisiana Red is its own blend, separate from the C&D Louisiana Red entry. Listings that don't name a maker stay unresolved.
 - New blends added: C&D Sun Bear Tupelo, Wintertime Reserve Dancer; SPC Christmas Spirit and Hogshead Bourbon Barrel Aged; Sutliff Bengal Slices Single Barrel / Black Label, Crumble Kake Lord Morgan / Rustica Barrel Aged / Apple Brandy Barrel, 504C Aromatic English, Private Stock Charlemagne, Red Virginia, Maple Shadows III; H&H El Nino Reposado, White Knight 10th Anniversary; SG Balkan Flake Burnt Ends, Navy Flake Burnt Ends; Drew Estate Gatsby Luxury Flake; Gallaher Three Crowns; Sobranie of London Balkan Sobranie White; Dunhill My Mixture Alfred's Own; J.F. Germain Royal Jersey Original Latakia Mixture; Watch City Old Dominion 25th Anniversary; Wessex Curly Block; Mac Baren Club Blend Roll Cake.
+
+## Session Learnings (2026-12-12, pipestud.com Store API round)
+
+- User-approved new brand: **Leonard's** — "Matured Virginia Cut Plug" (1980s 4oz tin, made by Fribourg & Treyer).
+- User-approved new blends: Dan Tobacco **"Bill Bailey's Best Blend"** (distinct from Bill Bailey's Balkan Blend), Lane Limited **"Eringold"**, Paul Olsen **"Juletobak"**, Tavern Tobacco Company **"Laurel Flake"**.
+- Paul Olsen "Kong Frederik Mild" → existing blend "Kong Fredrik's Mild Blanding".
+- Gawith Hoggarth "Aromatic Brown Flake" → "Brown Flake Aromatic".
+- Solani "No 763 … White & Black" → blend "763".
