@@ -35962,11 +35962,10 @@
     "source": "llm"
   },
   "Wessex Curly Block 275g": {
-    "brand": "",
-    "blend": "",
+    "brand": "Wessex",
+    "blend": "Curly Block",
     "is_tin": true,
-    "confidence": 0.2,
-    "source": "llm"
+    "confidence": 0.88
   },
   "Wessex Gold Virgina Flake 50g": {
     "brand": "Wessex",
@@ -57833,5 +57832,671 @@
     "blend": "HH Acadian Perique",
     "is_tin": true,
     "confidence": 0.9
+  },
+  "(McClelland) Butera Royal Vintage Golden Cake 50g (2011)": {
+    "brand": "Butera",
+    "blend": "Golden Cake",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "(Out of production) H&H Louisiana Red 2018 - 7.5oz": {
+    "brand": "Hearth & Home",
+    "blend": "Louisiana Red",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "(Out of production) H&H Louisiana Red 2018 - 7.8oz": {
+    "brand": "Hearth & Home",
+    "blend": "Louisiana Red",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "(Out of production) H&H Louisiana Red 2018 - 8.8oz": {
+    "brand": "Hearth & Home",
+    "blend": "Louisiana Red",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "1 Sealed Vintage Pipe Tobacco Tin — Cornell & Diehl Grand Orientals Katerini Classic": {
+    "brand": "McClelland",
+    "blend": "Grand Orientals Katerini Classic",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "1 Sealed Vintage Pipe Tobacco Tin — Cornell & Diehl Grand Orientals Yenidje Supreme": {
+    "brand": "McClelland",
+    "blend": "Grand Orientals Yenidje Supreme",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "1.75oz Mac Baren Latakia Flake": {
+    "brand": "Mac Baren",
+    "blend": "HH Latakia Flake",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "1949 Gallaher's Three Crowns - None Sweeter! - Unopened 2 oz Tin (Rival to Three Nuns)": {
+    "brand": "Gallaher",
+    "blend": "Three Crowns",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "1950s Bell’s Three Nuns ~1/4 lb (Mason Jar + Original Cutter Tin) - Historic J&F Bell Perique VaPer (Pipe Appeal Video Provenance)": {
+    "brand": "Bell's",
+    "blend": "Three Nuns",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "1970 Balkan Sobranie White 50g tin, sealed and perfect": {
+    "brand": "Sobranie of London",
+    "blend": "Balkan Sobranie White",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "1998 or earlier Three Nuns - 1 Tin NR BIN $400": {
+    "brand": "Bell's",
+    "blend": "Three Nuns",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "2014 SOLANI 656 AGED BURLEY FLAKE approx. 1.2 ounces": {
+    "brand": "Solani",
+    "blend": "Aged Burley Flake 656",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "2015 Dunhill Three Year Matured Virginia - Out of Production": {
+    "brand": "Dunhill",
+    "blend": "Three Years Matured Virginia",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "2016 Dunhill Three Year Matured Virginia": {
+    "brand": "Dunhill",
+    "blend": "Three Years Matured Virginia",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "2016 Solani Aged Burley Flake - 1 Tin NR BIN $70": {
+    "brand": "Solani",
+    "blend": "Aged Burley Flake 656",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "2017 Dunhill My Mixture Baby's Bottom - 50g": {
+    "brand": "Dunhill",
+    "blend": "Baby's Bottom",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "2017 McClelland Katerini Classic Grand Orientals": {
+    "brand": "McClelland",
+    "blend": "Grand Orientals Katerini Classic",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "2017 McClelland’s Frog Morton Across the Bayou -  1 Tin NR BIN $210": {
+    "brand": "McClelland",
+    "blend": "Frog Morton On the Bayou",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "2020 Bengal Slices Black Label - 50g": {
+    "brand": "Sutliff",
+    "blend": "Bengal Slices Black Label",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "2022 Solani Aged Burley  Flake": {
+    "brand": "Solani",
+    "blend": "Aged Burley Flake 656",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "2025 Samuel Gawith Navy Flake Burnt Ends  - 8oz vacuum sealed": {
+    "brand": "Samuel Gawith",
+    "blend": "Navy Flake Burnt Ends",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "2025 Solani 763 White & Black 50g": {
+    "brand": "Solani",
+    "blend": "763",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "2026 WARPED SCARECROW": {
+    "brand": "Warped",
+    "blend": "Scarecrow",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "2oz/57g Of G. L. Pease's NASPC Smaug's Weed From 2013": {
+    "brand": "G.L. Pease",
+    "blend": "Smaugweed",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "50g Drew Estate's Gatsby Luxury Flake from 2017": {
+    "brand": "Drew Estate",
+    "blend": "Gatsby Luxury Flake",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "50g Of McClelland Blue Mountain/Balkan Blue From 2011!": {
+    "brand": "McClelland",
+    "blend": "Blue Mountain",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "7.7oz/218g Hearth & Home Louisiana Red From 2012": {
+    "brand": "Hearth & Home",
+    "blend": "Louisiana Red",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "8.2oz/232g H&H  Out Of Production Louisiana Red From 2012": {
+    "brand": "Hearth & Home",
+    "blend": "Louisiana Red",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Aged and Discontinued - Sutliff Red Virginia 1.5oz": {
+    "brand": "Sutliff",
+    "blend": "Red Virginia",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "BOMBAY EXTRA Matured Oriental Mixture (1991) McCLELLAND (Levin Pipes) Personal Reserve Series - 100gr Sealed Tin": {
+    "brand": "Levin Pipes",
+    "blend": "Bombay Extra",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "BOMBAY EXTRA Matured Oriental Mixture (1991) McCLELLAND (Levin Pipes) Personal Reserve Series - 4 oz Sealed Tin": {
+    "brand": "Levin Pipes",
+    "blend": "Bombay Extra",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "BRITISH WOODS Matured Ribbon Mixture (1990) McCLELLAND (for Levin Pipes) Personal Reserve Series - 4 oz BULGING Sealed Tin": {
+    "brand": "McClelland",
+    "blend": "British Woods",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "BRITISH WOODS Matured Ribbon Mixture (1990) McCLELLAND (for Levin Pipes) Personal Reserve Series - 4 oz Sealed Tin": {
+    "brand": "McClelland",
+    "blend": "British Woods",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Bell’s Three Nuns by Mac Baren (from 2013), Sealed 50 gr tin": {
+    "brand": "Mac Baren",
+    "blend": "Three Nuns",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Bengal Slices Single Barrel - DISCONTINUED 2022": {
+    "brand": "Sutliff",
+    "blend": "Bengal Slices Single Barrel",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Blend No. 5, discontinued from Sutliff tobacco co, 1.5 oz sealed tin": {
+    "brand": "Sutliff",
+    "blend": "Private Stock Blend No. 5",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Borkum Riff Limited Edition 11°N Trinidad Rum 3.5oz 2016 Sealed 3.5 Ounce Tin": {
+    "brand": "Borkum Riff",
+    "blend": "Limited Edition 11 Mixture with Trinidad Rum",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "C&D Father The Flame / Straight Up English 50g Limited Edition (2017)": {
+    "brand": "Cornell & Diehl",
+    "blend": "Father The Flame",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "C&D Sun Bear Tupelo *No Reserve*": {
+    "brand": "Cornell & Diehl",
+    "blend": "Sun Bear Tupelo",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "C&D Sun Bear Tupelo 2oz": {
+    "brand": "Cornell & Diehl",
+    "blend": "Sun Bear Tupelo",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Charlemagne by Sutliff, full jar and approx 4.5 oz weight": {
+    "brand": "Sutliff",
+    "blend": "Private Stock Charlemagne",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Cornel & Diehl SunBear Tupelo.   2.018 oz": {
+    "brand": "Cornell & Diehl",
+    "blend": "Sun Bear Tupelo",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Cornell & Diehl 2020 Wintertime Reserve Dancer": {
+    "brand": "Cornell & Diehl",
+    "blend": "Wintertime Reserve Dancer",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Cornell & Diehl Sun Bear Tupelo": {
+    "brand": "Cornell & Diehl",
+    "blend": "Sun Bear Tupelo",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Cornell & Diehl Sun Bear Tupelo (2023)": {
+    "brand": "Cornell & Diehl",
+    "blend": "Sun Bear Tupelo",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Cornell & Diehl Sun Bear Tupelo (BIN $115)": {
+    "brand": "Cornell & Diehl",
+    "blend": "Sun Bear Tupelo",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Cornell & Diehl Sun Bear Tupelo (BIN $125)": {
+    "brand": "Cornell & Diehl",
+    "blend": "Sun Bear Tupelo",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Dunhill My mixture ALFREDS OWN": {
+    "brand": "Dunhill",
+    "blend": "My Mixture Alfred's Own",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Dunhill Three Year Matured Virginia": {
+    "brand": "Dunhill",
+    "blend": "Three Years Matured Virginia",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Dunhill Three Year Matured Virginia 50 gm 2017 *Discontinued*": {
+    "brand": "Dunhill",
+    "blend": "Three Years Matured Virginia",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Dunhill, Three Year Matured Virginia (2016), 50 gr sealed tin": {
+    "brand": "Dunhill",
+    "blend": "Three Years Matured Virginia",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Excellent Sealed 2022 Hearth & Home 10th Anniversary White Knight 50g. Tin": {
+    "brand": "Hearth & Home",
+    "blend": "White Knight 10th Anniversary",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Frog Morton Frog on a log": {
+    "brand": "McClelland",
+    "blend": "Frog Morton",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Gatsby Luxury Flake - Drew Estate - 2015 - 10+ Years Age": {
+    "brand": "Drew Estate",
+    "blend": "Gatsby Luxury Flake",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Gawith Hoggarth Bob's CH Flake - 50g vacuum sealed": {
+    "brand": "Gawith, Hoggarth & Co.",
+    "blend": "Bob's Chocolate Flake",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Germains Royal Jersey Original Latakia Mixture 50g": {
+    "brand": "J.F. Germain",
+    "blend": "Royal Jersey Original Latakia Mixture",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Hearth & Home - El Nino Reposado - Limited Edition - 50g": {
+    "brand": "Hearth & Home",
+    "blend": "El Nino Reposado",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "If You Like Frog Morton Cellar or Eastfarthing Try 4oz of Sutliff 504 C Aromatic English And See How You Like It": {
+    "brand": "Sutliff",
+    "blend": "504C Aromatic English",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "If You Like Frog Morton Cellar or Eastfarthing Try 4oz of Sutliff 504 C Aromatic English Get More Bang For You Buck!": {
+    "brand": "Sutliff",
+    "blend": "504C Aromatic English",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Ken Byron Ventures & Eldritch Pipes --Goblin City - 3.5 oz -- 2023": {
+    "brand": "Ken Byron Ventures",
+    "blend": "Goblin City",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Latakia Flake by Brebbia (from 2013), with Syrian Latakia, Sealed 50 gr tin": {
+    "brand": "Brebbia",
+    "blend": "Latakia Flake No. 9",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Late 1990s or early 2000s Three Nuns - 1 Tin NR BIN $275": {
+    "brand": "Bell's",
+    "blend": "Three Nuns",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Mac Baran HH Latakia Flake 2021": {
+    "brand": "Mac Baren",
+    "blend": "HH Latakia Flake",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Mac Baren - Club Blend Roll Cake - 100g": {
+    "brand": "Mac Baren",
+    "blend": "Club Blend Roll Cake",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Maple Shadows 3 by Uncanny  3oz.": {
+    "brand": "Sutliff",
+    "blend": "Maple Shadows III",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Maple Shadows lll": {
+    "brand": "Sutliff",
+    "blend": "Maple Shadows III",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "March 2026 Plum Pudding Special Reserve": {
+    "brand": "Seattle Pipe Club",
+    "blend": "Plum Pudding Special Reserve",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "McClelland Frog Morton Frog on a Log 100g Tin SEALED – 2017 – RARE & Discontinued!": {
+    "brand": "McClelland",
+    "blend": "Frog Morton",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "McClelland, Full Balkan Reserve made for PCCA 2003, 50 gram sealed tin": {
+    "brand": "PCCA",
+    "blend": "Full Balkan Reserve",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "McClelland, Syrian Full Balkan Reserve PCCA (2000). 50 gr sealed tin, 5 day no reserve auction": {
+    "brand": "PCCA",
+    "blend": "Full Balkan Reserve",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Mid 2010's Solani 660 - 1 Tin NR BIN $45": {
+    "brand": "Solani",
+    "blend": "Silver 660",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "New Unopened 2026 Tin of Warped Scarecrow Pipe Tobacco 2oz": {
+    "brand": "Warped",
+    "blend": "Scarecrow",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Nice Sealed 2016 Borkum Riff No. 11 Mixture w/Trinidad Rum Limited Edition 100g. Tin - BIN $49": {
+    "brand": "Borkum Riff",
+    "blend": "Limited Edition 11 Mixture with Trinidad Rum",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Old Dominion 25th Anniversary Flake": {
+    "brand": "Watch City",
+    "blend": "Old Dominion 25th Anniversary",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Peter Heinrichs Dark Strong Flake: Original Blend": {
+    "brand": "Peter Heinrichs",
+    "blend": "Dark Strong Flake",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Ravenwood Frog Morton’ Chalet Smaug’s Breath 50g": {
+    "brand": "Ravenwood",
+    "blend": "Smaug's Breath",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Ravenwood Frog Morton’ Chalet Smaug’s Brest 50g": {
+    "brand": "Ravenwood",
+    "blend": "Smaug's Breath",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Ravenwood Frog Morton’s Chalet Smaug’s Breath 50g": {
+    "brand": "Ravenwood",
+    "blend": "Smaug's Breath",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Royal Jersey, Original Latakia Mixture by J.F. Germain (from 2022), Sealed 50 gr tin": {
+    "brand": "J.F. Germain",
+    "blend": "Royal Jersey Original Latakia Mixture",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "SPC HOGSHEAD FIRST RUN SUTLIFF PRESSED": {
+    "brand": "Seattle Pipe Club",
+    "blend": "Hogshead",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "SPC HOGSHEAD. FIRST  RUN SUTLIFF PRESSED": {
+    "brand": "Seattle Pipe Club",
+    "blend": "Hogshead",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Samuel Gawith 2019 Special Edition Squadron Leader w Perique - Sealed": {
+    "brand": "Samuel Gawith",
+    "blend": "Squadron Leader with Perique",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Samuel Gawith. Navy Flake.  Burnt ends": {
+    "brand": "Samuel Gawith",
+    "blend": "Navy Flake Burnt Ends",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Sealed 2015 Hearth & Home Louisiana Red 8 ounce Tin  (Discontinued).": {
+    "brand": "Hearth & Home",
+    "blend": "Louisiana Red",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Sealed 2015 Hearth & Home Louisiana Red 8 ounce sealed Tin (Discontinued)": {
+    "brand": "Hearth & Home",
+    "blend": "Louisiana Red",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Sealed 2024 Samuel Gawith Balkan Flake Burnt Ends 8oz. Sealed Box": {
+    "brand": "Samuel Gawith",
+    "blend": "Balkan Flake Burnt Ends",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Seattle Pipe Club Christmas Spirit 2022": {
+    "brand": "Seattle Pipe Club",
+    "blend": "Christmas Spirit",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Seattle Pipe Club Christmas Spirit 2023 (Plum Pudding Special Reserve aged in Apple Brandy barrels)  Jarred after 1 bowl. Auction includes almost 4 oz plug with apple brandy barrel wood piece and original tin.": {
+    "brand": "Seattle Pipe Club",
+    "blend": "Christmas Spirit",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Seattle Pipe Club Hogshead 2026": {
+    "brand": "Seattle Pipe Club",
+    "blend": "Hogshead",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Seattle Pipe Club Hogshead Bourbon Barrel Aged": {
+    "brand": "Seattle Pipe Club",
+    "blend": "Hogshead Bourbon Barrel Aged",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Seattle Pipe Club Hogshead Bourbon Barrel Aged Sealed Tin": {
+    "brand": "Seattle Pipe Club",
+    "blend": "Hogshead Bourbon Barrel Aged",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Solani Aged Burley Flake": {
+    "brand": "Solani",
+    "blend": "Aged Burley Flake 656",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Solani Aged Burley Flake 2017": {
+    "brand": "Solani",
+    "blend": "Aged Burley Flake 656",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Solani Aged Burley Flake 2018": {
+    "brand": "Solani",
+    "blend": "Aged Burley Flake 656",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Solani Aged Burley Flake blend 656 code A/O/K/R": {
+    "brand": "Solani",
+    "blend": "Aged Burley Flake 656",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Solani White & Black Blend 763  (2014)": {
+    "brand": "Solani",
+    "blend": "763",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "St Bruno Flake": {
+    "brand": "St. Bruno",
+    "blend": "Flake",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Sun Bear - Tupelo (2023) - Cornell & Diehl": {
+    "brand": "Cornell & Diehl",
+    "blend": "Sun Bear Tupelo",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "SunBear Tupelo 2.115 oz": {
+    "brand": "Cornell & Diehl",
+    "blend": "Sun Bear Tupelo",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Sutliff - Crumble Kake Rustica Barrel Aged Series No.5 Limited Edition": {
+    "brand": "Sutliff",
+    "blend": "Crumble Kake Rustica Barrel Aged",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Sutliff 504C Aromatic English (8 oz) (Eastfarthing bulk)": {
+    "brand": "Sutliff",
+    "blend": "504C Aromatic English",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Sutliff Blend No. 5 (Sutliff Private Stock) 1.5 oz": {
+    "brand": "Sutliff",
+    "blend": "Private Stock Blend No. 5",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Sutliff Crumble Cake Lord Morgan 1.5oz (2022)": {
+    "brand": "Sutliff",
+    "blend": "Crumble Kake Lord Morgan",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Sutliff Lord Morgan Crumble Kake": {
+    "brand": "Sutliff",
+    "blend": "Crumble Kake Lord Morgan",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Sutliff Private Stock Charlemagne": {
+    "brand": "Sutliff",
+    "blend": "Private Stock Charlemagne",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Sutliff-Crumble Kake Lmt. No. 1 Apple Brandy Barrel": {
+    "brand": "Sutliff",
+    "blend": "Crumble Kake Apple Brandy Barrel",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "THREE NUNS 100g 1991 (35 YEARS-OLD)": {
+    "brand": "Bell's",
+    "blend": "Three Nuns",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Tobacco Tin Solani 656 Aged Burley Flake 50 g Sealed Tin": {
+    "brand": "Solani",
+    "blend": "Aged Burley Flake 656",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "VINTAGE and RARE St Bruno Flake (compromised seal) 100g - NR": {
+    "brand": "St. Bruno",
+    "blend": "Flake",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Very Nice Sealed Germain's Royal Jersey Original Latakia Mixture 50g. Tin": {
+    "brand": "J.F. Germain",
+    "blend": "Royal Jersey Original Latakia Mixture",
+    "is_tin": true,
+    "confidence": 0.88
+  },
+  "Voodoo Queen Blend (same as Sutliff 523) by Altadis, full jar and approx 4 oz weight": {
+    "brand": "Sutliff",
+    "blend": "Voodoo Queen",
+    "is_tin": true,
+    "confidence": 0.88
   }
 }
