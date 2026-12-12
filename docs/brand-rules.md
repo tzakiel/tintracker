@@ -378,3 +378,10 @@ User-approved new brands: **Super Value** (Black and Gold), **A. Broches & Co.**
 - **JUPCA / UPCA club prefix** is dropped like "UPCA Traveler": "JUPCA Venture Forth" → `McClelland | Venture Forth`. "UPCA Panache" was mapped to the existing `PCCA | Panache` (low confidence).
 - **Cobblestone High Spirits [flavor]** → blend = flavor only (e.g. "Whiskey"), as already noted.
 - **Bare "Sasieni"** in a Speak-Easy listing is the pipe maker → is_tin: false.
+
+### Session learnings (2026-12-12)
+
+- "Frog on a Log" listings are plain McClelland Frog Morton, not a separate blend.
+- "Frog Morton Across the Bayou" is a misspelling of Frog Morton On the Bayou.
+- Hearth & Home Louisiana Red is its own blend, separate from the C&D Louisiana Red entry. Listings that don't name a maker stay unresolved.
+- New blends added: C&D Sun Bear Tupelo, Wintertime Reserve Dancer; SPC Christmas Spirit and Hogshead Bourbon Barrel Aged; Sutliff Bengal Slices Single Barrel / Black Label, Crumble Kake Lord Morgan / Rustica Barrel Aged / Apple Brandy Barrel, 504C Aromatic English, Private Stock Charlemagne, Red Virginia, Maple Shadows III; H&H El Nino Reposado, White Knight 10th Anniversary; SG Balkan Flake Burnt Ends, Navy Flake Burnt Ends; Drew Estate Gatsby Luxury Flake; Gallaher Three Crowns; Sobranie of London Balkan Sobranie White; Dunhill My Mixture Alfred's Own; J.F. Germain Royal Jersey Original Latakia Mixture; Watch City Old Dominion 25th Anniversary; Wessex Curly Block; Mac Baren Club Blend Roll Cake.
