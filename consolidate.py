@@ -39,8 +39,6 @@ BRAND_ALIASES_FILE = os.path.join(HERE, "brand_aliases.json")
 SOURCE_FILES = [
     "products.json",
     "products_tinbids.json",
-    "products_treasuredsmokes.json",
-    "products_4noggins.json",
     "products_speakeasy.json",
 ]
 

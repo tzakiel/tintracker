@@ -1,6 +1,6 @@
 # Process Unmatched Tobacco Entries
 
-Process the next batch of 150 unclassified titles from `docs/unmatched.log` into `blend_cache.json`. **Process all sources, not just one** — Speak-Easy.Club, Tinbids Auction (Sold), pipestud.com, 4noggins.com, Treasured Smokes, and any other source that appears.
+Process the next batch of 150 unclassified titles from `docs/unmatched.log` into `blend_cache.json`. **Process all sources, not just one** — Speak-Easy.Club, Tinbids Auction (Sold), pipestud.com, and any other source that appears.
 
 ## Context
 

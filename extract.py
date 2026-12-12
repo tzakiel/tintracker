@@ -40,8 +40,6 @@ OVERRIDES_FILE = os.path.join(HERE, "overrides.json")
 SOURCE_FILES = {
     "products.json": "pipestud.com — 'Brand['s] Blend SIZE tin – Year/era …'",
     "products_tinbids.json": "tinbids — freeform auction titles (years, lot counts, condition words, BIN prices mixed in)",
-    "products_treasuredsmokes.json": "treasuredsmokes — 'Brand - Blend - Year!' (hyphen-delimited)",
-    "products_4noggins.json": "4noggins.com — 'Brand: BLEND NAME SIZE YEAR - C'",
     "products_speakeasy.json": "speakeasy — freeform WTS forum descriptions; typically 'Brand Blend SIZE' or 'Brand Blend SIZE Year condition' (e.g. 'McClelland Christmas Cheer 100g', 'GL Pease Kensington 2oz 2018 sealed')",
 }
 
@@ -58,7 +56,6 @@ For each title return:
   confidence 0.0–1.0. Be honest: lower it when brand vs. blend is ambiguous, when a token might be a reseller/collection rather than the maker, or when the title is barely parseable.
 
 Rules of thumb:
-- A leading "Word:" on 4noggins is usually the brand, but NOT always — e.g. a reseller's own collection name can sit there with the real maker inside the title. If unsure which is the maker, pick your best guess and LOWER confidence.
 - Year-variants of the same blend must produce the IDENTICAL brand+blend (years live elsewhere).
 - Never invent a brand. Empty string + low confidence beats a guess presented as certain.
 - "HH" as a prefix or standalone abbreviation in a pipe tobacco title almost always refers to the Mac Baren HH product line (e.g. "HH Acadian Perique", "HH Old Dark Fired", "HH Mature Virginia", "HH Burley Flake"). Always extract brand as "Mac Baren" and keep the full "HH …" name as the blend. Do NOT classify "HH …" listings as Hearth & Home.

@@ -12,8 +12,7 @@ import os
 
 HERE = os.path.dirname(__file__)
 DOCS = os.path.join(HERE, "docs")
-SRC = ["products.json", "products_tinbids.json",
-       "products_treasuredsmokes.json", "products_4noggins.json"]
+SRC = ["products.json", "products_tinbids.json"]
 
 EXTRACT = {
   # ---------- pipestud ----------

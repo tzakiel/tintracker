@@ -276,8 +276,7 @@ def render_tin_page(tin):
 def render_index_page(tins):
     title = "All Tracked Pipe Tobacco Tins — Tin Tracker"
     desc = (f"Alphabetical index of all {len(tins)} pipe tobacco tins tracked by "
-            "Tin Tracker, with resale prices from Speak-Easy, Tinbids, pipestud, "
-            "4noggins and Treasured Smokes.")
+            "Tin Tracker, with resale prices from Speak-Easy, Tinbids and pipestud.")
     out = [_page_head(title, desc, f"{BASE_URL}/tin/")]
     out.append("<h1>All Tracked Tins</h1>\n")
     out.append(f'<p class="meta">{len(tins)} pipe tobacco tins with resale price '
