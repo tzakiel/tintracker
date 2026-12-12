@@ -17,9 +17,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: |
-          pip install playwright beautifulsoup4 lxml requests
-          playwright install --with-deps chromium
+        run: pip install cloudscraper beautifulsoup4 lxml requests
 
       - name: Run scraper
         run: python scraper.py
