@@ -406,3 +406,16 @@ User-approved new brands: **Super Value** (Black and Gold), **A. Broches & Co.**
 - Mac Baren **7 Seas** colours are separate blends: Black, Red, Gold, Royal, Blackened. "The Solent English Mixture" → "Solent Mixture".
 - McClelland "PCCA Winter" → brand **PCCA**, blend "Winter" (PCCA club rule). "5125 Coyote Classic" → "5125 Coyote Classic Full". Astley's "No. 109" → "No. 109 Medium Virginia Flake". Dunhill "Night Cap" → "Nightcap". Vauen "Auenland - The Shire" → "Auenland". Newminster "#403" → "No. 403 Superior Round Slices".
 - Retired after two deferrals: "50g Honore", "H&H LJ Heart Virginia", "BBB London Old Guards Mixture".
+
+## Session Learnings (2026-12-12, Tinbids round, batch 2)
+
+- User-approved new brands: **A. Fader & Son** (Baltimore; Druid Hill), **Jess Chonowitsch** (T12, T13, T14), **John Patton** (Oriental Dusk), **Kopp** (Stormy South), **Macanudo** (America Blend).
+- "Middleton" → existing brand **John Middleton**.
+- **Cult** tins (Anonymous, Embassy, Conspiracy) → brand Cornell & Diehl, blend "Cult <name>".
+- G.L. Pease **"Silver Jubilee"** → existing "25th Anniversary"; "Jack Knife Plug" → "Jackknife Plug".
+- **"Germain and Sons Pelican"** → Butera / Pelican (same as the Butera-era Esoterica rule).
+- McClelland **"Mixture No. N"** (1980s 4oz tins) → "Oriental Mixture No. N". Frog Morton "OTB" → "Frog Morton On the Bayou", "ATP" → "Frog Morton Across the Pond".
+- Dunhill "The Aperitif" → "Aperitif".
+- Untagged **"In Between Mixture"** → Smokers' Haven / In-B-Tween Mixture.
+- **Unbranded bulk bags** ("Bulk <flavour> - 1lb Bag" with no maker) → is_tin: false (user approved).
+- HU Tobacco "Hommage to my friends - My Red Fox" / "Red Fox" → "My Red Fox".
