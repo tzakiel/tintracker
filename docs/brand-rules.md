@@ -430,3 +430,11 @@ User-approved new brands: **Super Value** (Black and Gold), **A. Broches & Co.**
 - Per Jensen **Birds of a Feather** and **Pipe Force** → Sutliff (matches the catalog). Aftensmad and Harbour Dreams stay Per Jensen.
 - Douwe Egberts **"House Blend"** kept as its own blend, separate from Holland House Blend Regular/Aromatic.
 - Hearth & Home **"LJ Heart Virginia"** approved as a blend (overrides the batch 1 retirement for clear listings).
+
+## Session Learnings (2026-12-13, Tinbids round, final batch)
+
+- User-approved new brands: **Schermerhorn's** (Bestoval Crushed Plug), **Wilke** (524).
+- User-approved new blends: Mac Baren **Norwood Ready Rubbed** (separate from Norwood Cut Plug), Sobranie of London **Reserve Blend Scottish No. 3**, W.O. Larsen **1864 Aromatic**, Watch City **African Flute Cure Virginia Crumble Cake**, **Persian Slipper**, **Kringle's Koncoction**, Wessex **Brigade Balkan Supreme** ("Wessex-Balkan Supreme" too), Kopp **Winter Time** (Kohlhase & Kopp limited edition).
+- Bare "War Horse" → Sutliff / War Horse Bar.
+- Cigarette packs/tins, snuff tins, soft packs and cardboard boxes → is_tin: false.
+- Retired after two deferrals: C&D "Heritage Series Balkan".

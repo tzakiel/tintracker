@@ -35819,9 +35819,8 @@
   "Vintage Cornell & Diehl Heritage Series Balkan, 2 oz, Opened": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2,
-    "source": "llm"
+    "is_tin": false,
+    "confidence": 0.5
   },
   "Vintage Half and Half 14oz Sealed Tin with Key": {
     "brand": "Half and Half",
@@ -35901,11 +35900,10 @@
     "source": "llm"
   },
   "Watch City Cigar 6 Oz Limited Release African Flute Cure Virginia Crumble Cake w/ A Touch of Honey  No Longer Available": {
-    "brand": "",
-    "blend": "",
+    "brand": "Watch City",
+    "blend": "African Flute Cure Virginia Crumble Cake",
     "is_tin": true,
-    "confidence": 0.2,
-    "source": "llm"
+    "confidence": 0.85
   },
   "Watch City Cigar Flake #558 (Discontinued – Sutliff Produced) BIN!!!": {
     "brand": "Watch City",
@@ -64717,5 +64715,245 @@
     "blend": "",
     "is_tin": false,
     "confidence": 0.9
+  },
+  "Vintage Canadian Macdonald Export Cigarette Collection – Export A, Medium, Mild, Light & Menthol": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.9
+  },
+  "Vintage Chesterfield Filters Cigarettes – Sealed Pack – L&M Coupon": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.9
+  },
+  "Vintage DUNHILL BLACK AROMATIC (1990s?) Pipe Tobacco - 50g Sealed Rectangle Tin": {
+    "brand": "Dunhill",
+    "blend": "Black Aromatic",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Vintage Dial Smoking Tobacco - 1 Tin NR BIN $100": {
+    "brand": "",
+    "blend": "",
+    "is_tin": true,
+    "confidence": 0.2
+  },
+  "Vintage Dukakis for President Campaign Cigarettes – Sealed Pack – Political Tobacco Collectible": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.9
+  },
+  "Vintage Durham Smoking Tobacco - NR BIN $90": {
+    "brand": "",
+    "blend": "",
+    "is_tin": true,
+    "confidence": 0.2
+  },
+  "Vintage F.F. Adams Peerless Tobacco Soft Pack - Milwaukee Factory Engraving - Sealed": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.9
+  },
+  "Vintage Harley-Davidson Custom Blend Full Flavor Cigarettes – Sealed Pack": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.9
+  },
+  "Vintage Honey Bee Sweet Snuff - 1 Tin NR BIN $40": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.9
+  },
+  "Vintage Kool Indy Racing Cigarettes in Sealed Tin - No Reserve!": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.9
+  },
+  "Vintage MAC BAREN (2007) NORWOOD READY RUBBED - 100 gm Sealed Tin": {
+    "brand": "Mac Baren",
+    "blend": "Norwood Ready Rubbed",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Vintage Malboro Tin No Reserve": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.9
+  },
+  "Vintage Prince Albert Tobacco Tin 16 oz Unopened": {
+    "brand": "Prince Albert",
+    "blend": "Original Blend",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Vintage SCHERMERHORN'S BESTOVAL (1995?) CRUSHED PLUG Smoking Mixture - 14 oz Sealed Tin": {
+    "brand": "Schermerhorn's",
+    "blend": "Bestoval Crushed Plug",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Vintage Sealed Yukon Club Menthol Fresh Pipe Mixture Box - Dog Sled Graphic": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.9
+  },
+  "Vintage Sobranie Reserve Blend Scottish No. 3 - 1 Open Tin NR": {
+    "brand": "Sobranie of London",
+    "blend": "Reserve Blend Scottish No. 3",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Vintage Tin of Germain's King Charles": {
+    "brand": "J.F. Germain",
+    "blend": "King Charles Mixture",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Vintage Tops Mild Scotch Snuff - 1 Tin NR BIN $40": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.9
+  },
+  "Vintage Walt Disney World Mellow Peach | A Forgotten Treasure from the Magic Kingdom's Original Tobacconist (1970s, 5+ oz)": {
+    "brand": "",
+    "blend": "",
+    "is_tin": true,
+    "confidence": 0.2
+  },
+  "Vintage Wessex, Robert McConnell, and Caribbean Dreams - Open Tins NR": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.9
+  },
+  "WO Larsen 1864 - Aromatic": {
+    "brand": "W.O. Larsen",
+    "blend": "1864 Aromatic",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "War Horse": {
+    "brand": "Sutliff",
+    "blend": "War Horse Bar",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "War Horse Discontinued*": {
+    "brand": "Sutliff",
+    "blend": "War Horse Bar",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Warped.   Saint Espresso   factory sealed": {
+    "brand": "Warped",
+    "blend": "St. Espresso",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Watch City PERSIAN SLIPPER - QUARTER POUND": {
+    "brand": "Watch City",
+    "blend": "Persian Slipper",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Watch City's Kringle's Koncoction 2025 CHRISTMAS BLEND 4oz": {
+    "brand": "Watch City",
+    "blend": "Kringle's Koncoction",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Wessex Brigade Balkan Supreme 2005": {
+    "brand": "Wessex",
+    "blend": "Brigade Balkan Supreme",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Wessex Red Virginia 50g Tin": {
+    "brand": "Wessex",
+    "blend": "Red Virginia Flake",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Wessex Soverign Curly Cut - 50g - Rare Find": {
+    "brand": "Wessex",
+    "blend": "Brigade Sovereign Curly Cut",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Wessex-Balkan Supreme": {
+    "brand": "Wessex",
+    "blend": "Brigade Balkan Supreme",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "WhiteKnight & BlackHouse (Out of production)": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.9
+  },
+  "Wilke 524 6 oz 22 years aged": {
+    "brand": "Wilke",
+    "blend": "524",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Wilke 524 6.8 oz aged 22years": {
+    "brand": "Wilke",
+    "blend": "524",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Wilke Balkan 2020 NR BIN $45": {
+    "brand": "",
+    "blend": "",
+    "is_tin": true,
+    "confidence": 0.2
+  },
+  "Wilke Surbrug Crystal Palace": {
+    "brand": "",
+    "blend": "",
+    "is_tin": true,
+    "confidence": 0.2
+  },
+  "Winter Time 2020 Kohlhase & Kopp - Limited Edition": {
+    "brand": "Kopp",
+    "blend": "Winter Time",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Woodbridge 2017": {
+    "brand": "Esoterica",
+    "blend": "Woodbridge",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "YORKSHIRE (1940s -1950s?) MILD AND COOL Flavored Cigarette Blend - 7 OZ. Sealed Key-Wind Tin": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.9
+  },
+  "—-> Underrated 7 year old VA <———price reduction": {
+    "brand": "",
+    "blend": "",
+    "is_tin": true,
+    "confidence": 0.2
+  },
+  "——-> like a vaPer morning smoke? (Cheap)": {
+    "brand": "",
+    "blend": "",
+    "is_tin": true,
+    "confidence": 0.2
   }
 }

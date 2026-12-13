@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-12T22:58:46.829575+00:00",
+  "generated": "2026-12-13T05:01:06.506811+00:00",
   "stats": {
     "total_listings": 11304,
-    "excluded_multipacks": 3484,
-    "total_tins": 1754,
-    "multi_member_tins": 1027,
-    "listings_in_groups": 6962,
+    "excluded_multipacks": 3498,
+    "total_tins": 1764,
+    "multi_member_tins": 1031,
+    "listings_in_groups": 6977,
     "cross_source_tins": 703
   },
   "tins": [
@@ -33708,6 +33708,29 @@
       ],
       "sizes": [
         {
+          "quantity": "50g",
+          "members": [
+            {
+              "name": "Vintage DUNHILL BLACK AROMATIC (1990s?) Pipe Tobacco - 50g Sealed Rectangle Tin",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/256720/",
+              "price": "$102.00",
+              "last_updated": "2026-11-29T05:00:27.087180+00:00",
+              "first_seen": "2026-11-29T02:59:06+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$102.00",
+                  "date": "2026-11-29T02:59:06+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        },
+        {
           "quantity": "",
           "members": [
             {
@@ -51273,6 +51296,21 @@
           "quantity": "",
           "members": [
             {
+              "name": "Woodbridge 2017",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/230874/",
+              "price": "$800.00",
+              "last_updated": "2026-09-20T16:00:22.475999+00:00",
+              "first_seen": "2026-09-20T14:30:39+00:00",
+              "year": "2017",
+              "price_history": [
+                {
+                  "price": "$800.00",
+                  "date": "2026-09-20T14:30:39+00:00"
+                }
+              ]
+            },
+            {
               "name": "2022 Esoterica Tobacciana Woodbridge",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/234901/",
@@ -51296,6 +51334,7 @@
       "years": [
         "2010",
         "2016",
+        "2017",
         "2018",
         "2021",
         "2022"
@@ -78528,6 +78567,21 @@
           "quantity": "",
           "members": [
             {
+              "name": "Vintage Tin of Germain's King Charles",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/238904/",
+              "price": "$120.00",
+              "last_updated": "2026-10-13T04:00:26.780162+00:00",
+              "first_seen": "2026-10-13T03:56:54+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$120.00",
+                  "date": "2026-10-13T03:56:54+00:00"
+                }
+              ]
+            },
+            {
               "name": "Germain's King Charles Mixture - New Sealed",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/220368/",
@@ -85666,6 +85720,44 @@
       ],
       "years": [
         "2024"
+      ],
+      "source": "Tinbids Auction (Sold)"
+    },
+    {
+      "id": "kopp|wintertime",
+      "brand": "Kopp",
+      "blend": "Winter Time",
+      "display_name": "Kopp Winter Time",
+      "sources": [
+        "Tinbids Auction (Sold)"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Winter Time 2020 Kohlhase & Kopp - Limited Edition",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/257778/",
+              "price": "$64.00",
+              "last_updated": "2026-12-02T17:00:34.137387+00:00",
+              "first_seen": "2026-12-02T08:12:46+00:00",
+              "year": "2020",
+              "price_history": [
+                {
+                  "price": "$64.00",
+                  "date": "2026-12-02T08:12:46+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        }
+      ],
+      "years": [
+        "2020"
       ],
       "source": "Tinbids Auction (Sold)"
     },
@@ -98473,6 +98565,44 @@
         "1970"
       ],
       "source": "pipestud.com"
+    },
+    {
+      "id": "macbaren|norwoodreadyrubbed",
+      "brand": "Mac Baren",
+      "blend": "Norwood Ready Rubbed",
+      "display_name": "Mac Baren Norwood Ready Rubbed",
+      "sources": [
+        "Tinbids Auction (Sold)"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Vintage MAC BAREN (2007) NORWOOD READY RUBBED - 100 gm Sealed Tin",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/245809/",
+              "price": "$75.00",
+              "last_updated": "2026-11-01T04:00:27.901359+00:00",
+              "first_seen": "2026-11-01T01:43:59+00:00",
+              "year": "2007",
+              "price_history": [
+                {
+                  "price": "$75.00",
+                  "date": "2026-11-01T01:43:59+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        }
+      ],
+      "years": [
+        "2007"
+      ],
+      "source": "Tinbids Auction (Sold)"
     },
     {
       "id": "macbaren|originalchoice",
@@ -134496,6 +134626,29 @@
           ]
         },
         {
+          "quantity": "16oz",
+          "members": [
+            {
+              "name": "Vintage Prince Albert Tobacco Tin 16 oz Unopened",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/233635/",
+              "price": "$104.00",
+              "last_updated": "2026-09-24T04:00:22.231651+00:00",
+              "first_seen": "2026-09-23T18:00:26+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$104.00",
+                  "date": "2026-09-23T18:00:26+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        },
+        {
           "quantity": "",
           "members": [
             {
@@ -155320,6 +155473,44 @@
       "source": "Multiple sources"
     },
     {
+      "id": "schermerhorns|bestovalcrushedplug",
+      "brand": "Schermerhorn's",
+      "blend": "Bestoval Crushed Plug",
+      "display_name": "Schermerhorn's Bestoval Crushed Plug",
+      "sources": [
+        "Tinbids Auction (Sold)"
+      ],
+      "sizes": [
+        {
+          "quantity": "14oz",
+          "members": [
+            {
+              "name": "Vintage SCHERMERHORN'S BESTOVAL (1995?) CRUSHED PLUG Smoking Mixture - 14 oz Sealed Tin",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/248695/",
+              "price": "$90.00",
+              "last_updated": "2026-11-08T05:00:23.676576+00:00",
+              "first_seen": "2026-11-08T02:17:30+00:00",
+              "year": "1995",
+              "price_history": [
+                {
+                  "price": "$90.00",
+                  "date": "2026-11-08T02:17:30+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        }
+      ],
+      "years": [
+        "1995"
+      ],
+      "source": "Tinbids Auction (Sold)"
+    },
+    {
       "id": "schwabs|darkrum",
       "brand": "Schwab's",
       "blend": "Dark Rum",
@@ -157402,6 +157593,42 @@
       "years": [
         "1970"
       ],
+      "source": "Tinbids Auction (Sold)"
+    },
+    {
+      "id": "sobranieoflondon|reserveblendscottishno3",
+      "brand": "Sobranie of London",
+      "blend": "Reserve Blend Scottish No. 3",
+      "display_name": "Sobranie of London Reserve Blend Scottish No. 3",
+      "sources": [
+        "Tinbids Auction (Sold)"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Vintage Sobranie Reserve Blend Scottish No. 3 - 1 Open Tin NR",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/242688/",
+              "price": "$52.00",
+              "last_updated": "2026-10-26T04:00:24.452376+00:00",
+              "first_seen": "2026-10-26T00:33:49+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$52.00",
+                  "date": "2026-10-26T00:33:49+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        }
+      ],
+      "years": [],
       "source": "Tinbids Auction (Sold)"
     },
     {
@@ -173134,6 +173361,36 @@
           "quantity": "",
           "members": [
             {
+              "name": "War Horse Discontinued*",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/255487/",
+              "price": "$50.00",
+              "last_updated": "2026-11-28T05:00:24.287069+00:00",
+              "first_seen": "2026-11-28T03:05:13+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$50.00",
+                  "date": "2026-11-28T03:05:13+00:00"
+                }
+              ]
+            },
+            {
+              "name": "War Horse",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/235809/",
+              "price": "$97.50",
+              "last_updated": "2026-10-03T04:00:28.109435+00:00",
+              "first_seen": "2026-10-02T18:13:16+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$97.50",
+                  "date": "2026-10-02T18:13:16+00:00"
+                }
+              ]
+            },
+            {
               "name": "War Horse Bar! If you know then you know! What a phenomenal and stout blend this was! Discontinued grab a tin while you still can!",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/233006/",
@@ -176267,6 +176524,42 @@
       "source": "pipestud.com"
     },
     {
+      "id": "wolarsen|1864aromatic",
+      "brand": "W.O. Larsen",
+      "blend": "1864 Aromatic",
+      "display_name": "W.O. Larsen 1864 Aromatic",
+      "sources": [
+        "Tinbids Auction (Sold)"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "WO Larsen 1864 - Aromatic",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/256772/",
+              "price": "$20.00",
+              "last_updated": "2026-11-29T05:00:27.087180+00:00",
+              "first_seen": "2026-11-29T04:39:09+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$20.00",
+                  "date": "2026-11-29T04:39:09+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Tinbids Auction (Sold)"
+    },
+    {
       "id": "wolarsen|larsenschoice",
       "brand": "W.O. Larsen",
       "blend": "Larsen's Choice",
@@ -176706,6 +176999,21 @@
                   "date": "2026-12-07T00:18:09+00:00"
                 }
               ]
+            },
+            {
+              "name": "Warped.   Saint Espresso   factory sealed",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/228111/",
+              "price": "$26.00",
+              "last_updated": "2026-09-14T04:00:22.080630+00:00",
+              "first_seen": "2026-09-13T23:22:26+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$26.00",
+                  "date": "2026-09-13T23:22:26+00:00"
+                }
+              ]
             }
           ],
           "sources": [
@@ -177047,6 +177355,42 @@
         "2021"
       ],
       "source": "pipestud.com"
+    },
+    {
+      "id": "watchcity|africanflutecurevirginiacrumblecake",
+      "brand": "Watch City",
+      "blend": "African Flute Cure Virginia Crumble Cake",
+      "display_name": "Watch City African Flute Cure Virginia Crumble Cake",
+      "sources": [
+        "Tinbids Auction (Sold)"
+      ],
+      "sizes": [
+        {
+          "quantity": "6oz",
+          "members": [
+            {
+              "name": "Watch City Cigar 6 Oz Limited Release African Flute Cure Virginia Crumble Cake w/ A Touch of Honey  No Longer Available",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/213075/",
+              "price": "$99.00",
+              "last_updated": "2026-08-09T16:00:24.760799+00:00",
+              "first_seen": "2026-08-08T18:38:20+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$99.00",
+                  "date": "2026-08-08T18:38:20+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Tinbids Auction (Sold)"
     },
     {
       "id": "watchcity|bipolarexpress",
@@ -177401,6 +177745,44 @@
       ],
       "years": [],
       "source": "Multiple sources"
+    },
+    {
+      "id": "watchcity|kringleskoncoction",
+      "brand": "Watch City",
+      "blend": "Kringle's Koncoction",
+      "display_name": "Watch City Kringle's Koncoction",
+      "sources": [
+        "Tinbids Auction (Sold)"
+      ],
+      "sizes": [
+        {
+          "quantity": "4oz",
+          "members": [
+            {
+              "name": "Watch City's Kringle's Koncoction 2025 CHRISTMAS BLEND 4oz",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/240452/",
+              "price": "$60.00",
+              "last_updated": "2026-10-11T04:00:26.157125+00:00",
+              "first_seen": "2026-10-10T18:08:21+00:00",
+              "year": "2025",
+              "price_history": [
+                {
+                  "price": "$60.00",
+                  "date": "2026-10-10T18:08:21+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        }
+      ],
+      "years": [
+        "2025"
+      ],
+      "source": "Tinbids Auction (Sold)"
     },
     {
       "id": "watchcity|massholeflake",
@@ -177824,6 +178206,42 @@
                 {
                   "price": "$50.00",
                   "date": "2026-11-07T20:00:53+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Tinbids Auction (Sold)"
+    },
+    {
+      "id": "watchcity|persianslipper",
+      "brand": "Watch City",
+      "blend": "Persian Slipper",
+      "display_name": "Watch City Persian Slipper",
+      "sources": [
+        "Tinbids Auction (Sold)"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Watch City PERSIAN SLIPPER - QUARTER POUND",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/240381/",
+              "price": "$40.00",
+              "last_updated": "2026-10-12T16:00:28.393026+00:00",
+              "first_seen": "2026-10-12T15:27:26+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$40.00",
+                  "date": "2026-10-12T15:27:26+00:00"
                 }
               ]
             }
@@ -178694,6 +179112,59 @@
       "source": "pipestud.com"
     },
     {
+      "id": "wessex|brigadebalkansupreme",
+      "brand": "Wessex",
+      "blend": "Brigade Balkan Supreme",
+      "display_name": "Wessex Brigade Balkan Supreme",
+      "sources": [
+        "Tinbids Auction (Sold)"
+      ],
+      "sizes": [
+        {
+          "quantity": "",
+          "members": [
+            {
+              "name": "Wessex-Balkan Supreme",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/225580/",
+              "price": "$30.00",
+              "last_updated": "2026-09-07T16:00:26.263695+00:00",
+              "first_seen": "2026-09-07T14:23:27+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$30.00",
+                  "date": "2026-09-07T14:23:27+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Wessex Brigade Balkan Supreme 2005",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/254328/",
+              "price": "$60.00",
+              "last_updated": "2026-11-26T05:00:26.895233+00:00",
+              "first_seen": "2026-11-25T18:58:27+00:00",
+              "year": "2005",
+              "price_history": [
+                {
+                  "price": "$60.00",
+                  "date": "2026-11-25T18:58:27+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        }
+      ],
+      "years": [
+        "2005"
+      ],
+      "source": "Tinbids Auction (Sold)"
+    },
+    {
       "id": "wessex|brigadecampaigndarkflake",
       "brand": "Wessex",
       "blend": "Brigade Campaign Dark Flake",
@@ -179183,6 +179654,29 @@
           ],
           "sources": [
             "Speak-Easy.Club"
+          ]
+        },
+        {
+          "quantity": "50g",
+          "members": [
+            {
+              "name": "Wessex Soverign Curly Cut - 50g - Rare Find",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/222380/",
+              "price": "$46.00",
+              "last_updated": "2026-08-31T04:00:30.610637+00:00",
+              "first_seen": "2026-08-30T18:21:09+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$46.00",
+                  "date": "2026-08-30T18:21:09+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
           ]
         },
         {
@@ -180806,6 +181300,21 @@
           "quantity": "50g",
           "members": [
             {
+              "name": "Wessex Red Virginia 50g Tin",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/225622/",
+              "price": "$35.00",
+              "last_updated": "2026-09-06T04:00:24.064140+00:00",
+              "first_seen": "2026-09-05T18:17:59+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$35.00",
+                  "date": "2026-09-05T18:17:59+00:00"
+                }
+              ]
+            },
+            {
               "name": "Wessex Red Virginia Flake 50g 2005",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/260469/",
@@ -181040,6 +181549,65 @@
       ],
       "years": [],
       "source": "Multiple sources"
+    },
+    {
+      "id": "wilke|524",
+      "brand": "Wilke",
+      "blend": "524",
+      "display_name": "Wilke 524",
+      "sources": [
+        "Tinbids Auction (Sold)"
+      ],
+      "sizes": [
+        {
+          "quantity": "6oz",
+          "members": [
+            {
+              "name": "Wilke 524 6 oz 22 years aged",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/254897/",
+              "price": "$80.00",
+              "last_updated": "2026-11-24T05:00:29.063814+00:00",
+              "first_seen": "2026-11-23T10:27:33+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$80.00",
+                  "date": "2026-11-23T10:27:33+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        },
+        {
+          "quantity": "6.8oz",
+          "members": [
+            {
+              "name": "Wilke 524 6.8 oz aged 22years",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/260920/",
+              "price": "$110.00",
+              "last_updated": "2026-12-08T05:00:32.778552+00:00",
+              "first_seen": "2026-12-08T04:21:20+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$110.00",
+                  "date": "2026-12-08T04:21:20+00:00"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            "Tinbids Auction (Sold)"
+          ]
+        }
+      ],
+      "years": [],
+      "source": "Tinbids Auction (Sold)"
     },
     {
       "id": "wills|threecastles",
@@ -182730,6 +183298,7 @@
     "RAVENWOOD - Eleventh Day of Christmas 2026~ 50g": "ravenwood|eleventhdayofchristmas",
     "RAVENWOOD - Yipee-Ki-Yay ~ 50g sealed": "ravenwood|yippeekiyay",
     "RAVENWOOD - The Grail ~ 50g sealed tin": "ravenwood|thegrail",
+    "Wilke 524 6.8 oz aged 22years": "wilke|524",
     "McCLELLAND BALKAN BLUE": "mcclelland|balkanblue",
     "Gawith Full Virginia Flake-Burnt Ends \"Caramelized Virginia Flake\" (8 oz sealed box) BIN Available! Extraordinary tobacco caramalized by the heat pressing process!": "samuelgawith|fullvirginiaflakeburntends",
     "Cornell & Diehl Mad Fiddler Flake 9/3/21": "cornelldiehl|madfiddlerflake",
@@ -182898,6 +183467,7 @@
     "500g - Gawith Hoggarth Bright CR Flake": "gawithhoggarthco|brightcrflake",
     "Mid 2010's Captain Black Limited Edition Black Sea - 1 Tin NR BIN $70": "captainblack|blacksea",
     "2021 Vincent Manil Semois Le Petit Robin 3.5oz Block": "tabacmanil|lepetitrobin",
+    "Winter Time 2020 Kohlhase & Kopp - Limited Edition": "kopp|wintertime",
     "Peterson - Christmas 2019 - 100g tin": "peterson|christmas",
     "John Aylesbury Winter Edition - 2020": "johnaylesbury|winteredition",
     "2018 Samual Gawith Cabbies Mixture": "samuelgawith|cabbiesmixture",
@@ -183019,11 +183589,13 @@
     "Very Old DUNHILL GOLD BLEND Pipe Tobacco (1991?) - 1 3/4 oz Sealed Tin": "dunhill|goldblend",
     "Very Old DUNHILL VIRGINIA READY RUBBED Pipe Tobacco (1980s-90s?) - 50gm Sealed Tin": "dunhill|readyrubbed",
     "Vintage Dunhill MY MIXTURE 965 (1980s?) Older Logo, Painted Lid - 50g Sealed Tin": "dunhill|mymixtureno965",
+    "Vintage DUNHILL BLACK AROMATIC (1990s?) Pipe Tobacco - 50g Sealed Rectangle Tin": "dunhill|blackaromatic",
     "2008 Crop McCranie’s Red Flake 2012 Tin Date": "mccranies|redflake",
     "Very Old DUNHILL STANDARD MIXTURE MILD Pipe Tobacco (early 2000s?) - 50gm Sealed Tin": "dunhill|standardmixturemild",
     "2008 Crop McCranie’s Red Ribbon 2015 Tin Date": "mccranies|redribbon",
     "1997 McClelland’s Christmas Cheer - 1 Tin NR BIN $250": "mcclelland|christmascheer",
     "Vintage McClelland Bombay Extra – 1991 – 4 oz. Tin": "mcclelland|bombayextra",
+    "WO Larsen 1864 - Aromatic": "wolarsen|1864aromatic",
     "Esoterica Tobacciana Margate": "esoterica|margate",
     "McClelland 2040 Cyprian mix 6.8 oz aged 22 years": "mcclelland|2040",
     "Sutliff Crumble Kake Va Perique (Discontinued) BIN": "sutliff|crumblekakevirginiaperique",
@@ -183050,6 +183622,7 @@
     "50g Tin of Wessex Brigade Classic Virginia Green Label Tobacco": "wessex|classicva",
     "McClelland Christmas Cheer 2008 – 100g Sealed Tin – Discontinued": "mcclelland|christmascheer",
     "Esoterica Dunbar - 2019": "esoterica|dunbar",
+    "War Horse Discontinued*": "sutliff|warhorsebar",
     "McClelland British Woods": "mcclelland|britishwoods",
     "Circa Late 1960s Kentucky Club Mild | Sealed 7oz Key-Wind Tin | An American Classic with a Thoroughbred Story": "kentuckyclub|kentuckyclub",
     "2012 McClelland’s Christmas Cheer tin NR BIN $215": "mcclelland|christmascheer",
@@ -183082,6 +183655,7 @@
     "Cornell & Diehl Small Batch Sun Bear Bourbon Cask- 1 Tin - (BIN-$35)": "cornelldiehl|sunbearbourboncask",
     "Dunhill standard mix mellow 2011": "dunhill|standardmixturemellow",
     "Samuel Gawith Bracken Flake 2004": "samuelgawith|brackenflake",
+    "Wessex Brigade Balkan Supreme 2005": "wessex|brigadebalkansupreme",
     "2019 G.L. PEASE MERIDIAN": "glpease|meridian",
     "2026 SAMUEL GAWITH FULL VIRGINIA MIXTURE SEALED 227g BAG": "samuelgawith|fullvirginiamixture",
     "3.5oz Tin of Mac Baren 7 Seas Royal Blend aged since Feb 2022": "macbaren|7seasroyal",
@@ -183102,6 +183676,7 @@
     "Cornell & Diehl Palmetto Balkan": "cornelldiehl|palmettobalkan",
     "2023 G. L. Pease Gaslight 8 oz tin": "glpease|gaslight",
     "Plum Pudding - Seattle Pipe Club - 2 oz (2022)": "sutliff|spcplumpudding",
+    "Wilke 524 6 oz 22 years aged": "wilke|524",
     "McClelland 2040 Cyprian mixture 6.8 oz aged 22 years": "mcclelland|2040",
     "Middleton's Walnut 5.5 oz aged 22years": "johnmiddleton|walnut",
     "1988 Craven Mixture | The Legendary Tobacco Behind J. M. Barrie's Arcadia | Factory Sealed": "houseofcraven|cravenmixture",
@@ -183602,6 +184177,7 @@
     "Vintage MAC BAREN (2005) VANILLA CREAM - LOOSE CUT AROMATIC PIPE TOBACCO - 100 g / 3.5 oz Sealed Tin": "macbaren|vanillacreamloosecut",
     "Rare Size! MAC BAREN'S (1970s-1980s) PLUM CAKE NAVY BLEND AROMATIC - 1 OZ. Painted Lid - Sealed Tin": "macbaren|plumcakenavyblend",
     "1 LB! Vintage THREE STAR - CHINA BLACK Vanilla Burley (Iwan Ries) - 16oz Sealed White Can": "iwanries|threestarchinablack",
+    "Vintage SCHERMERHORN'S BESTOVAL (1995?) CRUSHED PLUG Smoking Mixture - 14 oz Sealed Tin": "schermerhorns|bestovalcrushedplug",
     "Peterson Irish Oak 50g Tin (2007)": "peterson|irishoak",
     "2oz of Limited Edition Small Batch of Midnight Orchard by Cornell and Diehl. SOLD OUT EVERYWHERE!": "cornelldiehl|midnightorchard",
     "Plum Pudding Seattle Pipe club 2 oz": "sutliff|spcplumpudding",
@@ -183805,6 +184381,7 @@
     "McClelland Blakeney's Best Latakia Flake 2015 Sealed 1.76 Ounce 50 gram Tin": "mcclelland|blakeneysbestlatakiaflake",
     "McClelland Blakeney's Best Bayou Slice 2017 Sealed 1.76 Ounce 50 gram Tin": "mcclelland|blakeneysbestbayouslice",
     "Germain's Special Latakia Flake 2004": "jfgermain|speciallatakiaflake",
+    "Vintage MAC BAREN (2007) NORWOOD READY RUBBED - 100 gm Sealed Tin": "macbaren|norwoodreadyrubbed",
     "MAC BAREN (2018) SYMPHONY Ready Rubbed - 3.5 OZ. Sealed Tin": "macbaren|symphony",
     "2015 McClelland Wilderness": "mcclelland|wilderness",
     "C&D Small Batch Carolina Red Flake w/ Perique": "cornelldiehl|smallbatchcarolinaredflakewithperique",
@@ -183980,6 +184557,7 @@
     "And So to Bed": "esoterica|andsotobed",
     "BRITISH WOODS Matured Ribbon Mixture (1990) McCLELLAND (for Levin Pipes) Personal Reserve Series - 4 oz Sealed Tin": "mcclelland|britishwoods",
     "ENGLISH WOODS Matured Finecut Mixture (1990) McCLELLAND (for Levin Pipes) Personal Reserve Series - 4 oz Sealed Tin": "mcclelland|englishwoods",
+    "Vintage Sobranie Reserve Blend Scottish No. 3 - 1 Open Tin NR": "sobranieoflondon|reserveblendscottishno3",
     "TURKISH WOODS Matured Oriental Flake (1990) McCLELLAND (for Levin Pipes) Personal Reserve Series - 4 oz Sealed Tin": "mcclelland|personalreserveturkishwoods",
     "BOMBAY EXTRA Matured Oriental Mixture (1991) McCLELLAND (Levin Pipes) Personal Reserve Series - 4 oz Sealed Tin": "levinpipes|bombayextra",
     "Esoterica Tillbury": "esoterica|tilbury",
@@ -184255,6 +184833,7 @@
     "Esoterica Tobacciana Penzance 8 oz’s Sealed Pipe Tobacco Pouch Bag Germain & Sons UK 2015": "esoterica|penzance",
     "Plum Pudding Special Reserve FLAKE - SPC - Sealed 2020 - 2oz - out of production": "sutliff|spcplumpuddingspecialreserveflake",
     "EDGEWORTH Sliced (2001) - 100g Tin, Made in UK": "edgeworth|sliced",
+    "Vintage Tin of Germain's King Charles": "jfgermain|kingcharlesmixture",
     "GL Pease Westminster - Sealed 2010 - 2 Oz": "glpease|westminster",
     "2005 Ashton McClelland Celebrated Sovereign": "ashton|celebratedsovereign",
     "Dan Tobacco - St. Bernard Flake - 250g - German Market Rare Find": "dantobacco|stbernardflake",
@@ -184268,6 +184847,7 @@
     "Watch City OLD DOMINION - ONE POUND": "watchcity|olddominion",
     "Watch City OLD DOMINION - HALF POUND": "watchcity|olddominion",
     "Watch City OLD DOMINION - QUARTER POUND": "watchcity|olddominion",
+    "Watch City PERSIAN SLIPPER - QUARTER POUND": "watchcity|persianslipper",
     "Esoterica And So To Bed": "esoterica|andsotobed",
     "Cutter top Balkan Sobranie": "jfgermain|balkansobranie",
     "Cutter Top Cope’s Navy Deluxe “Escudo”": "stg|escudonavydeluxe",
@@ -184316,6 +184896,7 @@
     "Frog Morton on the Bayou": "mcclelland|frogmortononthebayou",
     "McClelland Anniversary": "mcclelland|anniversary",
     "Frog Morton's Cellar": "mcclelland|frogmortonscellar",
+    "Watch City's Kringle's Koncoction 2025 CHRISTMAS BLEND 4oz": "watchcity|kringleskoncoction",
     "2019 GAWITH HOGGARTH BALKAN MIXTURE": "gawithhoggarthco|balkanmixture",
     "Mac Baren - Stockton 100g": "macbaren|stockton",
     "HU DARK SEA 50g tin from Germany, opened only smoked 2 bowls! Bid or BIN!": "hutobacco|darksea",
@@ -184503,6 +185084,7 @@
     "Plum Pudding Special Reserve FLAKE - SPC - Sealed 2020 - 2oz": "sutliff|spcplumpuddingspecialreserveflake",
     "Seattle Pipe Club Pike Place - 2016 - 50g": "sutliff|spcpikeplace",
     "Orlik Golden Sliced - Flake- sealed 2013": "orlik|goldensliced",
+    "War Horse": "sutliff|warhorsebar",
     "2025 SUTLIFF,16 OZ,208 APPLE FLAVOR, sealed bag 5D NR BID 35": "sutliff|208apple",
     "Rattray’s Hal O’ the Wynd - sealed & aged 15 years": "rattrays|halothewynd",
     "GRANGER (1981?) ROUGH CUT Pipe Tobacco - 14 OZ. Sealed Tin": "granger|granger",
@@ -184685,6 +185267,7 @@
     "GL Pease Laurel Heights, 2015 Sealed Tin": "glpease|laurelheights",
     "2021 Cascadia Campsite, Sealed Tin": "cascadia|campsite",
     "2015 McClelland's Christmas Cheer": "mcclelland|christmascheer",
+    "Vintage Prince Albert Tobacco Tin 16 oz Unopened": "princealbert|originalblend",
     "2016 McCLELLAND BALKAN BEAUTY approx. 1.75 ounces": "mcclelland|balkanbeauty",
     "Dunhill Early Morning pipe sealed 50G 2010 production": "dunhill|earlymorningpipe",
     "Esoterica Penzance 2oz Tin SEALED 2010 production.": "esoterica|penzance",
@@ -184769,6 +185352,7 @@
     "Kingsbridge 2017": "esoterica|kingsbridge",
     "Robert Lewis 123 Mixture 7/04": "robertlewis|123mixture",
     "Robert McConnell Original Scottish Blend 5/05": "robertmcconnell|scottishblend",
+    "Woodbridge 2017": "esoterica|woodbridge",
     "Dunbar 2022": "esoterica|dunbar",
     "Butera Pelican Smoking Mixture 2 oz’s Sealed Pipe Tobacco Tin 11/01": "butera|pelican",
     "Butera Pelican Smoking Mixture 2 oz’s Sealed Pipe Tobacco Tin 1996": "butera|pelican",
@@ -184888,6 +185472,7 @@
     "2oz of Sun Bear - numbed tin 24161 of 25000": "cornelldiehl|sunbear",
     "Dunhill Nightcap - 50g - 2015": "dunhill|nightcap",
     "Peterson.    Elizabethan Mixture": "dunhill|elizabethanmixture",
+    "Warped.   Saint Espresso   factory sealed": "warped|stespresso",
     "2019 - Sutliff Crumble Kake - Va Perique - Out of production - 50g": "sutliff|crumblekakevirginiaperique",
     "G. L. Pease The Virginia Cream - 2017 (50g)": "glpease|thevirginiacream",
     "Ravenwood Frog Morton’ Chalet Smaug’s Brest 50g": "ravenwood|smaugsbreath",
@@ -185072,6 +185657,7 @@
     "2016 Sleepy Hollow 1.3 Ounce - 1 Jar NR BIN $35": "strauss|sleepyhollow",
     "2000 McClelland’s Christmas Cheer - 1 Tin NR BIN $240": "mcclelland|christmascheer",
     "2009 McClelland’s Frog Morton - 1 Tin NR BIN $225": "mcclelland|frogmorton",
+    "Wessex-Balkan Supreme": "wessex|brigadebalkansupreme",
     "L.J. Peretti Thanksgiving Day 2025 4oz Mason Jar": "ljperetti|thanksgivingday",
     "Ravenwood - Nepenthe - Balanced Oriental": "ravenwood|nepenthe",
     "Wessex Burley Slice 2024": "wessex|burleyslice",
@@ -185131,6 +185717,7 @@
     "Gawith Hoggarth Bob's CH Flake - 50g vacuum sealed": "gawithhoggarthco|bobschocolateflake",
     "Cornell & Diehl - Sun Bear Bourbonb Cask Small Batch - 50g": "cornelldiehl|sunbearbourboncask",
     "Sam Gawith Cabbies Mixture": "samuelgawith|cabbiesmixture",
+    "Wessex Red Virginia 50g Tin": "wessex|redvirginiaflake",
     "2023 Mac Baren Royal Twist Deluxe Roll Cake 100g": "macbaren|royaltwist",
     "1998 McClelland Frog Morton 50g": "mcclelland|frogmorton",
     "Esotericia And So To Bed": "esoterica|andsotobed",
@@ -185243,6 +185830,7 @@
     "Esoterica Stonehaven 2016 | 8oz Bag | La Clave Collection": "esoterica|stonehaven",
     "Robert McConnell The Original Scottish Blend 8/02": "robertmcconnell|scottishblend",
     "Mac Baren HH Old Dark Fired - 50g (Out of production)": "macbaren|hholddarkfired",
+    "Wessex Soverign Curly Cut - 50g - Rare Find": "wessex|brigadesovereigncurlycut",
     "Samuel Gawith Full Virginia Flake - 254g (2018)": "samuelgawith|fullvirginiaflake",
     "2007 McClelland Christmas Cheer 100g Seal Intact": "mcclelland|christmascheer",
     "Peter Heinrich’s Dark Strong 200g Can Seal Intact": "peterheinrichs|darkstrong",
@@ -185901,6 +186489,7 @@
     "Esoterica Penzance 8oz. bag": "esoterica|penzance",
     "Warped: Scarecrow 2021 50g - Limited Edition": "warped|scarecrow",
     "Excellent Sealed 2015 McClelland Grand Orientals Drama Reserve 50g. Tin": "mcclelland|grandorientalsdramareserve",
+    "Watch City Cigar 6 Oz Limited Release African Flute Cure Virginia Crumble Cake w/ A Touch of Honey  No Longer Available": "watchcity|africanflutecurevirginiacrumblecake",
     "Excellent Sealed 2023 Hearth & Home El Nino Reposado 50g. Tin": "hearthhome|elnino",
     "2016 McClelland Christmas Cheer - 100g": "mcclelland|christmascheer",
     "Esoterica Stonehaven": "esoterica|stonehaven",
