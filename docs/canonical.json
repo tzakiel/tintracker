@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-14T07:38:39.263918+00:00",
+  "generated": "2026-12-14T17:08:00.092896+00:00",
   "stats": {
-    "total_listings": 11393,
+    "total_listings": 11404,
     "excluded_multipacks": 3503,
     "total_tins": 1764,
     "multi_member_tins": 1031,
@@ -40433,15 +40433,19 @@
             {
               "name": "Dunhill Three Year Matured Virginia 50 gm 2017 *Discontinued*",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/247195/",
-              "price": "$71.00",
-              "last_updated": "2026-11-06T05:00:28.205229+00:00",
+              "url": "https://tinbids.com/auction/262014/",
+              "price": "$39.00",
+              "last_updated": "2026-12-14T17:00:25.684220+00:00",
               "first_seen": "2026-11-05T18:12:43+00:00",
               "year": "2017",
               "price_history": [
                 {
                   "price": "$71.00",
                   "date": "2026-11-05T18:12:43+00:00"
+                },
+                {
+                  "price": "$39.00",
+                  "date": "2026-12-14T17:00:25.684220+00:00"
                 }
               ]
             },
@@ -40623,6 +40627,25 @@
               ]
             },
             {
+              "name": "Dunhill Ye Olde Signe 50 g 2017 *Discontinued*",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/262002/",
+              "price": "$43.00",
+              "last_updated": "2026-12-14T17:00:25.684220+00:00",
+              "first_seen": "2026-11-05T18:10:13+00:00",
+              "year": "2017",
+              "price_history": [
+                {
+                  "price": "$73.00",
+                  "date": "2026-11-05T18:10:13+00:00"
+                },
+                {
+                  "price": "$43.00",
+                  "date": "2026-12-14T17:00:25.684220+00:00"
+                }
+              ]
+            },
+            {
               "name": "50g Of Dunhill's (Discontinued) Ye Olde Signe From January 2017",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/254693/",
@@ -40634,21 +40657,6 @@
                 {
                   "price": "$52.00",
                   "date": "2026-11-22T21:26:31+00:00"
-                }
-              ]
-            },
-            {
-              "name": "Dunhill Ye Olde Signe 50 g 2017 *Discontinued*",
-              "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/247191/",
-              "price": "$73.00",
-              "last_updated": "2026-11-06T05:00:28.205229+00:00",
-              "first_seen": "2026-11-05T18:10:13+00:00",
-              "year": "2017",
-              "price_history": [
-                {
-                  "price": "$73.00",
-                  "date": "2026-11-05T18:10:13+00:00"
                 }
               ]
             },
@@ -109377,15 +109385,19 @@
             {
               "name": "McClelland Christmas Cheer 2015 100g",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/254066/",
-              "price": "$223.00",
-              "last_updated": "2026-11-23T17:00:30.571513+00:00",
+              "url": "https://tinbids.com/auction/263146/",
+              "price": "$179.00",
+              "last_updated": "2026-12-14T17:00:25.684220+00:00",
               "first_seen": "2026-11-23T12:55:39+00:00",
               "year": "2015",
               "price_history": [
                 {
                   "price": "$223.00",
                   "date": "2026-11-23T12:55:39+00:00"
+                },
+                {
+                  "price": "$179.00",
+                  "date": "2026-12-14T17:00:25.684220+00:00"
                 }
               ]
             },
@@ -183219,6 +183231,9 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "McClelland Christmas Cheer 2015 100g": "mcclelland|christmascheer",
+    "Dunhill Ye Olde Signe 50 g 2017 *Discontinued*": "dunhill|yeoldesigne",
+    "Dunhill Three Year Matured Virginia 50 gm 2017 *Discontinued*": "dunhill|threeyearsmaturedvirginia",
     "McClelland Blackwoods Flake 100g (2014)": "mcclelland|blackwoodsflake",
     "Excellent Sealed Orlik Golden Slice 50g. Tin": "orlik|goldensliced",
     "Esoterica Dorchester": "esoterica|dorchester",
@@ -183792,7 +183807,6 @@
     "Limited Edition Ye Thames Mixture by Briarshire": "briarshire|yethamesmixture",
     "Escudo Navy De Luxe": "stg|escudonavydeluxe",
     "Plum Pudding Bourbon Barrel Aged SPCC Original": "sutliff|spcplumpuddingbourbonbarrelaged",
-    "McClelland Christmas Cheer 2015 100g": "mcclelland|christmascheer",
     "Samuel Gawith 2019 Special Edition Squadron Leader w Perique - Sealed": "samuelgawith|squadronleaderwithperique",
     "C&D Carolina Red Flake w Perique from 2020 - 2oz Sealed.  #6,360": "cornelldiehl|carolinaredflakewithperique",
     "Mac Baren - Plumcake Navy Blend - 100g": "macbaren|plumcake",
@@ -184306,8 +184320,6 @@
     "Midnight Orchard": "cornelldiehl|midnightorchard",
     "Cornell & Diehl Red Stag 50g (1997 Vintage) - Aged 29 Yrs Sealed⁠ NR- Tarler Era Leaf": "cornelldiehl|redstag",
     "Sutliff 515 RC-1 Matured Red Va 1 pound 2022 DISCONTINUED": "sutliff|515rc1",
-    "Dunhill Ye Olde Signe 50 g 2017 *Discontinued*": "dunhill|yeoldesigne",
-    "Dunhill Three Year Matured Virginia 50 gm 2017 *Discontinued*": "dunhill|threeyearsmaturedvirginia",
     "HU Dockworker": "hutobacco|dockworker",
     "HU Haymaker": "hutobacco|haymaker",
     "GL PEASE MALTESE FALCON": "glpease|maltesefalcon",
