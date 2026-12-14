@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13T17:07:32.701058+00:00",
+  "generated": "2026-12-14T05:10:20.973016+00:00",
   "stats": {
-    "total_listings": 11337,
-    "excluded_multipacks": 3501,
+    "total_listings": 11393,
+    "excluded_multipacks": 3503,
     "total_tins": 1764,
     "multi_member_tins": 1031,
-    "listings_in_groups": 6978,
+    "listings_in_groups": 6979,
     "cross_source_tins": 703
   },
   "tins": [
@@ -37414,15 +37414,19 @@
             {
               "name": "Dunhill bb 1938",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/252064/",
-              "price": "$46.00",
-              "last_updated": "2026-11-23T05:00:24.189300+00:00",
+              "url": "https://tinbids.com/auction/259949/",
+              "price": "$40.00",
+              "last_updated": "2026-12-14T05:00:31.423014+00:00",
               "first_seen": "2026-11-23T00:04:20+00:00",
               "year": "1938",
               "price_history": [
                 {
                   "price": "$46.00",
                   "date": "2026-11-23T00:04:20+00:00"
+                },
+                {
+                  "price": "$40.00",
+                  "date": "2026-12-14T05:00:31.423014+00:00"
                 }
               ]
             },
@@ -38716,6 +38720,25 @@
               ]
             },
             {
+              "name": "Dunhill Nightcap 2017",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/259939/",
+              "price": "$37.00",
+              "last_updated": "2026-12-14T05:00:31.423014+00:00",
+              "first_seen": "2026-11-23T00:17:43+00:00",
+              "year": "2017",
+              "price_history": [
+                {
+                  "price": "$90.00",
+                  "date": "2026-11-23T00:17:43+00:00"
+                },
+                {
+                  "price": "$37.00",
+                  "date": "2026-12-14T05:00:31.423014+00:00"
+                }
+              ]
+            },
+            {
               "name": "2017 DUNHILL  NIGHT  CAP",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/254743/",
@@ -38727,21 +38750,6 @@
                 {
                   "price": "$52.00",
                   "date": "2026-11-30T00:15:21+00:00"
-                }
-              ]
-            },
-            {
-              "name": "Dunhill Nightcap 2017",
-              "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/252068/",
-              "price": "$90.00",
-              "last_updated": "2026-11-23T05:00:24.189300+00:00",
-              "first_seen": "2026-11-23T00:17:43+00:00",
-              "year": "2017",
-              "price_history": [
-                {
-                  "price": "$90.00",
-                  "date": "2026-11-23T00:17:43+00:00"
                 }
               ]
             },
@@ -45027,26 +45035,11 @@
           "quantity": "",
           "members": [
             {
-              "name": "DORCHESTER  By ESOTERICA",
-              "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/258613/",
-              "price": "$93.01",
-              "last_updated": "2026-12-06T05:00:27.244207+00:00",
-              "first_seen": "2026-12-05T19:27:56+00:00",
-              "year": "",
-              "price_history": [
-                {
-                  "price": "$93.01",
-                  "date": "2026-12-05T19:27:56+00:00"
-                }
-              ]
-            },
-            {
               "name": "Esoterica Dorchester",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/255810/",
-              "price": "$197.01",
-              "last_updated": "2026-12-01T05:00:29.080407+00:00",
+              "url": "https://tinbids.com/auction/261800/",
+              "price": "$485.00",
+              "last_updated": "2026-12-14T05:00:31.423014+00:00",
               "first_seen": "2026-07-31T18:51:54+00:00",
               "year": "",
               "price_history": [
@@ -45069,6 +45062,25 @@
                 {
                   "price": "$197.01",
                   "date": "2026-12-01T05:00:29.080407+00:00"
+                },
+                {
+                  "price": "$485.00",
+                  "date": "2026-12-14T05:00:31.423014+00:00"
+                }
+              ]
+            },
+            {
+              "name": "DORCHESTER  By ESOTERICA",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/258613/",
+              "price": "$93.01",
+              "last_updated": "2026-12-06T05:00:27.244207+00:00",
+              "first_seen": "2026-12-05T19:27:56+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$93.01",
+                  "date": "2026-12-05T19:27:56+00:00"
                 }
               ]
             },
@@ -53973,15 +53985,19 @@
             {
               "name": "G.L. PEASE.  ABINGDON",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/202334/",
-              "price": "$149.00",
-              "last_updated": "2026-07-11T04:00:49.995844+00:00",
+              "url": "https://tinbids.com/auction/261944/",
+              "price": "$129.00",
+              "last_updated": "2026-12-14T05:00:31.423014+00:00",
               "first_seen": "2026-07-11T03:05:54+00:00",
               "year": "",
               "price_history": [
                 {
                   "price": "$149.00",
                   "date": "2026-07-11T03:05:54+00:00"
+                },
+                {
+                  "price": "$129.00",
+                  "date": "2026-12-14T05:00:31.423014+00:00"
                 }
               ]
             },
@@ -64807,15 +64823,19 @@
             {
               "name": "2019 GAWITH HOGGARTH BALKAN MIXTURE",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/251457/",
-              "price": "$25.00",
-              "last_updated": "2026-10-11T04:00:26.157125+00:00",
+              "url": "https://tinbids.com/auction/261566/",
+              "price": "$26.00",
+              "last_updated": "2026-12-14T05:00:31.423014+00:00",
               "first_seen": "2026-10-10T18:17:15+00:00",
               "year": "2019",
               "price_history": [
                 {
                   "price": "$25.00",
                   "date": "2026-10-10T18:17:15+00:00"
+                },
+                {
+                  "price": "$26.00",
+                  "date": "2026-12-14T05:00:31.423014+00:00"
                 }
               ]
             }
@@ -99346,6 +99366,21 @@
           "quantity": "",
           "members": [
             {
+              "name": "Presbyterian",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/259988/",
+              "price": "$32.00",
+              "last_updated": "2026-12-14T05:00:31.423014+00:00",
+              "first_seen": "2026-12-14T00:58:26+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$32.00",
+                  "date": "2026-12-14T00:58:26+00:00"
+                }
+              ]
+            },
+            {
               "name": "Presbyterian Mixture",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/237434/",
@@ -106617,15 +106652,19 @@
             {
               "name": "McClelland Blackwoods Flake 100g (2014)",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/257874/",
-              "price": "$200.00",
-              "last_updated": "2026-12-07T05:00:33.461235+00:00",
+              "url": "https://tinbids.com/auction/262726/",
+              "price": "$400.00",
+              "last_updated": "2026-12-14T05:00:31.423014+00:00",
               "first_seen": "2026-12-06T17:43:42+00:00",
               "year": "2014",
               "price_history": [
                 {
                   "price": "$200.00",
                   "date": "2026-12-06T17:43:42+00:00"
+                },
+                {
+                  "price": "$400.00",
+                  "date": "2026-12-14T05:00:31.423014+00:00"
                 }
               ]
             },
@@ -121849,9 +121888,9 @@
             {
               "name": "McClelland St. James Woods 100g unopened tin",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/242940/",
-              "price": "$214.00",
-              "last_updated": "2026-10-26T16:00:29.325726+00:00",
+              "url": "https://tinbids.com/auction/261579/",
+              "price": "$219.69",
+              "last_updated": "2026-12-14T05:00:31.423014+00:00",
               "first_seen": "2026-10-15T14:46:34+00:00",
               "year": "",
               "price_history": [
@@ -121862,6 +121901,10 @@
                 {
                   "price": "$214.00",
                   "date": "2026-10-26T16:00:29.325726+00:00"
+                },
+                {
+                  "price": "$219.69",
+                  "date": "2026-12-14T05:00:31.423014+00:00"
                 }
               ]
             },
@@ -127758,15 +127801,19 @@
             {
               "name": "Excellent Sealed Orlik Golden Slice 50g. Tin",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/258963/",
-              "price": "$77.00",
-              "last_updated": "2026-12-07T05:00:33.461235+00:00",
+              "url": "https://tinbids.com/auction/262482/",
+              "price": "$100.00",
+              "last_updated": "2026-12-14T05:00:31.423014+00:00",
               "first_seen": "2026-12-06T18:30:28+00:00",
               "year": "",
               "price_history": [
                 {
                   "price": "$77.00",
                   "date": "2026-12-06T18:30:28+00:00"
+                },
+                {
+                  "price": "$100.00",
+                  "date": "2026-12-14T05:00:31.423014+00:00"
                 }
               ]
             },
@@ -139707,7 +139754,7 @@
             {
               "name": "50g Ravenwood Moose Marmalade",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/256971/",
+              "url": "https://tinbids.com/auction/260089/",
               "price": "$45.00",
               "last_updated": "2026-12-04T05:00:27.428934+00:00",
               "first_seen": "2026-12-04T03:48:37+00:00",
@@ -160488,9 +160535,9 @@
             {
               "name": "2007 Escudo Navy De Luxe",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/255466/",
-              "price": "$100.00",
-              "last_updated": "2026-11-30T05:00:31.907686+00:00",
+              "url": "https://tinbids.com/auction/262677/",
+              "price": "$101.00",
+              "last_updated": "2026-12-14T05:00:31.423014+00:00",
               "first_seen": "2026-11-22T23:37:04+00:00",
               "year": "2007",
               "price_history": [
@@ -160501,6 +160548,10 @@
                 {
                   "price": "$100.00",
                   "date": "2026-11-30T05:00:31.907686+00:00"
+                },
+                {
+                  "price": "$101.00",
+                  "date": "2026-12-14T05:00:31.423014+00:00"
                 }
               ]
             },
@@ -183168,6 +183219,16 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "McClelland Blackwoods Flake 100g (2014)": "mcclelland|blackwoodsflake",
+    "Excellent Sealed Orlik Golden Slice 50g. Tin": "orlik|goldensliced",
+    "Esoterica Dorchester": "esoterica|dorchester",
+    "2007 Escudo Navy De Luxe": "stg|escudonavydeluxe",
+    "Dunhill bb 1938": "dunhill|mymixturebb1938",
+    "Dunhill Nightcap 2017": "dunhill|nightcap",
+    "McClelland St. James Woods 100g unopened tin": "mcclelland|stjameswoods",
+    "2019 GAWITH HOGGARTH BALKAN MIXTURE": "gawithhoggarthco|balkanmixture",
+    "G.L. PEASE.  ABINGDON": "glpease|abingdon",
+    "Presbyterian": "macbaren|presbyterianmixture",
     "G.L. Pease Haddo’s Delight 5/15/18": "glpease|haddosdelight",
     "Excellent Sealed Seattle Pipe Club Plum Pudding 4oz. Tin": "sutliff|spcplumpudding",
     "Very Nice Sealed 2018 Dunhill My Mixture 965 50g. Tin": "dunhill|mymixtureno965",
@@ -183347,8 +183408,6 @@
     "2000 McClelland No. 25 Virginia 100 grams Seal Intact": "mcclelland|no25",
     "2018 McCLELLAND BLENDING PERIQUE BULK 2 oz jarred": "mcclelland|blendingperique",
     "McClelland’s Frog Morton 100g - 2018": "mcclelland|frogmorton",
-    "McClelland Blackwoods Flake 100g (2014)": "mcclelland|blackwoodsflake",
-    "Excellent Sealed Orlik Golden Slice 50g. Tin": "orlik|goldensliced",
     "Davidoff Royalty - 50g": "davidoff|royalty",
     "McClelland Beacon 50g (2013)": "mcclelland|beacon",
     "McClelland Club Selection Rich Virginia Ribbon 50g (2012)": "mcclelland|cpccrichvirginiaribbon",
@@ -183528,7 +183587,6 @@
     "Discontinued Sutliff - Red Virginia - Crumble Kake NO RESERVE": "sutliff|crumblekakeredvirginias",
     "McClelland Christmas Cheer 2016 100g": "mcclelland|christmascheer",
     "Germain's - Special Latakia Flake - 50g": "jfgermain|speciallatakiaflake",
-    "Esoterica Dorchester": "esoterica|dorchester",
     "Seattle Pipe Club Plum Pudding": "sutliff|spcplumpudding",
     "Germain's - King Charles Mixture - 50g": "jfgermain|kingcharlesmixture",
     "Frog Morton's Cellar Pipe Tobacco (2017 tin)": "mcclelland|frogmortonscellar",
@@ -183553,7 +183611,6 @@
     "2008 Dunhill The \"Royal Yacht\" Mixture": "dunhill|royalyacht",
     "2008 Dunhill Light Flake": "dunhill|lightflake",
     "2008 Dunhill Early Morning Pipe": "dunhill|earlymorningpipe",
-    "2007 Escudo Navy De Luxe": "stg|escudonavydeluxe",
     "Solani Blend 656 Aged Burley Flake - 50g": "solani|agedburleyflake656",
     "Low Country Cooper 2017": "lowcountry|cooper",
     "Bengal Slices 2017": "sutliff|bengalslices",
@@ -183772,8 +183829,6 @@
     "2020 Mac Baren HH Rustica Hot Pressed Flake 3.5oz Tin (No. 12 of 7100 Limited Release)": "macbaren|hhrustica",
     "8oz C&D Billy Budd 2016 - NR BIN $75": "cornelldiehl|billybudd",
     "2008 Mac Baren HH Acadian Perique": "macbaren|hhacadianperique",
-    "Dunhill bb 1938": "dunhill|mymixturebb1938",
-    "Dunhill Nightcap 2017": "dunhill|nightcap",
     "Two Friends Deacon's Downfall 2oz (2006) - Aged 20 Yrs Sealed⁠ NR": "twofriends|deaconsdownfall",
     "McClelland Dark Star 100gm from 2017": "mcclelland|darkstar",
     "DUNHILL MY MIXTURE 965": "dunhill|mymixtureno965",
@@ -184544,7 +184599,6 @@
     "200g - Peter Heinrichs Dark Strong": "peterheinrichs|darkstrong",
     "2010 SAMUEL GAWITH 1792 FLAKE": "samuelgawith|1792flake",
     "2023 Mac Baren HH Rustica 3.5oz": "macbaren|hhrustica",
-    "McClelland St. James Woods 100g unopened tin": "mcclelland|stjameswoods",
     "MAC BARREN HH BALKAN BLEND": "macbaren|hhbalkanblend",
     "Vintage 2017 Dunhill Dark Flake - 50g": "dunhill|darkflake",
     "12+ years SG ST James Flake (no reserve)": "samuelgawith|stjamesflake",
@@ -184933,7 +184987,6 @@
     "McClelland Anniversary": "mcclelland|anniversary",
     "Frog Morton's Cellar": "mcclelland|frogmortonscellar",
     "Watch City's Kringle's Koncoction 2025 CHRISTMAS BLEND 4oz": "watchcity|kringleskoncoction",
-    "2019 GAWITH HOGGARTH BALKAN MIXTURE": "gawithhoggarthco|balkanmixture",
     "Mac Baren - Stockton 100g": "macbaren|stockton",
     "HU DARK SEA 50g tin from Germany, opened only smoked 2 bowls! Bid or BIN!": "hutobacco|darksea",
     "EDGEWORTH (1940s? - before Larus) READY-RUBBED \"BLUE\" Pipe Tobacco ~7 OZ. Sealed Key-Wind Tin": "edgeworth|readyrubbed",
@@ -187356,7 +187409,6 @@
     "Hearth and Home H&H Anniversary Kake 2017 - 157.0 g": "hearthhome|anniversarycake",
     "Vintage 1992 - Wessex Premier Rich Aroma - 50g": "wessex|premierricharoma",
     "Vintage 1997 - Iwan Ries Gourmet English - 50g": "iwanries|gourmetenglish",
-    "G.L. PEASE.  ABINGDON": "glpease|abingdon",
     "Germain Royal Jersey: Perique Mixture 2009 NR": "jfgermain|royaljerseyperiquemixture",
     "Dunhill Standard Mixture Medium 2009 NR": "dunhill|standardmixturemedium",
     "Dunhill Standard Mixture Mild 1997 NR": "dunhill|standardmixturemild",
@@ -188062,7 +188114,6 @@
     "3oz LGF": "reiner|longgoldenflake",
     "1lb mb Virginia flake": "macbaren|virginiaflake",
     "Janneman flake": "hutobacco|jannemanflake",
-    "Presbyterian": "macbaren|presbyterianmixture",
     "Prince Albert": "princealbert|originalblend",
     "Crumble Cake": "sutliff|crumblekake",
     "Balkan Sasieni": "stg|balkansasieni",
