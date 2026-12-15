@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-14T17:08:00.092896+00:00",
+  "generated": "2026-12-15T05:08:55.567282+00:00",
   "stats": {
-    "total_listings": 11404,
+    "total_listings": 11427,
     "excluded_multipacks": 3503,
     "total_tins": 1764,
     "multi_member_tins": 1031,
@@ -24873,7 +24873,7 @@
             {
               "name": "1 Tin C&D Sun Bear Bourbon Cask - (BIN-$40)",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/258588/",
+              "url": "https://tinbids.com/auction/263808/",
               "price": "$35.00",
               "last_updated": "2026-12-02T05:00:25.747225+00:00",
               "first_seen": "2026-12-01T18:26:05+00:00",
@@ -46032,6 +46032,25 @@
           "quantity": "50g",
           "members": [
             {
+              "name": "Esoterica Margate - 50g",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/262098/",
+              "price": "$95.00",
+              "last_updated": "2026-12-15T05:00:36.059839+00:00",
+              "first_seen": "2026-10-12T19:54:24+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$89.00",
+                  "date": "2026-10-12T19:54:24+00:00"
+                },
+                {
+                  "price": "$95.00",
+                  "date": "2026-12-15T05:00:36.059839+00:00"
+                }
+              ]
+            },
+            {
               "name": "Esoterica - Margate - 50g",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/243152/",
@@ -46055,21 +46074,6 @@
                 {
                   "price": "$94.00",
                   "date": "2026-10-27T04:00:25.336298+00:00"
-                }
-              ]
-            },
-            {
-              "name": "Esoterica Margate - 50g",
-              "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/242844/",
-              "price": "$89.00",
-              "last_updated": "2026-10-13T04:00:26.780162+00:00",
-              "first_seen": "2026-10-12T19:54:24+00:00",
-              "year": "",
-              "price_history": [
-                {
-                  "price": "$89.00",
-                  "date": "2026-10-12T19:54:24+00:00"
                 }
               ]
             },
@@ -183231,6 +183235,7 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Esoterica Margate - 50g": "esoterica|margate",
     "McClelland Christmas Cheer 2015 100g": "mcclelland|christmascheer",
     "Dunhill Ye Olde Signe 50 g 2017 *Discontinued*": "dunhill|yeoldesigne",
     "Dunhill Three Year Matured Virginia 50 gm 2017 *Discontinued*": "dunhill|threeyearsmaturedvirginia",
@@ -184928,7 +184933,6 @@
     "Ravenwood AUTUMN APOTHECARY 50g": "ravenwood|autumnapothecary",
     "Ravenwood Scary Terry's Surprise 50g": "ravenwood|scaryterryssurprise",
     "'23 Samuel Gawith 1792 Flake": "samuelgawith|1792flake",
-    "Esoterica Margate - 50g": "esoterica|margate",
     "Ravenwood Wytchthorn 50g": "ravenwood|witchthorn",
     "Sealed 2011 Samuel Gawith Full Virginia Flake 50g. Tin": "samuelgawith|fullvirginiaflake",
     "Orlik Golden Sliced - Flake- Sealed 2010 - Olde style tin": "orlik|goldensliced",
