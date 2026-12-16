@@ -1,6 +1,80 @@
 {
   "products": [
     {
+      "name": "5x Dunhill Durbar 2017",
+      "price": "$259.00",
+      "url": "https://tinbids.com/auction/262973/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-11-21T16:27:40+00:00",
+      "last_updated": "2026-12-16T17:00:40.810206+00:00",
+      "price_history": [
+        {
+          "price": "$300.00",
+          "date": "2026-11-21T16:27:40+00:00"
+        },
+        {
+          "price": "$259.00",
+          "date": "2026-12-16T17:00:40.810206+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Esoterica Tobacciana Dunbar",
+      "price": "$500.00",
+      "url": "https://tinbids.com/auction/262954/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-16T04:46:39+00:00",
+      "last_updated": "2026-12-16T17:00:40.810206+00:00",
+      "price_history": [
+        {
+          "price": "$500.00",
+          "date": "2026-12-16T04:46:39+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Esoterica Tobacciana Tilbury 2oz tin",
+      "price": "$200.00",
+      "url": "https://tinbids.com/auction/262968/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-16T06:23:48+00:00",
+      "last_updated": "2026-12-16T17:00:40.810206+00:00",
+      "price_history": [
+        {
+          "price": "$200.00",
+          "date": "2026-12-16T06:23:48+00:00"
+        }
+      ]
+    },
+    {
+      "name": "HU Blender's Pride Green Gold – 100g   (100% Virginia)",
+      "price": "$85.00",
+      "url": "https://tinbids.com/auction/263119/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-16T15:13:44+00:00",
+      "last_updated": "2026-12-16T17:00:40.810206+00:00",
+      "price_history": [
+        {
+          "price": "$85.00",
+          "date": "2026-12-16T15:13:44+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1970s Dunhill Royal Yacht | 100g Full Tin| Virginia Richness Under Full Sail from Across the Pond",
+      "price": "$505.00",
+      "url": "https://tinbids.com/auction/263137/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-16T16:24:16+00:00",
+      "last_updated": "2026-12-16T17:00:40.810206+00:00",
+      "price_history": [
+        {
+          "price": "$505.00",
+          "date": "2026-12-16T16:24:16+00:00"
+        }
+      ]
+    },
+    {
       "name": "2007 Escudo Navy De Luxe",
       "price": "$93.00",
       "url": "https://tinbids.com/auction/262732/",
@@ -17862,20 +17936,6 @@
         {
           "price": "$59.00",
           "date": "2026-11-21T16:23:38+00:00"
-        }
-      ]
-    },
-    {
-      "name": "5x Dunhill Durbar 2017",
-      "price": "$300.00",
-      "url": "https://tinbids.com/auction/252544/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-11-21T16:27:40+00:00",
-      "last_updated": "2026-11-21T17:00:30.568748+00:00",
-      "price_history": [
-        {
-          "price": "$300.00",
-          "date": "2026-11-21T16:27:40+00:00"
         }
       ]
     },
@@ -101364,8 +101424,82 @@
       ]
     }
   ],
-  "last_scraped": "2026-12-16T05:00:33.891477+00:00",
+  "last_scraped": "2026-12-16T17:00:40.810206+00:00",
   "latest_scrape": [
+    {
+      "name": "5x Dunhill Durbar 2017",
+      "price": "$259.00",
+      "url": "https://tinbids.com/auction/262973/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-11-21T16:27:40+00:00",
+      "last_updated": "2026-12-16T17:00:40.810206+00:00",
+      "price_history": [
+        {
+          "price": "$300.00",
+          "date": "2026-11-21T16:27:40+00:00"
+        },
+        {
+          "price": "$259.00",
+          "date": "2026-12-16T17:00:40.810206+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Esoterica Tobacciana Dunbar",
+      "price": "$500.00",
+      "url": "https://tinbids.com/auction/262954/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-16T04:46:39+00:00",
+      "last_updated": "2026-12-16T17:00:40.810206+00:00",
+      "price_history": [
+        {
+          "price": "$500.00",
+          "date": "2026-12-16T04:46:39+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Esoterica Tobacciana Tilbury 2oz tin",
+      "price": "$200.00",
+      "url": "https://tinbids.com/auction/262968/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-16T06:23:48+00:00",
+      "last_updated": "2026-12-16T17:00:40.810206+00:00",
+      "price_history": [
+        {
+          "price": "$200.00",
+          "date": "2026-12-16T06:23:48+00:00"
+        }
+      ]
+    },
+    {
+      "name": "HU Blender's Pride Green Gold – 100g   (100% Virginia)",
+      "price": "$85.00",
+      "url": "https://tinbids.com/auction/263119/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-16T15:13:44+00:00",
+      "last_updated": "2026-12-16T17:00:40.810206+00:00",
+      "price_history": [
+        {
+          "price": "$85.00",
+          "date": "2026-12-16T15:13:44+00:00"
+        }
+      ]
+    },
+    {
+      "name": "1970s Dunhill Royal Yacht | 100g Full Tin| Virginia Richness Under Full Sail from Across the Pond",
+      "price": "$505.00",
+      "url": "https://tinbids.com/auction/263137/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-16T16:24:16+00:00",
+      "last_updated": "2026-12-16T17:00:40.810206+00:00",
+      "price_history": [
+        {
+          "price": "$505.00",
+          "date": "2026-12-16T16:24:16+00:00"
+        }
+      ]
+    },
     {
       "name": "2007 Escudo Navy De Luxe",
       "price": "$93.00",
@@ -119228,20 +119362,6 @@
         {
           "price": "$59.00",
           "date": "2026-11-21T16:23:38+00:00"
-        }
-      ]
-    },
-    {
-      "name": "5x Dunhill Durbar 2017",
-      "price": "$300.00",
-      "url": "https://tinbids.com/auction/252544/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-11-21T16:27:40+00:00",
-      "last_updated": "2026-11-21T17:00:30.568748+00:00",
-      "price_history": [
-        {
-          "price": "$300.00",
-          "date": "2026-11-21T16:27:40+00:00"
         }
       ]
     },
@@ -202797,11 +202917,6 @@
       "date_end": "2026-12-18 15:52:26"
     },
     {
-      "url": "https://tinbids.com/auction/262954/",
-      "name": "Esoterica Tobacciana Dunbar",
-      "date_end": "2026-12-16 04:46:39"
-    },
-    {
       "url": "https://tinbids.com/auction/262550/",
       "name": "4 Years Aged | Discontinued Forever | Sutliff 507c Virginia Slices 2oz. Custom Jar 3-pack",
       "date_end": "2026-12-18 20:49:19"
@@ -203025,106 +203140,6 @@
       "url": "https://tinbids.com/auction/262947/",
       "name": "1x Cafe Noisette Georgetown",
       "date_end": "2026-12-19 03:18:40"
-    },
-    {
-      "url": "https://tinbids.com/auction/262956/",
-      "name": "Watch City Crumble Bee 1lb",
-      "date_end": "2026-12-16 05:26:18"
-    },
-    {
-      "url": "https://tinbids.com/auction/262960/",
-      "name": "Balkan Sobranie 50 gram tin",
-      "date_end": "2026-12-16 06:14:32"
-    },
-    {
-      "url": "https://tinbids.com/auction/262962/",
-      "name": "Esoterica Tobacciana Pembroke 2oz tin",
-      "date_end": "2026-12-16 06:18:24"
-    },
-    {
-      "url": "https://tinbids.com/auction/262964/",
-      "name": "Germain’s Royal Jersey Original Latakia Mixture 2oz tin",
-      "date_end": "2026-12-16 06:21:00"
-    },
-    {
-      "url": "https://tinbids.com/auction/262966/",
-      "name": "Esoterica Tobacciana Pembroke 2oz tin",
-      "date_end": "2026-12-16 06:22:41"
-    },
-    {
-      "url": "https://tinbids.com/auction/262968/",
-      "name": "Esoterica Tobacciana Tilbury 2oz tin",
-      "date_end": "2026-12-16 06:23:48"
-    },
-    {
-      "url": "https://tinbids.com/auction/262970/",
-      "name": "Esoterica Tobacciana Margate 2oz tin",
-      "date_end": "2026-12-16 06:25:31"
-    },
-    {
-      "url": "https://tinbids.com/auction/262972/",
-      "name": "5x Dunhill London Mixture 2017",
-      "date_end": "2026-12-16 06:41:39"
-    },
-    {
-      "url": "https://tinbids.com/auction/262973/",
-      "name": "5x Dunhill Durbar 2017",
-      "date_end": "2026-12-16 06:42:24"
-    },
-    {
-      "url": "https://tinbids.com/auction/262974/",
-      "name": "Dunhill mixture BB1938 2016",
-      "date_end": "2026-12-16 06:44:30"
-    },
-    {
-      "url": "https://tinbids.com/auction/263000/",
-      "name": "Lot of 2 - Samuel Gawith Best Brown Flake (2x50g)",
-      "date_end": "2026-12-16 13:36:35"
-    },
-    {
-      "url": "https://tinbids.com/auction/263016/",
-      "name": "Wessex Gold Brick Virginia Plug - 100g",
-      "date_end": "2026-12-16 13:47:18"
-    },
-    {
-      "url": "https://tinbids.com/auction/263022/",
-      "name": "Lot of 2 - Wessex Gold Bricks Virginia Plug (2x100g)",
-      "date_end": "2026-12-16 13:48:34"
-    },
-    {
-      "url": "https://tinbids.com/auction/263119/",
-      "name": "HU Blender's Pride Green Gold – 100g   (100% Virginia)",
-      "date_end": "2026-12-16 15:13:44"
-    },
-    {
-      "url": "https://tinbids.com/auction/263123/",
-      "name": "New Winter Limited Release 2026 Collectors Briar Fox Cornell & Diehl 2oz Tobacco",
-      "date_end": "2026-12-16 16:16:51"
-    },
-    {
-      "url": "https://tinbids.com/auction/263124/",
-      "name": "New Winter Limited Release 2026 Collectors Briar Fox Cornell & Diehl 2oz Tobacco",
-      "date_end": "2026-12-16 16:17:08"
-    },
-    {
-      "url": "https://tinbids.com/auction/263125/",
-      "name": "1 2oz Tin of 2026 Low Country Carolina Christmas Tobacco",
-      "date_end": "2026-12-16 16:17:28"
-    },
-    {
-      "url": "https://tinbids.com/auction/263126/",
-      "name": "1 2oz Tin of 2026 Low Country Carolina Christmas Tobacco",
-      "date_end": "2026-12-16 16:17:40"
-    },
-    {
-      "url": "https://tinbids.com/auction/263127/",
-      "name": "New Unopened 2026 Tin of Warped Scarecrow Pipe Tobacco 2oz",
-      "date_end": "2026-12-16 16:17:54"
-    },
-    {
-      "url": "https://tinbids.com/auction/263137/",
-      "name": "1970s Dunhill Royal Yacht | 100g Full Tin| Virginia Richness Under Full Sail from Across the Pond",
-      "date_end": "2026-12-16 16:24:16"
     },
     {
       "url": "https://tinbids.com/auction/263130/",
@@ -204000,11 +204015,6 @@
       "url": "https://tinbids.com/auction/263653/",
       "name": "50ish year old ERINMORE FLAKE Murray’s era!",
       "date_end": "2026-12-21 04:12:34"
-    },
-    {
-      "url": "https://tinbids.com/auction/263674/",
-      "name": "CPCC 30th Anniversary: 1996",
-      "date_end": "2026-12-16 12:48:14"
     },
     {
       "url": "https://tinbids.com/auction/263668/",
@@ -207500,6 +207510,101 @@
       "url": "https://tinbids.com/auction/265247/",
       "name": "Lot of 2 - Ravenwood Wytchthorn",
       "date_end": "2026-12-26 02:04:33"
+    },
+    {
+      "url": "https://tinbids.com/auction/265276/",
+      "name": "Fresh 2026 Straus Sleepy Hollow Aromatic Tobacco 2oz",
+      "date_end": "2026-12-17 09:27:48"
+    },
+    {
+      "url": "https://tinbids.com/auction/265277/",
+      "name": "RAVENWOOD - Daybreak Danish 50g pouch",
+      "date_end": "2026-12-17 09:28:20"
+    },
+    {
+      "url": "https://tinbids.com/auction/265286/",
+      "name": "(2) - 100g Tins of Orlik Golden Sliced - Aged Since November 2023",
+      "date_end": "2026-12-17 11:26:45"
+    },
+    {
+      "url": "https://tinbids.com/auction/265294/",
+      "name": "Samuel Gawith Best Brown Virginia Flake AND St. james VaPer Flake 2-Pack",
+      "date_end": "2026-12-17 15:38:57"
+    },
+    {
+      "url": "https://tinbids.com/auction/265298/",
+      "name": "RAVENWOOD - Frog Mortons Chalet\" 50g sealed tin",
+      "date_end": "2026-12-17 16:15:04"
+    },
+    {
+      "url": "https://tinbids.com/auction/265300/",
+      "name": "RAVENWOOD - Mosaic - 50g",
+      "date_end": "2026-12-17 16:23:05"
+    },
+    {
+      "url": "https://tinbids.com/auction/265288/",
+      "name": "Cornell and diehl FIRES ON THE LEVEE SMALL BATCH",
+      "date_end": "2026-12-19 15:29:46"
+    },
+    {
+      "url": "https://tinbids.com/auction/265290/",
+      "name": "Cornell and diehl FIRES ON THE LEVEE. Small batch",
+      "date_end": "2026-12-19 15:31:34"
+    },
+    {
+      "url": "https://tinbids.com/auction/265292/",
+      "name": "Cornell and diehl FIRES ON THE LEVEE small batch x2",
+      "date_end": "2026-12-19 15:33:07"
+    },
+    {
+      "url": "https://tinbids.com/auction/265296/",
+      "name": "4 Tins of WELL AGED Capstan Gold.",
+      "date_end": "2026-12-19 15:44:21"
+    },
+    {
+      "url": "https://tinbids.com/auction/265279/",
+      "name": "Lot of 2 - 50g Tins of Fribourg & Treyer Evans Blend Tobacco",
+      "date_end": "2026-12-21 10:33:09"
+    },
+    {
+      "url": "https://tinbids.com/auction/265280/",
+      "name": "Lot of 2 - 50g of Davidoff English Mixture - Aged for 19 Years and Counting - Sealed and Unopened",
+      "date_end": "2026-12-21 10:33:32"
+    },
+    {
+      "url": "https://tinbids.com/auction/265281/",
+      "name": "2 oz of Cornell & Diehl Carolina Red Flake Small Batch",
+      "date_end": "2026-12-21 10:33:49"
+    },
+    {
+      "url": "https://tinbids.com/auction/265282/",
+      "name": "Lot of 2 - 50g Tins of Chacom No. 4",
+      "date_end": "2026-12-21 10:34:11"
+    },
+    {
+      "url": "https://tinbids.com/auction/265284/",
+      "name": "100g Solani Silver Flake / Blend 660 - Rare Find",
+      "date_end": "2026-12-21 10:34:44"
+    },
+    {
+      "url": "https://tinbids.com/auction/265275/",
+      "name": "Cornell & Diehl 2022 Small Batch Eight State Burley",
+      "date_end": "2026-12-23 08:12:07"
+    },
+    {
+      "url": "https://tinbids.com/auction/265278/",
+      "name": "Lot of 2 - 50g Tins of Chacom No. 6",
+      "date_end": "2026-12-23 10:32:52"
+    },
+    {
+      "url": "https://tinbids.com/auction/265283/",
+      "name": "2oz Tin of Fathers, Friends, & Fire Batch 002",
+      "date_end": "2026-12-23 10:34:27"
+    },
+    {
+      "url": "https://tinbids.com/auction/265285/",
+      "name": "50g Tin of Solani Aged Burley Flake / Blend 656 - Rare Find",
+      "date_end": "2026-12-23 10:34:57"
     }
   ],
   "scrape_history": [
@@ -209973,6 +210078,13 @@
       "added": 26,
       "price_changed": 1,
       "total": 6856
+    },
+    {
+      "date": "2026-12-16T17:00:40.810206+00:00",
+      "found": 5,
+      "added": 4,
+      "price_changed": 1,
+      "total": 6860
     }
   ]
 }
