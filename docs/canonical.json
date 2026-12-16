@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-15T17:10:59.641658+00:00",
+  "generated": "2026-12-16T05:09:08.565585+00:00",
   "stats": {
-    "total_listings": 11437,
-    "excluded_multipacks": 3503,
+    "total_listings": 11463,
+    "excluded_multipacks": 3506,
     "total_tins": 1764,
     "multi_member_tins": 1031,
     "listings_in_groups": 6979,
@@ -160551,9 +160551,9 @@
             {
               "name": "2007 Escudo Navy De Luxe",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/262677/",
-              "price": "$101.00",
-              "last_updated": "2026-12-14T05:00:31.423014+00:00",
+              "url": "https://tinbids.com/auction/262732/",
+              "price": "$93.00",
+              "last_updated": "2026-12-16T05:00:33.891477+00:00",
               "first_seen": "2026-11-22T23:37:04+00:00",
               "year": "2007",
               "price_history": [
@@ -160568,6 +160568,10 @@
                 {
                   "price": "$101.00",
                   "date": "2026-12-14T05:00:31.423014+00:00"
+                },
+                {
+                  "price": "$93.00",
+                  "date": "2026-12-16T05:00:33.891477+00:00"
                 }
               ]
             },
@@ -160876,7 +160880,7 @@
             {
               "name": "Fresh 2026 Straus Sleepy Hollow Aromatic Tobacco 2oz",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/262860/",
+              "url": "https://tinbids.com/auction/264663/",
               "price": "$34.00",
               "last_updated": "2026-12-10T05:00:39.972318+00:00",
               "first_seen": "2026-12-04T14:04:28+00:00",
@@ -183235,6 +183239,7 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "2007 Escudo Navy De Luxe": "stg|escudonavydeluxe",
     "Esoterica Margate - 50g": "esoterica|margate",
     "McClelland Christmas Cheer 2015 100g": "mcclelland|christmascheer",
     "Dunhill Ye Olde Signe 50 g 2017 *Discontinued*": "dunhill|yeoldesigne",
@@ -183242,7 +183247,6 @@
     "McClelland Blackwoods Flake 100g (2014)": "mcclelland|blackwoodsflake",
     "Excellent Sealed Orlik Golden Slice 50g. Tin": "orlik|goldensliced",
     "Esoterica Dorchester": "esoterica|dorchester",
-    "2007 Escudo Navy De Luxe": "stg|escudonavydeluxe",
     "Dunhill bb 1938": "dunhill|mymixturebb1938",
     "Dunhill Nightcap 2017": "dunhill|nightcap",
     "McClelland St. James Woods 100g unopened tin": "mcclelland|stjameswoods",
