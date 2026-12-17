@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-16T17:08:14.304605+00:00",
+  "generated": "2026-12-17T05:08:45.563837+00:00",
   "stats": {
-    "total_listings": 11467,
-    "excluded_multipacks": 3506,
+    "total_listings": 11494,
+    "excluded_multipacks": 3508,
     "total_tins": 1764,
     "multi_member_tins": 1031,
     "listings_in_groups": 6979,
@@ -77391,9 +77391,9 @@
             {
               "name": "Balkan Sobranie",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/239968/",
-              "price": "$87.00",
-              "last_updated": "2026-10-16T04:00:25.007087+00:00",
+              "url": "https://tinbids.com/auction/263267/",
+              "price": "$150.00",
+              "last_updated": "2026-12-17T05:00:24.873154+00:00",
               "first_seen": "2026-07-11T17:10:14+00:00",
               "year": "",
               "price_history": [
@@ -77404,6 +77404,10 @@
                 {
                   "price": "$87.00",
                   "date": "2026-10-16T04:00:25.007087+00:00"
+                },
+                {
+                  "price": "$150.00",
+                  "date": "2026-12-17T05:00:24.873154+00:00"
                 }
               ]
             },
@@ -171800,9 +171804,9 @@
             {
               "name": "Plum Pudding Special Reserve FLAKE - SPC - Sealed 2021 - 2oz - Out Of Production",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/259111/",
-              "price": "$50.00",
-              "last_updated": "2026-12-09T05:00:46.668482+00:00",
+              "url": "https://tinbids.com/auction/263156/",
+              "price": "$52.00",
+              "last_updated": "2026-12-17T05:00:24.873154+00:00",
               "first_seen": "2026-10-26T21:55:24+00:00",
               "year": "2021",
               "price_history": [
@@ -171821,6 +171825,10 @@
                 {
                   "price": "$50.00",
                   "date": "2026-12-09T05:00:46.668482+00:00"
+                },
+                {
+                  "price": "$52.00",
+                  "date": "2026-12-17T05:00:24.873154+00:00"
                 }
               ]
             },
@@ -183239,6 +183247,8 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Plum Pudding Special Reserve FLAKE - SPC - Sealed 2021 - 2oz - Out Of Production": "sutliff|spcplumpuddingspecialreserveflake",
+    "Balkan Sobranie": "jfgermain|balkansobranie",
     "2007 Escudo Navy De Luxe": "stg|escudonavydeluxe",
     "Esoterica Margate - 50g": "esoterica|margate",
     "McClelland Christmas Cheer 2015 100g": "mcclelland|christmascheer",
@@ -183373,7 +183383,6 @@
     "Esoterica Pembroke 2025 2oz Tin": "esoterica|pembroke",
     "Sutliff Match Evening - 1 Bag NR BIN $90": "sutliff|matchevening",
     "2017 Captain Earle's Mystic Blend - 1 Tin NR BIN $35": "captainearles|mysticblend",
-    "Plum Pudding Special Reserve FLAKE - SPC - Sealed 2021 - 2oz - Out Of Production": "sutliff|spcplumpuddingspecialreserveflake",
     "2006 J.F. Germain (Jersey) Royal Jersey Perique Mixture, 50g, factory sealed": "jfgermain|royaljerseyperiquemixture",
     "Chacom #4 - 50g": "chacom|no4",
     "Ravenwood - Green Mill CPCC 30th Anniversary - Rare Find": "ravenwood|greenmill",
@@ -184872,7 +184881,6 @@
     "Ravenwood Bison Burley 50g": "ravenwood|bisonburley",
     "Ravenwood Cross of Coronado 50g": "ravenwood|crossofcoronado",
     "C&D Folklore 2025 16oz (Only 2000 released)": "cornelldiehl|folklore",
-    "Balkan Sobranie": "jfgermain|balkansobranie",
     "Cornell & Diehl Palmetto Baklan Small Batch - 8oz": "cornelldiehl|palmettobalkan",
     "Hearth & Home Cerberus (Out of Production)": "hearthhome|cerberus",
     "Ravenwood Frog Morton’s Chalet 50g": "ravenwood|frogmortonschalet",
