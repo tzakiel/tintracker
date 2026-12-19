@@ -438,3 +438,12 @@ User-approved new brands: **Super Value** (Black and Gold), **A. Broches & Co.**
 - Bare "War Horse" → Sutliff / War Horse Bar.
 - Cigarette packs/tins, snuff tins, soft packs and cardboard boxes → is_tin: false.
 - Retired after two deferrals: C&D "Heritage Series Balkan".
+
+## Session Learnings (2026-12-19, Tinbids/Speak-Easy round, batch 1)
+
+- User-approved new brands: **4 Aces** (Turkish), **Blue Boar** and **Bull Durham** (vintage; brand = blend name), **Sail** (Natural, made by Orlik).
+- User-approved new blends: Gawith, Hoggarth & Co. **Rodeo**; Cornell & Diehl **Tom Eltang Mixture** (2014, C&D-made, like Tom Eltang Virginia) and **House Reserve** ("Lot N" in the title is a batch number, not a multi-pack); Dan Tobacco **Tumblin' Dice** and **Former's Private Flake**; Lane Limited **Mountbatten** (vintage); Peterson **Flake** (separate from Irish Flake); 4noggins **Prairie Wind**; Cobblestone **Camping**; Low Country **Carolina Christmas** and **Edisto**; Ogden's **St. Julien**; Watch City **Simply DFK**; Drucquer & Sons **XX Virginia Smoking Mixture**.
+- "FotL" → Cornell & Diehl Fires on the Levee. "GH Whisky Twist" → Sweet Whiskey Twist. "Dunhill Virginia Flake" → Dunhill Flake. "C&D The Haunting" → Warped / The Haunting. "McClelland Old Dog" → Ashton / Old Dog. "MacBaren Plumcake Navy Cut" → Plum Cake Navy Blend.
+- A leading bare quantity ("2 Cornell & Diehl …", "3 Hearth & Home …", "(2) …") is a multi-pack → is_tin: false. "2 Years+ Aged" is not a quantity.
+- Retired after two deferrals: Miners And Puddlers, unbranded Louisiana Red, NASPC 2020 Tempesta Di Merda, Vincent Manil Thick Cut, 2020 Crumble Kake Barrel Aged Series, Yeti Flake, 6-year aged Red Virginia, bare "Ashton", BraeBurn Mixture, Jon's Pipe Shop bulk, NASPC Dragon's Breath 2025, C&D Small Batch CPCC 1996, Cumberland Sweet Twist, Edwards Supreme English.
+- Deferred (strike 1): GW Balkan, Golf by KBV Spike Hyzer, 2013 Capstan Navy Cut Ready Rubbed, 2016 Troost pouch, Bonfiglioli Route 66, Mel Feldman's The Smoker Ltd. tin, "Esoteric", "Esoterica Pipe Tobacco".
