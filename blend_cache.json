@@ -60703,10 +60703,10 @@
     "confidence": 0.85
   },
   "50g Danish Mixture, A Delightful Aromatic from P&S 2013": {
-    "brand": "Davidoff",
+    "brand": "Petersen & Sorensen",
     "blend": "Danish Mixture",
     "is_tin": true,
-    "confidence": 0.6
+    "confidence": 0.8
   },
   "50g Of (Discontinued) H & H Larry's Morning Blend From 2016": {
     "brand": "Hearth & Home",
@@ -61873,10 +61873,10 @@
     "confidence": 0.85
   },
   "Excellent Sealed 2021 Gawith Hoggarth Brown Sugar Flake 50g. Tin": {
-    "brand": "",
-    "blend": "",
+    "brand": "Samuel Gawith",
+    "blend": "Brown Sugar Flake",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.75
   },
   "Excellent Sealed 2022 C&D Low Country Atalaya 2oz. Tin": {
     "brand": "Low Country",
@@ -61927,16 +61927,16 @@
     "confidence": 0.9
   },
   "Excellent Sealed The Smoker Olde Virginia 1.5oz. Tin": {
-    "brand": "",
-    "blend": "",
+    "brand": "The Smoker",
+    "blend": "Olde Virginia",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.75
   },
   "FDB Cigar 221B Baker Street (1980s). no reserve": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.5
   },
   "FROG ON THE TOWN": {
     "brand": "McClelland",
@@ -61959,8 +61959,8 @@
   "Farmer Tabak Va/Bur/Ky 160g": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.5
   },
   "Fire Dance Flake \"No Reserve*": {
     "brand": "Samuel Gawith",
@@ -62119,10 +62119,10 @@
     "confidence": 0.85
   },
   "Gawith & Hoggarth Whiskey Twist Sealed 2017  3.0 ounce or 90 grams": {
-    "brand": "",
-    "blend": "",
+    "brand": "Gawith, Hoggarth & Co.",
+    "blend": "Sweet Whiskey Twist",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.7
   },
   "Gawith Firedance Plug Sealed Box 8oz": {
     "brand": "Samuel Gawith",
@@ -62143,10 +62143,10 @@
     "confidence": 0.85
   },
   "Gawith Hoggarth-Kendal Dark Vintage Cut": {
-    "brand": "",
-    "blend": "",
+    "brand": "Gawith, Hoggarth & Co.",
+    "blend": "Kendal Dark Vintage Cut",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.85
   },
   "Germain's King Charles 50g Sealed Tin": {
     "brand": "J.F. Germain",
@@ -62155,16 +62155,16 @@
     "confidence": 0.85
   },
   "Germain's Perique Mixture": {
-    "brand": "",
-    "blend": "",
+    "brand": "J.F. Germain",
+    "blend": "Royal Jersey Perique Mixture",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.7
   },
   "Germaine  Royal Jersey OLM": {
-    "brand": "",
-    "blend": "",
+    "brand": "J.F. Germain",
+    "blend": "Royal Jersey Original Latakia Mixture",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.85
   },
   "Germaine Royal Jersey Cavendish": {
     "brand": "J.F. Germain",
@@ -62187,8 +62187,8 @@
   "Germains Full Latakia": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.5
   },
   "Germain’s Esoterica Tobacco": {
     "brand": "",
@@ -62209,10 +62209,10 @@
     "confidence": 0.9
   },
   "Gladora Pesse Canoe - Latakia Flake - 40": {
-    "brand": "",
-    "blend": "",
+    "brand": "Gladora",
+    "blend": "Pesse Canoe Latakia Flake",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.75
   },
   "Golden Age, discontinued from Sutliff tobacco co, 1.5 oz sealed tin": {
     "brand": "Sutliff",
@@ -62389,10 +62389,10 @@
     "confidence": 0.9
   },
   "Hampton House- Fire Pit (Old Dark Fired Match) 3oz": {
-    "brand": "",
-    "blend": "",
+    "brand": "Hampton House",
+    "blend": "Fire Pit",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.75
   },
   "Hayward by HOUSE OF EDGEWORTH / LARUS (1970S?) PIPE MIXTURE - 12 OZ. Unopened Tin": {
     "brand": "Larus & Bro. Co.",
@@ -62593,10 +62593,10 @@
     "confidence": 0.85
   },
   "KBV Burlier Morning Pipe 4oz. 2025": {
-    "brand": "",
-    "blend": "",
+    "brand": "Ken Byron Ventures",
+    "blend": "Burley Morning Pipe",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.8
   },
   "KEN BYRON VENTURES 2025 B. FROG'S GREAT ESCAPE": {
     "brand": "Ken Byron Ventures",
@@ -62643,8 +62643,8 @@
   "Kendal Dark Cut circa 2015": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.5
   },
   "Kendal Rum Flake 50g Tin SEALED – 2015 – RARE": {
     "brand": "Gawith, Hoggarth & Co.",
@@ -62775,8 +62775,8 @@
   "Lane Ltd - Foundry Victorian Luxury - Pipe Tobacco": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.5
   },
   "Lane Ltd Medal of Valor": {
     "brand": "Lane Limited",
@@ -62811,8 +62811,8 @@
   "Mac Baren HH 1 pound Flake Tobacco": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.5
   },
   "Mac Baren Original Choice  September 2023 NO LONGER PRODUCED": {
     "brand": "Mac Baren",
@@ -62851,10 +62851,10 @@
     "confidence": 0.85
   },
   "MadHatter's Tobaccos and Miscellany  Krampus 2oz 2025": {
-    "brand": "",
-    "blend": "",
+    "brand": "MadHatter's",
+    "blend": "Krampus",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.7
   },
   "Made in the U.K. Dunhill . . .": {
     "brand": "",
@@ -62863,10 +62863,10 @@
     "confidence": 0.9
   },
   "Match BSOSM": {
-    "brand": "",
-    "blend": "",
+    "brand": "Sutliff",
+    "blend": "Match Balkan Sobranie",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.8
   },
   "McCLELLAND MIXTURE NO. 12 (1989) Pipe Tobacco - 4 OZ. BULGING Sealed Tin": {
     "brand": "McClelland",
@@ -63145,10 +63145,10 @@
     "confidence": 0.85
   },
   "McClelland LATAKIA Blender Tobacco 50g Sealed Tin": {
-    "brand": "",
-    "blend": "",
+    "brand": "McClelland",
+    "blend": "Latakia",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.75
   },
   "McClelland Mixture No. 8 100g tin from 2017 Sealed **BUY IT NOW": {
     "brand": "McClelland",
@@ -63157,10 +63157,10 @@
     "confidence": 0.85
   },
   "McClelland No. 22": {
-    "brand": "",
-    "blend": "",
+    "brand": "McClelland",
+    "blend": "No. 22 Matured Virginia",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.85
   },
   "McClelland Pebblecut 2017 Sealed 1.76 Ounce 50 gram Tin": {
     "brand": "McClelland",
@@ -63217,10 +63217,10 @@
     "confidence": 0.85
   },
   "McClelland's Latakia 50g 2008": {
-    "brand": "",
-    "blend": "",
+    "brand": "McClelland",
+    "blend": "Latakia",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.75
   },
   "McClelland, Latakia made for PCCA 2000, 50 gram sealed tin": {
     "brand": "PCCA",
@@ -63253,10 +63253,10 @@
     "confidence": 0.85
   },
   "Mclellands Original Old Church": {
-    "brand": "",
-    "blend": "",
+    "brand": "Ashton",
+    "blend": "Oldchurch",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.75
   },
   "Medal of Valor by Lane Ltd. / STG, Sealed 50 gr tin": {
     "brand": "Lane Limited",
@@ -63351,26 +63351,26 @@
   "NASPC 2021 Limited Edition Show Blend 50g": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.5
   },
   "NASPC 2023 Limited Edition 30th Anniversary Show Blend": {
-    "brand": "",
-    "blend": "",
+    "brand": "Sutliff",
+    "blend": "NASPC 2023 Show Blend",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.7
   },
   "NASPC 2023 Limited Edition Show Blend Founders Favorite": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.5
   },
   "NASPC 2026 Troll's Treasure 50g": {
-    "brand": "",
-    "blend": "",
+    "brand": "G.L. Pease",
+    "blend": "Troll's Treasure",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.65
   },
   "NOS-  St. Bruno Ready Rubbed 50g": {
     "brand": "Mac Baren",
@@ -63399,14 +63399,14 @@
   "New Limited Edition Benedictine Abbey \"Sleeve\" by Briarshire": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.95
   },
   "New Limited Edition Ye Thames Mixture \"Sleeve\" by Briarshire": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.95
   },
   "Newminister #403": {
     "brand": "Newminster",
@@ -63495,14 +63495,14 @@
   "PUNCH - 1.75oz - BIN $35": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.5
   },
   "Pedigree Smoking Mixture": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.5
   },
   "Penzance 2018": {
     "brand": "Esoterica",
@@ -63607,10 +63607,10 @@
     "confidence": 0.85
   },
   "Petersen & Sorensen Syrian English Blend": {
-    "brand": "",
-    "blend": "",
+    "brand": "Petersen & Sorensen",
+    "blend": "Syrian English Blend",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.8
   },
   "Peterson - Christmas 2019 - 100g tin": {
     "brand": "Peterson",
@@ -63619,10 +63619,10 @@
     "confidence": 0.85
   },
   "Peterson Flake 2022": {
-    "brand": "",
-    "blend": "",
+    "brand": "Peterson",
+    "blend": "Flake",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.85
   },
   "Peterson Founder’s Choice - 100g - 2017": {
     "brand": "Peterson",
@@ -63733,10 +63733,10 @@
     "confidence": 0.85
   },
   "Rare Limited Edition Mac Baren 1lb Vintage Syrian and Black Ceramic Humidor Jar": {
-    "brand": "",
-    "blend": "",
+    "brand": "Mac Baren",
+    "blend": "HH Vintage Syrian",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.75
   },
   "Rattray's": {
     "brand": "",
@@ -63915,8 +63915,8 @@
   "Robert McConnell 5 Year Matured Virginia": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.5
   },
   "Robert McConnell Black Parrot 100g": {
     "brand": "Robert McConnell",
@@ -63933,14 +63933,14 @@
   "Robert McConnell Virginia": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.5
   },
   "Royal Viking Blend (same as Sutliff 105) by Altadis, full jar and approx 5 oz weight": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.5
   },
   "Russ Ouelette Perique Blend GT-11": {
     "brand": "Russ Ouellette",
@@ -63985,16 +63985,16 @@
     "confidence": 0.85
   },
   "SIR WALTER RALEIGH Smoking Tobacco (1970s-1980S?) 1 1/2 OZ. Sealed Box": {
-    "brand": "",
-    "blend": "",
+    "brand": "Sir Walter Raleigh",
+    "blend": "Aromatic",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.7
   },
   "SMOKERS CLUB (IAPSC 59th 2007) SHOW BLEND - 141 gm Original Sealed Bag": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.5
   },
   "SPC Plum Pudding SP **** PRICE REDUCED****": {
     "brand": "Seattle Pipe Club",
@@ -64113,8 +64113,8 @@
   "Scandinavian Group Hopkins Blend": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.5
   },
   "Scarborough": {
     "brand": "Esoterica",
@@ -64219,22 +64219,22 @@
     "confidence": 0.9
   },
   "Sealed Vintage Uhle's Blend 300 Tobacco Tin (14oz) — c. 1955-1962 Milwaukee Original": {
-    "brand": "",
-    "blend": "",
+    "brand": "Uhle's",
+    "blend": "Blend 300",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.8
   },
   "Seales Gawith 500g American SP": {
     "brand": "",
     "blend": "",
-    "is_tin": true,
-    "confidence": 0.2
+    "is_tin": false,
+    "confidence": 0.5
   },
   "Sir Walter Raleigh (by STG), Sealed 14 oz tin": {
-    "brand": "",
-    "blend": "",
+    "brand": "Sir Walter Raleigh",
+    "blend": "Aromatic",
     "is_tin": true,
-    "confidence": 0.2
+    "confidence": 0.7
   },
   "Sleeve of 5 50g Sealed Tins - 2018 Balkan Sasieni - NR BIN $175": {
     "brand": "",
@@ -65655,6 +65655,660 @@
   "Esoterica~J.F. Germain~  ‘Dorchester’": {
     "brand": "Esoterica",
     "blend": "Dorchester",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Excellent Sealed 2021 Hearth & Home Black House 50g. Tin": {
+    "brand": "Hearth & Home",
+    "blend": "Black House",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Excellent Sealed Sleeve of 5 Orlik Golden Slice 50g. Tins": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Fader's Fort McHenry 2010": {
+    "brand": "A. Fader & Son",
+    "blend": "Fort McHenry",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Fillmore - G.L. Pease - 50g tin - 2018 #2": {
+    "brand": "G.L. Pease",
+    "blend": "Fillmore",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "From My Cellar - 2.4 oz. Jar of Penzance 2016": {
+    "brand": "Esoterica",
+    "blend": "Penzance",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "From My Cellar - one 2oz Tin of 2016 Plumb Pudding and one 2.3 oz Jar of 2017 Pembroke": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "From My Cellar- one 2018 50g Tin of Sam Gawith ST James Flake and one 2019 50g Tin of Cabbie's Mixture": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "From my Cellar - One 50g Tin 2017 Balkan Blue": {
+    "brand": "McClelland",
+    "blend": "Balkan Blue",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "G. L. Pease Montgomery Pipe Tobacco - 3 Tin Lot": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "G.L. Pease Cumberland 2oz. (2014)": {
+    "brand": "G.L. Pease",
+    "blend": "Cumberland",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "G.L. Pease JackKnife Plug 2oz Tin SEALED – 2016 – RARE": {
+    "brand": "G.L. Pease",
+    "blend": "Jackknife Plug",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "G.L. Pease Key Largo 8oz sealed metal can - NR BIN $120": {
+    "brand": "G.L. Pease",
+    "blend": "Key Largo",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "G.L. Pease Montgomery 2oz. (2013)": {
+    "brand": "G.L. Pease",
+    "blend": "Montgomery",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "G.L. Pease Telegraph Hill 2oz. (2014)": {
+    "brand": "G.L. Pease",
+    "blend": "Telegraph Hill",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "GL Pease Gaslight": {
+    "brand": "G.L. Pease",
+    "blend": "Gaslight",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "GL Pease Mephisto (2004)": {
+    "brand": "G.L. Pease",
+    "blend": "Mephisto",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "GL Pease Raven’s Wing circa 2004": {
+    "brand": "G.L. Pease",
+    "blend": "Raven's Wing",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "GL Pease Sextant": {
+    "brand": "G.L. Pease",
+    "blend": "Sextant",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "GL Pease Westminster": {
+    "brand": "G.L. Pease",
+    "blend": "Westminster",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Gawith & Hoggarth Brown Twist Sliced Sealed 2016 3.4 ounces": {
+    "brand": "Gawith, Hoggarth & Co.",
+    "blend": "Sliced Brown Twist",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Germain Esoterica Tobacciana Penzance Mid-90s NR": {
+    "brand": "Esoterica",
+    "blend": "Penzance",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Give Me Liberty (from 2022) by Seattle Pipe Club, mostly full jar and a full plug out of the tin": {
+    "brand": "Seattle Pipe Club",
+    "blend": "Give Me Liberty",
+    "is_tin": true,
+    "confidence": 0.8
+  },
+  "Gl pease Quiet nights  2 oz": {
+    "brand": "G.L. Pease",
+    "blend": "Quiet Nights",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Gold flake Cigarettes": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "HU Blender's Pride Green Gold – 100g   (100% Virginia)": {
+    "brand": "HU Tobacco",
+    "blend": "Blender's Pride Green Gold",
+    "is_tin": true,
+    "confidence": 0.75
+  },
+  "HU Tigray - 100g (Latakia, Orient, Burley, Dark Virginia, Perique)": {
+    "brand": "HU Tobacco",
+    "blend": "Tigray",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "HU Tigray – 100g (Latakia · Orient · Burley · Dark Virginia · Perique)": {
+    "brand": "HU Tobacco",
+    "blend": "Tigray",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Haunted Bookshop Ribbon Cut (from Feb 2022) by Cornell & Diehl, approx 2 oz tobacco weight": {
+    "brand": "Cornell & Diehl",
+    "blend": "Haunted Bookshop",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Hearth & Home Black House 2015 Sealed 1.76 ounces or 50 grams Tin.": {
+    "brand": "Hearth & Home",
+    "blend": "Black House",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "J.F. Germain: UNCLE TOM'S SMOKING MIXTURE 50g 2004": {
+    "brand": "J.F. Germain",
+    "blend": "Uncle Tom's Smoking Mixture",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Jess Chonowitsch T16 2001 NR": {
+    "brand": "Jess Chonowitsch",
+    "blend": "T16",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "L446 Esoterica Dunbar 8oz 2012 Cream Color Bag": {
+    "brand": "Esoterica",
+    "blend": "Dunbar",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "L447 Esoterica Margate 8oz 2018": {
+    "brand": "Esoterica",
+    "blend": "Margate",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "L448 Esoterica Brighton 8oz 2014": {
+    "brand": "Esoterica",
+    "blend": "Brighton",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "L449 Dunhill 3 50gr Tins & Escudo 2017": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L450 Dunhill 4 50gr Tins": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L451 Dunhill 4 50gr Tins": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L453 Vincent Manil 3.5oz Lepetit Robin 2018 & Reserve Patron 2018": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L455 Esoterica Peacehaven 8oz 2014": {
+    "brand": "Esoterica",
+    "blend": "Peacehaven",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "L455 Sutliff 515 RC-1 2018 1lb": {
+    "brand": "Sutliff",
+    "blend": "515 RC-1",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "L456 Sutliff TS1R Red Virginia 2017 1lb": {
+    "brand": "Sutliff",
+    "blend": "TS1R",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "L457 Sutliff Sweet Virginia 2022 1lb": {
+    "brand": "Sutliff",
+    "blend": "707S Sweet Virginia",
+    "is_tin": true,
+    "confidence": 0.75
+  },
+  "L458 2 Daughters Rimboche A.P. 2019 16oz": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L459 2 Daughters Rimboche S.J. 2019 16oz": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L460 9 Vintage unopen Cigarette Packs 1940's, 50's &60's": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L464 Japan Tobacco Corp. Peace Cigarettes Cutter Top Late 1950's": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L465 McClelland Christmas Cheer 100gr 2016 & 2017": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L468 Dunhill Flake 50gr 2011 Sleeve of 5": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "L469 Esoterica Penzance 50gr 2016": {
+    "brand": "Esoterica",
+    "blend": "Penzance",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Limited Release C&D Palmetto Balkan 8oz tin Small Batch 2026": {
+    "brand": "Cornell & Diehl",
+    "blend": "Palmetto Balkan",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Lot of aged Holiday and Seasonal blends - 1 winning bid gets 'em all": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Mac Baren 7 Seas Regular Blend Pipe Tobacco.  - 100g (3.5 oz) Sealed  Tin - Discontinued. • with: \t• **Tin Date / Code:** July 2024 (clearly printed on bottom label)": {
+    "brand": "Mac Baren",
+    "blend": "7 Seas Regular",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Mac Baren Club Blend": {
+    "brand": "Mac Baren",
+    "blend": "Club Blend",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Mac Baren HH Old Dark Fired 3.5 oz [Aged 6 Years],  HH Pure Virginia, Capstan Navy Blue": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Mac Baren HH Vintage Syrian Sealed 2014   2.4 ounces or 70 grams": {
+    "brand": "Mac Baren",
+    "blend": "HH Vintage Syrian",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Mac Baren Roll Cake": {
+    "brand": "Mac Baren",
+    "blend": "Roll Cake",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Mac Baren Stockton": {
+    "brand": "Mac Baren",
+    "blend": "Stockton",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Mac Baren’s Dark Twist Roll Cake": {
+    "brand": "Mac Baren",
+    "blend": "Dark Twist Roll Cake",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Macbaren Golden Extra": {
+    "brand": "Mac Baren",
+    "blend": "Golden Extra",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland 221B Series Black Shag Jan 1998 - 50g Sealed Tin": {
+    "brand": "McClelland",
+    "blend": "221B Black Shag",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland 221B Series: Honeydew 2004": {
+    "brand": "McClelland",
+    "blend": "221B Honeydew",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland Balkan Blue 2014": {
+    "brand": "McClelland",
+    "blend": "Balkan Blue",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland Beacon 2017 Sealed 1.76 ounces or 50 grams Tin.": {
+    "brand": "McClelland",
+    "blend": "Beacon",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland Beacon Extra 2016  Sealed 1.76 ounces or 50 grams Tin.": {
+    "brand": "McClelland",
+    "blend": "Beacon Extra",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland Blending Perique (2010) 67g": {
+    "brand": "McClelland",
+    "blend": "Blending Perique",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland Bulk 5100 - Red Cake (2010) 53g": {
+    "brand": "McClelland",
+    "blend": "5100 Red Cake",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland CPCC Scottish Woods 2010": {
+    "brand": "McClelland",
+    "blend": "CPCC Scottish Woods",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland Christmas Cheer 1998 - 100g Sealed Tin Aged Virginia Flake)": {
+    "brand": "McClelland",
+    "blend": "Christmas Cheer",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland Christmas Cheer 2006 100g (20 Yrs Old) - Sealed Vintage Tin NR": {
+    "brand": "McClelland",
+    "blend": "Christmas Cheer",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland Christmas Cheer 2008 (100g)": {
+    "brand": "McClelland",
+    "blend": "Christmas Cheer",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland Christmas Cheer 2009 (100g)": {
+    "brand": "McClelland",
+    "blend": "Christmas Cheer",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland Christmas Cheer 2010 (100g)": {
+    "brand": "McClelland",
+    "blend": "Christmas Cheer",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland Matured Virginia No. 22 (Mar 1997) - 100g Sealed Tin": {
+    "brand": "McClelland",
+    "blend": "No. 22 Matured Virginia",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland Mixture No. 12 (1995) - 100g Sealed Tin (31 Years Aged Oriental/Latakia)": {
+    "brand": "McClelland",
+    "blend": "Oriental Mixture No. 12",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland Pebblecut 2017  Sealed 1.76 ounces or 50 grams Tin.": {
+    "brand": "McClelland",
+    "blend": "Pebblecut",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland Three Oaks Syrian  2015": {
+    "brand": "McClelland",
+    "blend": "3 Oaks Syrian",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland Tudor Castle 2015  Sealed 1.76 ounces or 50 grams Tin.": {
+    "brand": "McClelland",
+    "blend": "Tudor Castle",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland's Christmas Cheer 2017 (Buy it now)": {
+    "brand": "McClelland",
+    "blend": "Christmas Cheer",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland's Frog Morton Cellar 2018": {
+    "brand": "McClelland",
+    "blend": "Frog Morton's Cellar",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland’s 40th Anniversary 100g Tin": {
+    "brand": "McClelland",
+    "blend": "40th Anniversary",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "McClelland’s Frog Morton 2018 100 g": {
+    "brand": "McClelland",
+    "blend": "Frog Morton",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Miskatonic Mixture - Cornell and Diehl - 50g tin - 2017": {
+    "brand": "Cornell & Diehl",
+    "blend": "Miskatonic Mixture",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Murray’s Erinmore Mixture Tobacco - Cutter Top-  2 oz - Possibly 1920's": {
+    "brand": "Murray's",
+    "blend": "Erinmore Mixture",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "New 2026 Limited Release Straus Tobacconist Christmas Blend Wenceslas Tobacco 2oz": {
+    "brand": "Strauss",
+    "blend": "Wenceslas",
+    "is_tin": true,
+    "confidence": 0.7
+  },
+  "Oak Alley - Cornell and Diehl - 50g - 2014 - #2": {
+    "brand": "Cornell & Diehl",
+    "blend": "Oak Alley",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Original Formula Balkan Sasieni Smoking Mixture  Sealed  7.0 ounces 2015 Tin  2015?": {
+    "brand": "STG",
+    "blend": "Balkan Sasieni",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Orlik Dark Strong Kentucky 2015 Sealed 1.76 ounces  or 50 grams Tin": {
+    "brand": "Orlik",
+    "blend": "Dark Strong Kentucky",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "PCCA BOSTON 1776   (1993 issue) -- McClelland production": {
+    "brand": "McClelland",
+    "blend": "Boston 1776",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "PCCA Pipe Collectors Club of America Winter 1996-97 - 100g Sealed Tin (30 Years Aged McClelland Oriental)": {
+    "brand": "PCCA",
+    "blend": "Winter",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Peter Stokkebye Luxury Bullseye Flake (PS 403) 223g (2012 Production)": {
+    "brand": "Peter Stokkebye",
+    "blend": "Luxury Bullseye Flake",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Peterson 3 Tin Lot Including Rare Luxury Blend": {
+    "brand": "",
+    "blend": "",
+    "is_tin": false,
+    "confidence": 0.95
+  },
+  "Pipes & Cigars Carolina Flake Cut (2014) 53g": {
+    "brand": "Pipes & Cigars",
+    "blend": "Carolina Flake Cut",
+    "is_tin": true,
+    "confidence": 0.75
+  },
+  "Presbyterian Melange": {
+    "brand": "Mac Baren",
+    "blend": "Presbyterian Mixture",
+    "is_tin": true,
+    "confidence": 0.7
+  },
+  "Presbyterian Mixture: pre -STG, Tinned March 2021": {
+    "brand": "Mac Baren",
+    "blend": "Presbyterian Mixture",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Rattray's Brown Clunee 100g (2013)": {
+    "brand": "Rattray's",
+    "blend": "Brown Clunee",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Rattray's Hal O' The Wynd 100g (2012)": {
+    "brand": "Rattray's",
+    "blend": "Hal O' The Wynd",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Rattray's Marlin Flake 100g (2011)": {
+    "brand": "Rattray's",
+    "blend": "Marlin Flake",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Ravenwood Vanilla Deku Nut 50g": {
+    "brand": "Ravenwood",
+    "blend": "Vanilla Deku Nut",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Salty Dogs - 1 Bag NR BIN $55": {
+    "brand": "Dan Tobacco",
+    "blend": "Salty Dogs",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Samual Gawith Cabbie’s Mixture": {
+    "brand": "Samuel Gawith",
+    "blend": "Cabbie's Mixture",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Samuel Gawith Best Brown Flake (2013) 121g": {
+    "brand": "Samuel Gawith",
+    "blend": "Best Brown Flake",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Samuel Gawith Full Virginia Flake (2011) 113g": {
+    "brand": "Samuel Gawith",
+    "blend": "Full Virginia Flake",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Samuel Gawith St. James Flake (2013) 121g": {
+    "brand": "Samuel Gawith",
+    "blend": "St. James Flake",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Santa Blend by Wilke Tobacco, mostly full jar and approx 4 - 5 oz tobacco weight": {
+    "brand": "Wilke",
+    "blend": "Santa Blend",
+    "is_tin": true,
+    "confidence": 0.75
+  },
+  "Sealed 2015 G.L. Pease Haddo's Delight 16 ounce sealed Tin": {
+    "brand": "G.L. Pease",
+    "blend": "Haddo's Delight",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Sealed 2015 Hearth & Home Anniversary Kake 8 ounce sealed Tin": {
+    "brand": "Hearth & Home",
+    "blend": "Anniversary Cake",
+    "is_tin": true,
+    "confidence": 0.85
+  },
+  "Sealed 2015 Hearth & Home Louisiana Red  8 ounce sealed Tin": {
+    "brand": "Hearth & Home",
+    "blend": "Louisiana Red",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Sealed 2015 Hearth & Home Virginia Spice 8 ounce sealed Tin": {
+    "brand": "Hearth & Home",
+    "blend": "Virginia Spice",
+    "is_tin": true,
+    "confidence": 0.9
+  },
+  "Seattle Pipe Club Mississippi River Special Reserve 4oz Sutliff": {
+    "brand": "Seattle Pipe Club",
+    "blend": "Mississippi River Special Reserve",
     "is_tin": true,
     "confidence": 0.9
   }
