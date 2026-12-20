@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-20T07:38:43.500483+00:00",
+  "generated": "2026-12-20T17:10:56.623153+00:00",
   "stats": {
-    "total_listings": 11607,
-    "excluded_multipacks": 3530,
+    "total_listings": 11616,
+    "excluded_multipacks": 3531,
     "total_tins": 1764,
     "multi_member_tins": 1031,
     "listings_in_groups": 6979,
@@ -18602,26 +18602,11 @@
           "quantity": "",
           "members": [
             {
-              "name": "Midnight Orchard (C&D Small Batch Aromatic)",
-              "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/249740/",
-              "price": "$30.00",
-              "last_updated": "2026-11-11T05:00:27.147500+00:00",
-              "first_seen": "2026-11-10T21:57:58+00:00",
-              "year": "",
-              "price_history": [
-                {
-                  "price": "$30.00",
-                  "date": "2026-11-10T21:57:58+00:00"
-                }
-              ]
-            },
-            {
               "name": "Midnight Orchard",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/247788/",
-              "price": "$30.00",
-              "last_updated": "2026-11-06T05:00:28.205229+00:00",
+              "url": "https://tinbids.com/auction/266320/",
+              "price": "$40.00",
+              "last_updated": "2026-12-20T17:00:32.439253+00:00",
               "first_seen": "2026-07-12T19:21:54+00:00",
               "year": "",
               "price_history": [
@@ -18640,6 +18625,25 @@
                 {
                   "price": "$30.00",
                   "date": "2026-11-06T05:00:28.205229+00:00"
+                },
+                {
+                  "price": "$40.00",
+                  "date": "2026-12-20T17:00:32.439253+00:00"
+                }
+              ]
+            },
+            {
+              "name": "Midnight Orchard (C&D Small Batch Aromatic)",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/249740/",
+              "price": "$30.00",
+              "last_updated": "2026-11-11T05:00:27.147500+00:00",
+              "first_seen": "2026-11-10T21:57:58+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$30.00",
+                  "date": "2026-11-10T21:57:58+00:00"
                 }
               ]
             },
@@ -183291,6 +183295,7 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Midnight Orchard": "cornelldiehl|midnightorchard",
     "McCLELLAND BALKAN BLUE": "mcclelland|balkanblue",
     "Smokers' Haven Our Best Blend 2oz Tin (J.F. Germain and Sons)": "smokershaven|ourbestblend",
     "Germain's - King Charles Mixture - 50g": "jfgermain|kingcharlesmixture",
@@ -184383,7 +184388,6 @@
     "Esoterica Stonehaven 5.3 oz Aged 22 years": "esoterica|stonehaven",
     "Esoterica Margate 5.5oz Aged 22 years": "esoterica|margate",
     "Early 2020's Sutliff Rum Raisin - 1lb Bag NR BIN $40": "sutliff|rumraisin",
-    "Midnight Orchard": "cornelldiehl|midnightorchard",
     "Cornell & Diehl Red Stag 50g (1997 Vintage) - Aged 29 Yrs Sealed⁠ NR- Tarler Era Leaf": "cornelldiehl|redstag",
     "Sutliff 515 RC-1 Matured Red Va 1 pound 2022 DISCONTINUED": "sutliff|515rc1",
     "HU Dockworker": "hutobacco|dockworker",
