@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-19T17:07:58.719370+00:00",
+  "generated": "2026-12-20T05:09:17.500491+00:00",
   "stats": {
-    "total_listings": 11581,
-    "excluded_multipacks": 3527,
+    "total_listings": 11605,
+    "excluded_multipacks": 3530,
     "total_tins": 1764,
     "multi_member_tins": 1031,
     "listings_in_groups": 6979,
@@ -44507,7 +44507,7 @@
             {
               "name": "Esoterica Tobacciana Dorchester 2 oz",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/243602/",
+              "url": "https://tinbids.com/auction/263362/",
               "price": "$100.00",
               "last_updated": "2026-09-28T04:00:22.631646+00:00",
               "first_seen": "2026-08-13T22:47:01+00:00",
@@ -93741,7 +93741,7 @@
             {
               "name": "2012 Mac Baren HH Mature Virginia 3.5oz",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/238159/",
+              "url": "https://tinbids.com/auction/263367/",
               "price": "$100.00",
               "last_updated": "2026-10-09T16:00:27.710606+00:00",
               "first_seen": "2026-10-09T12:15:46+00:00",
@@ -105622,9 +105622,9 @@
             {
               "name": "McCLELLAND BALKAN BLUE",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/259356/",
-              "price": "$106.00",
-              "last_updated": "2026-12-07T17:00:32.671424+00:00",
+              "url": "https://tinbids.com/auction/264688/",
+              "price": "$104.00",
+              "last_updated": "2026-12-20T05:00:45.804717+00:00",
               "first_seen": "2026-07-13T23:47:58+00:00",
               "year": "",
               "price_history": [
@@ -105659,6 +105659,10 @@
                 {
                   "price": "$106.00",
                   "date": "2026-12-07T17:00:32.671424+00:00"
+                },
+                {
+                  "price": "$104.00",
+                  "date": "2026-12-20T05:00:45.804717+00:00"
                 }
               ]
             },
@@ -157224,15 +157228,19 @@
             {
               "name": "Smokers' Haven Our Best Blend 2oz Tin (J.F. Germain and Sons)",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/259010/",
-              "price": "$100.00",
-              "last_updated": "2026-12-07T05:00:33.461235+00:00",
+              "url": "https://tinbids.com/auction/263373/",
+              "price": "$104.00",
+              "last_updated": "2026-12-20T05:00:45.804717+00:00",
               "first_seen": "2026-12-06T20:20:15+00:00",
               "year": "",
               "price_history": [
                 {
                   "price": "$100.00",
                   "date": "2026-12-06T20:20:15+00:00"
+                },
+                {
+                  "price": "$104.00",
+                  "date": "2026-12-20T05:00:45.804717+00:00"
                 }
               ]
             },
@@ -183283,6 +183291,8 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "McCLELLAND BALKAN BLUE": "mcclelland|balkanblue",
+    "Smokers' Haven Our Best Blend 2oz Tin (J.F. Germain and Sons)": "smokershaven|ourbestblend",
     "Germain's - King Charles Mixture - 50g": "jfgermain|kingcharlesmixture",
     "Ravenwood Twilight Reverie 50g": "ravenwood|twilightreverie",
     "1998 Mac Baren Mixture Scottish Blend 3.5oz 100g": "macbaren|mixturescottishblend",
@@ -183477,7 +183487,6 @@
     "RAVENWOOD - Yipee-Ki-Yay ~ 50g sealed": "ravenwood|yippeekiyay",
     "RAVENWOOD - The Grail ~ 50g sealed tin": "ravenwood|thegrail",
     "Wilke 524 6.8 oz aged 22years": "wilke|524",
-    "McCLELLAND BALKAN BLUE": "mcclelland|balkanblue",
     "Gawith Full Virginia Flake-Burnt Ends \"Caramelized Virginia Flake\" (8 oz sealed box) BIN Available! Extraordinary tobacco caramalized by the heat pressing process!": "samuelgawith|fullvirginiaflakeburntends",
     "Cornell & Diehl Mad Fiddler Flake 9/3/21": "cornelldiehl|madfiddlerflake",
     "G.L. Pease Embarcadero 11/18/20": "glpease|embarcadero",
@@ -183487,7 +183496,6 @@
     "Davidoff Royalty - 50g": "davidoff|royalty",
     "McClelland Beacon 50g (2013)": "mcclelland|beacon",
     "McClelland Club Selection Rich Virginia Ribbon 50g (2012)": "mcclelland|cpccrichvirginiaribbon",
-    "Smokers' Haven Our Best Blend 2oz Tin (J.F. Germain and Sons)": "smokershaven|ourbestblend",
     "50g Of Lane Limited LEO From 2013": "lanelimited|leo",
     "2ox/57g Og NASPC G. L. Pease Southlinch From 2002!": "glpease|southlinch",
     "(McClelland) Benjamin Hartwell Private Reserve Signature Blend 50g (2009)": "benjaminhartwell|signatureblend",
