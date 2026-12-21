@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-21T07:38:40.377464+00:00",
+  "generated": "2026-12-21T17:11:14.181903+00:00",
   "stats": {
-    "total_listings": 11650,
-    "excluded_multipacks": 3538,
+    "total_listings": 11654,
+    "excluded_multipacks": 3539,
     "total_tins": 1764,
     "multi_member_tins": 1031,
     "listings_in_groups": 6979,
@@ -22908,7 +22908,7 @@
             {
               "name": "2oz of Sun Bear Small Batch",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/254824/",
+              "url": "https://tinbids.com/auction/264629/",
               "price": "$40.00",
               "last_updated": "2026-11-27T05:00:30.041009+00:00",
               "first_seen": "2026-11-27T02:06:19+00:00",
@@ -124940,15 +124940,19 @@
             {
               "name": "2008 Crop McCranie’s Red Ribbon 2012 Tin Date",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/262336/",
-              "price": "$130.00",
-              "last_updated": "2026-12-11T05:00:26.528330+00:00",
+              "url": "https://tinbids.com/auction/265776/",
+              "price": "$165.00",
+              "last_updated": "2026-12-21T17:00:35.096932+00:00",
               "first_seen": "2026-12-11T03:45:20+00:00",
               "year": "2008",
               "price_history": [
                 {
                   "price": "$130.00",
                   "date": "2026-12-11T03:45:20+00:00"
+                },
+                {
+                  "price": "$165.00",
+                  "date": "2026-12-21T17:00:35.096932+00:00"
                 }
               ]
             },
@@ -183327,6 +183331,7 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "2008 Crop McCranie’s Red Ribbon 2012 Tin Date": "mccranies|redribbon",
     "2007 Escudo Navy De Luxe": "stg|escudonavydeluxe",
     "2008 Dunhill The \"Royal Yacht\" Mixture": "dunhill|royalyacht",
     "DUNHILL   THE APERITIF": "dunhill|aperitif",
@@ -183436,7 +183441,6 @@
     "5 Years Aged - John Cotton's Double Pressed": "johncottons|doublepressedvirginia",
     "Aged and Discontinued - Sutliff 1849 VaPer 1.5oz": "sutliff|1849",
     "Aged and Discontinued - Sutliff Silver Quarter 175th Anniversary 1.5oz": "sutliff|silverquarter175thanniversary",
-    "2008 Crop McCranie’s Red Ribbon 2012 Tin Date": "mccranies|redribbon",
     "McClelland Virginia Flake #27 100g Tin Sealed 2017 **NO Reserve** Or BUY IT NOW": "mcclelland|no27maturedvirginia",
     "Aged and Discontinued - Sutliff No. 5 Limited Edition Numbered Tin 1.5oz": "sutliff|no5limitededition",
     "Aged and Discontinued - Sutliff No. 4 Limited Edition Numbered Tin 1.5oz": "sutliff|no4limitededition",
