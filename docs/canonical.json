@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-21T17:11:14.181903+00:00",
+  "generated": "2026-12-22T05:09:53.189057+00:00",
   "stats": {
-    "total_listings": 11654,
-    "excluded_multipacks": 3539,
+    "total_listings": 11691,
+    "excluded_multipacks": 3544,
     "total_tins": 1764,
     "multi_member_tins": 1031,
     "listings_in_groups": 6979,
@@ -22054,15 +22054,19 @@
             {
               "name": "Cornell and Diehl: Small Batch - Carolina Red Flake 2026",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/260975/",
-              "price": "$25.00",
-              "last_updated": "2026-12-12T05:00:25.679755+00:00",
+              "url": "https://tinbids.com/auction/264837/",
+              "price": "$27.00",
+              "last_updated": "2026-12-22T05:00:30.450849+00:00",
               "first_seen": "2026-12-12T04:43:02+00:00",
               "year": "2026",
               "price_history": [
                 {
                   "price": "$25.00",
                   "date": "2026-12-12T04:43:02+00:00"
+                },
+                {
+                  "price": "$27.00",
+                  "date": "2026-12-22T05:00:30.450849+00:00"
                 }
               ]
             },
@@ -53655,6 +53659,41 @@
           "quantity": "",
           "members": [
             {
+              "name": "GL Pease 25th Anniversary Silver Jubilee",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/265921/",
+              "price": "$41.00",
+              "last_updated": "2026-12-22T05:00:30.450849+00:00",
+              "first_seen": "2026-07-04T19:07:00+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$45.00",
+                  "date": "2026-07-04T19:07:00+00:00"
+                },
+                {
+                  "price": "$39.00",
+                  "date": "2026-07-08T04:00:53.107133+00:00"
+                },
+                {
+                  "price": "$40.00",
+                  "date": "2026-07-12T04:00:50.529539+00:00"
+                },
+                {
+                  "price": "$36.00",
+                  "date": "2026-08-07T16:00:33.506896+00:00"
+                },
+                {
+                  "price": "$40.00",
+                  "date": "2026-08-14T04:00:26.247608+00:00"
+                },
+                {
+                  "price": "$41.00",
+                  "date": "2026-12-22T05:00:30.450849+00:00"
+                }
+              ]
+            },
+            {
               "name": "GL Pease 25th Anniversary Silver Jubilee! Limited Edition with superb 25 Year Old Virginias! GL Pease honor worthy blend!",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/263581/",
@@ -53689,37 +53728,6 @@
                 {
                   "price": "$59.95",
                   "date": "2026-09-23T15:29:45+00:00"
-                }
-              ]
-            },
-            {
-              "name": "GL Pease 25th Anniversary Silver Jubilee",
-              "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/216637/",
-              "price": "$40.00",
-              "last_updated": "2026-08-14T04:00:26.247608+00:00",
-              "first_seen": "2026-07-04T19:07:00+00:00",
-              "year": "",
-              "price_history": [
-                {
-                  "price": "$45.00",
-                  "date": "2026-07-04T19:07:00+00:00"
-                },
-                {
-                  "price": "$39.00",
-                  "date": "2026-07-08T04:00:53.107133+00:00"
-                },
-                {
-                  "price": "$40.00",
-                  "date": "2026-07-12T04:00:50.529539+00:00"
-                },
-                {
-                  "price": "$36.00",
-                  "date": "2026-08-07T16:00:33.506896+00:00"
-                },
-                {
-                  "price": "$40.00",
-                  "date": "2026-08-14T04:00:26.247608+00:00"
                 }
               ]
             },
@@ -109509,9 +109517,9 @@
             {
               "name": "McClelland Christmas Cheer 2016 100g",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/255609/",
-              "price": "$200.00",
-              "last_updated": "2026-12-01T05:00:29.080407+00:00",
+              "url": "https://tinbids.com/auction/265460/",
+              "price": "$164.00",
+              "last_updated": "2026-12-22T05:00:30.450849+00:00",
               "first_seen": "2026-11-23T13:01:24+00:00",
               "year": "2016",
               "price_history": [
@@ -109522,6 +109530,10 @@
                 {
                   "price": "$200.00",
                   "date": "2026-12-01T05:00:29.080407+00:00"
+                },
+                {
+                  "price": "$164.00",
+                  "date": "2026-12-22T05:00:30.450849+00:00"
                 }
               ]
             },
@@ -169354,9 +169366,9 @@
             {
               "name": "Early 2020's Sutliff Rum Raisin - 1lb Bag NR BIN $40",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/247251/",
-              "price": "$35.00",
-              "last_updated": "2026-11-06T05:00:28.205229+00:00",
+              "url": "https://tinbids.com/auction/266053/",
+              "price": "$40.00",
+              "last_updated": "2026-12-22T05:00:30.450849+00:00",
               "first_seen": "2026-10-31T03:21:21+00:00",
               "year": "2020",
               "price_history": [
@@ -169367,6 +169379,10 @@
                 {
                   "price": "$35.00",
                   "date": "2026-11-06T05:00:28.205229+00:00"
+                },
+                {
+                  "price": "$40.00",
+                  "date": "2026-12-22T05:00:30.450849+00:00"
                 }
               ]
             }
@@ -183331,6 +183347,10 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Cornell and Diehl: Small Batch - Carolina Red Flake 2026": "cornelldiehl|smallbatchcarolinaredflake",
+    "McClelland Christmas Cheer 2016 100g": "mcclelland|christmascheer",
+    "Early 2020's Sutliff Rum Raisin - 1lb Bag NR BIN $40": "sutliff|rumraisin",
+    "GL Pease 25th Anniversary Silver Jubilee": "glpease|25thanniversary",
     "2008 Crop McCranie’s Red Ribbon 2012 Tin Date": "mccranies|redribbon",
     "2007 Escudo Navy De Luxe": "stg|escudonavydeluxe",
     "2008 Dunhill The \"Royal Yacht\" Mixture": "dunhill|royalyacht",
@@ -183411,7 +183431,6 @@
     "Cornell and Diehl: Small Batch Sun Bear - Navy Cask": "cornelldiehl|sunbearnavycask",
     "2026  Warped Scarecrow Pipe Tobacco 2oz": "warped|scarecrow",
     "Cornell and Diehl: Small Batch Firebird 2026": "cornelldiehl|smallbatchfirebird",
-    "Cornell and Diehl: Small Batch - Carolina Red Flake 2026": "cornelldiehl|smallbatchcarolinaredflake",
     "Cornell and Diehl: Small Batch - Carolina Red Flake 2024": "cornelldiehl|smallbatchcarolinaredflake",
     "Cornell and Diehl: Small Batch - Carolina Red Flake 2022": "cornelldiehl|smallbatchcarolinaredflake",
     "WARPED - The Haunting 2025": "warped|thehaunting",
@@ -183716,7 +183735,6 @@
     "1 Sealed Vintage Pipe Tobacco Tin — Cornell & Diehl Grand Orientals Yenidje Supreme": "mcclelland|grandorientalsyenidjesupreme",
     "1 Sealed Vintage Pipe Tobacco Tin — Cornell & Diehl Sunday Picnic (Simply Elegant)": "cornelldiehl|sundaypicnic",
     "Discontinued Sutliff - Red Virginia - Crumble Kake NO RESERVE": "sutliff|crumblekakeredvirginias",
-    "McClelland Christmas Cheer 2016 100g": "mcclelland|christmascheer",
     "Germain's - Special Latakia Flake - 50g": "jfgermain|speciallatakiaflake",
     "Seattle Pipe Club Plum Pudding": "sutliff|spcplumpudding",
     "Frog Morton's Cellar Pipe Tobacco (2017 tin)": "mcclelland|frogmortonscellar",
@@ -184427,7 +184445,6 @@
     "Esoterica Penzance 12 oz Aged 22 years": "esoterica|penzance",
     "Esoterica Stonehaven 5.3 oz Aged 22 years": "esoterica|stonehaven",
     "Esoterica Margate 5.5oz Aged 22 years": "esoterica|margate",
-    "Early 2020's Sutliff Rum Raisin - 1lb Bag NR BIN $40": "sutliff|rumraisin",
     "Cornell & Diehl Red Stag 50g (1997 Vintage) - Aged 29 Yrs Sealed⁠ NR- Tarler Era Leaf": "cornelldiehl|redstag",
     "Sutliff 515 RC-1 Matured Red Va 1 pound 2022 DISCONTINUED": "sutliff|515rc1",
     "HU Dockworker": "hutobacco|dockworker",
@@ -186547,7 +186564,6 @@
     "Rattray’s / Kohlhase Exotic Passion (2023), 100 gr tin": "rattrays|exoticpassion",
     "2026 Sun Bear Bourbon Cask": "cornelldiehl|sunbearbourboncask",
     "2013 McClelland’s Blackwoods Flake - NR BIN $225": "mcclelland|blackwoodsflake",
-    "GL Pease 25th Anniversary Silver Jubilee": "glpease|25thanniversary",
     "Esoterica - Penzance - 2oz": "esoterica|penzance",
     "Collectible G. L. Pease Quiet Nights 2 oz. Pipe Tobacco Sealed Tin 2024": "glpease|quietnights",
     "Esoterica - Dorchester - 8oz": "esoterica|dorchester",
