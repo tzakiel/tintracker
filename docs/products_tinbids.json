@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name": "2020 Esoterica Dorchester",
+      "price": "$214.00",
+      "url": "https://tinbids.com/auction/265238/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-23T01:55:11+00:00",
+      "last_updated": "2026-12-23T17:00:34.652956+00:00",
+      "price_history": [
+        {
+          "price": "$214.00",
+          "date": "2026-12-23T01:55:11+00:00"
+        }
+      ]
+    },
+    {
       "name": "Limited Release C&D Palmetto Balkan 8oz tin Small Batch 2026",
       "price": "$90.00",
       "url": "https://tinbids.com/auction/265146/",
@@ -7186,7 +7200,7 @@
     {
       "name": "2014 Escudo Navy De Luxe Lot of 2",
       "price": "$150.00",
-      "url": "https://tinbids.com/auction/263147/",
+      "url": "https://tinbids.com/auction/266371/",
       "source": "Tinbids Auction (Sold)",
       "first_seen": "2026-12-11T03:48:32+00:00",
       "last_updated": "2026-12-12T17:00:26.251957+00:00",
@@ -105090,8 +105104,22 @@
       ]
     }
   ],
-  "last_scraped": "2026-12-23T05:00:37.457885+00:00",
+  "last_scraped": "2026-12-23T17:00:34.652956+00:00",
   "latest_scrape": [
+    {
+      "name": "2020 Esoterica Dorchester",
+      "price": "$214.00",
+      "url": "https://tinbids.com/auction/265238/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-23T01:55:11+00:00",
+      "last_updated": "2026-12-23T17:00:34.652956+00:00",
+      "price_history": [
+        {
+          "price": "$214.00",
+          "date": "2026-12-23T01:55:11+00:00"
+        }
+      ]
+    },
     {
       "name": "Limited Release C&D Palmetto Balkan 8oz tin Small Batch 2026",
       "price": "$90.00",
@@ -112278,7 +112306,7 @@
     {
       "name": "2014 Escudo Navy De Luxe Lot of 2",
       "price": "$150.00",
-      "url": "https://tinbids.com/auction/263147/",
+      "url": "https://tinbids.com/auction/266371/",
       "source": "Tinbids Auction (Sold)",
       "first_seen": "2026-12-11T03:48:32+00:00",
       "last_updated": "2026-12-12T17:00:26.251957+00:00",
@@ -210194,11 +210222,6 @@
       "date_end": "2026-12-31 03:18:48"
     },
     {
-      "url": "https://tinbids.com/auction/258921/",
-      "name": "Three well aged STG blends, discontinued",
-      "date_end": "2026-12-08 14:51:36"
-    },
-    {
       "url": "https://tinbids.com/auction/260465/",
       "name": "Orlik Dark Strong Kentucky!",
       "date_end": "2027-01-03 20:09:46"
@@ -210234,21 +210257,6 @@
       "date_end": "2027-01-14 01:14:43"
     },
     {
-      "url": "https://tinbids.com/auction/265238/",
-      "name": "2020 Esoterica Dorchester",
-      "date_end": "2026-12-23 01:55:11"
-    },
-    {
-      "url": "https://tinbids.com/auction/265245/",
-      "name": "Mac Baren Golden Extra - April 2021 -  NO LONGER PRODUCED",
-      "date_end": "2026-12-23 02:03:59"
-    },
-    {
-      "url": "https://tinbids.com/auction/265246/",
-      "name": "Aged for 22 Years - Sealed and Unopened - Lot of 2 - 50g Tins of Davidoff Royalty Tobacco - Aged since 2004",
-      "date_end": "2026-12-23 02:04:17"
-    },
-    {
       "url": "https://tinbids.com/auction/265242/",
       "name": "Lot of 2 - Sutliff Manufactured Crumble Kake English #1 - 50g Tins",
       "date_end": "2026-12-26 02:03:04"
@@ -210267,26 +210275,6 @@
       "url": "https://tinbids.com/auction/265247/",
       "name": "Lot of 2 - Ravenwood Wytchthorn",
       "date_end": "2026-12-26 02:04:33"
-    },
-    {
-      "url": "https://tinbids.com/auction/265275/",
-      "name": "Cornell & Diehl 2022 Small Batch Eight State Burley",
-      "date_end": "2026-12-23 08:12:07"
-    },
-    {
-      "url": "https://tinbids.com/auction/265278/",
-      "name": "Lot of 2 - 50g Tins of Chacom No. 6",
-      "date_end": "2026-12-23 10:32:52"
-    },
-    {
-      "url": "https://tinbids.com/auction/265283/",
-      "name": "2oz Tin of Fathers, Friends, & Fire Batch 002",
-      "date_end": "2026-12-23 10:34:27"
-    },
-    {
-      "url": "https://tinbids.com/auction/265285/",
-      "name": "50g Tin of Solani Aged Burley Flake / Blend 656 - Rare Find",
-      "date_end": "2026-12-23 10:34:57"
     },
     {
       "url": "https://tinbids.com/auction/265311/",
@@ -211517,11 +211505,6 @@
       "url": "https://tinbids.com/auction/266350/",
       "name": "CAPSTAN NAVY CUT — Sealed c.1945–60 Cutter-Top Tin of 50 Cigarettes",
       "date_end": "2026-12-27 03:33:24"
-    },
-    {
-      "url": "https://tinbids.com/auction/266371/",
-      "name": "2014 Escudo Navy De Luxe Lot of 2",
-      "date_end": "2026-12-23 11:03:47"
     },
     {
       "url": "https://tinbids.com/auction/266373/",
@@ -214002,6 +213985,91 @@
       "url": "https://tinbids.com/auction/267455/",
       "name": "Circa 1950s John McKinnell’s Clan Ross | 2 Oz Unopened | Christmas in Tartan and Gold",
       "date_end": "2026-12-30 04:32:48"
+    },
+    {
+      "url": "https://tinbids.com/auction/267456/",
+      "name": "2 tins of Cornell & Diehl Carolina Red Flake 2oz Pipe Tobacco",
+      "date_end": "2026-12-24 06:05:09"
+    },
+    {
+      "url": "https://tinbids.com/auction/267457/",
+      "name": "Cornell & Diehl Sun Bear Bourbon Cask 2oz Pipe Tobacco",
+      "date_end": "2026-12-24 06:05:24"
+    },
+    {
+      "url": "https://tinbids.com/auction/267458/",
+      "name": "Cornell & Diehl Carolina Red Flake 2oz Pipe Tobacco",
+      "date_end": "2026-12-24 06:05:38"
+    },
+    {
+      "url": "https://tinbids.com/auction/267459/",
+      "name": "RAVENWOOD - Mosaic - 50g",
+      "date_end": "2026-12-24 06:05:52"
+    },
+    {
+      "url": "https://tinbids.com/auction/267460/",
+      "name": "RAVENWOOD - Frog Mortons Chalet\" 50g sealed tin",
+      "date_end": "2026-12-24 06:06:06"
+    },
+    {
+      "url": "https://tinbids.com/auction/267461/",
+      "name": "RAVENWOOD - Twilight Reverie mellowed oriental",
+      "date_end": "2026-12-24 06:06:21"
+    },
+    {
+      "url": "https://tinbids.com/auction/267462/",
+      "name": "RAVENWOOD - Daybreak Danish 50g pouch",
+      "date_end": "2026-12-24 06:06:34"
+    },
+    {
+      "url": "https://tinbids.com/auction/267463/",
+      "name": "Straus Tobacco Wenceslas 2025 7.7oz",
+      "date_end": "2026-12-24 06:06:47"
+    },
+    {
+      "url": "https://tinbids.com/auction/267464/",
+      "name": "Fresh 2026 Straus Sleepy Hollow Aromatic Tobacco 2oz",
+      "date_end": "2026-12-24 06:07:02"
+    },
+    {
+      "url": "https://tinbids.com/auction/267465/",
+      "name": "L.J. Peretti Yuletide - 2oz",
+      "date_end": "2026-12-24 06:07:16"
+    },
+    {
+      "url": "https://tinbids.com/auction/267466/",
+      "name": "RAVENWOOD - Yipee-Ki-Yay ~ 50g sealed",
+      "date_end": "2026-12-24 06:07:31"
+    },
+    {
+      "url": "https://tinbids.com/auction/267485/",
+      "name": "2022 C&D Eight State Burley signed by Jeremy Reeves",
+      "date_end": "2026-12-28 16:36:53"
+    },
+    {
+      "url": "https://tinbids.com/auction/267492/",
+      "name": "2023 Muletown Pipe Show Blend “Hay Bale” #54 of 216",
+      "date_end": "2026-12-28 16:40:25"
+    },
+    {
+      "url": "https://tinbids.com/auction/267495/",
+      "name": "1998 McClelland Black Shag",
+      "date_end": "2026-12-28 16:41:48"
+    },
+    {
+      "url": "https://tinbids.com/auction/267469/",
+      "name": "Sutliff Crumble Kake-No. 2 Cognac Barrel",
+      "date_end": "2026-12-30 15:29:42"
+    },
+    {
+      "url": "https://tinbids.com/auction/267477/",
+      "name": "HU Tuarekh - 100g (Latakia, Orient, Dark Red Virginia, Perique, Bright Virginia)",
+      "date_end": "2026-12-30 16:32:04"
+    },
+    {
+      "url": "https://tinbids.com/auction/267481/",
+      "name": "HU Nyala - 100g (Red Virginia, Havana Perique, Burley, Brazil)",
+      "date_end": "2026-12-30 16:35:45"
     }
   ],
   "scrape_history": [
@@ -216573,6 +216641,13 @@
       "added": 24,
       "price_changed": 4,
       "total": 7107
+    },
+    {
+      "date": "2026-12-23T17:00:34.652956+00:00",
+      "found": 8,
+      "added": 1,
+      "price_changed": 0,
+      "total": 7108
     }
   ]
 }
