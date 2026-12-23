@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-22T17:06:44.619297+00:00",
+  "generated": "2026-12-23T05:08:05.298860+00:00",
   "stats": {
-    "total_listings": 11695,
-    "excluded_multipacks": 3544,
+    "total_listings": 11719,
+    "excluded_multipacks": 3551,
     "total_tins": 1764,
     "multi_member_tins": 1031,
     "listings_in_groups": 6979,
@@ -34828,7 +34828,7 @@
             {
               "name": "Dunhill Durbar 2017",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/259431/",
+              "url": "https://tinbids.com/auction/265117/",
               "price": "$49.99",
               "last_updated": "2026-12-10T05:00:39.972318+00:00",
               "first_seen": "2026-09-21T02:26:07+00:00",
@@ -36940,7 +36940,7 @@
             {
               "name": "Dunhill London Mixture 2017",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/256308/",
+              "url": "https://tinbids.com/auction/265116/",
               "price": "$49.99",
               "last_updated": "2026-09-28T16:00:24.623035+00:00",
               "first_seen": "2026-08-29T15:14:51+00:00",
@@ -127889,9 +127889,9 @@
             {
               "name": "Excellent Sealed Orlik Golden Slice 50g. Tin",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/262482/",
-              "price": "$100.00",
-              "last_updated": "2026-12-14T05:00:31.423014+00:00",
+              "url": "https://tinbids.com/auction/265559/",
+              "price": "$104.00",
+              "last_updated": "2026-12-23T05:00:37.457885+00:00",
               "first_seen": "2026-12-06T18:30:28+00:00",
               "year": "",
               "price_history": [
@@ -127902,6 +127902,10 @@
                 {
                   "price": "$100.00",
                   "date": "2026-12-14T05:00:31.423014+00:00"
+                },
+                {
+                  "price": "$104.00",
+                  "date": "2026-12-23T05:00:37.457885+00:00"
                 }
               ]
             },
@@ -157111,15 +157115,19 @@
             {
               "name": "2018 Smokers’ Haven In-B-Tween Mixture",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/252775/",
-              "price": "$98.00",
-              "last_updated": "2026-11-22T05:00:24.171383+00:00",
+              "url": "https://tinbids.com/auction/265217/",
+              "price": "$77.00",
+              "last_updated": "2026-12-23T05:00:37.457885+00:00",
               "first_seen": "2026-11-22T03:19:58+00:00",
               "year": "2018",
               "price_history": [
                 {
                   "price": "$98.00",
                   "date": "2026-11-22T03:19:58+00:00"
+                },
+                {
+                  "price": "$77.00",
+                  "date": "2026-12-23T05:00:37.457885+00:00"
                 }
               ]
             },
@@ -183347,6 +183355,8 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Excellent Sealed Orlik Golden Slice 50g. Tin": "orlik|goldensliced",
+    "2018 Smokers’ Haven In-B-Tween Mixture": "smokershaven|inbtweenmixture",
     "Cornell and Diehl: Small Batch - Carolina Red Flake 2026": "cornelldiehl|smallbatchcarolinaredflake",
     "McClelland Christmas Cheer 2016 100g": "mcclelland|christmascheer",
     "Early 2020's Sutliff Rum Raisin - 1lb Bag NR BIN $40": "sutliff|rumraisin",
@@ -183379,7 +183389,6 @@
     "Dunhill Ye Olde Signe 50 g 2017 *Discontinued*": "dunhill|yeoldesigne",
     "Dunhill Three Year Matured Virginia 50 gm 2017 *Discontinued*": "dunhill|threeyearsmaturedvirginia",
     "McClelland Blackwoods Flake 100g (2014)": "mcclelland|blackwoodsflake",
-    "Excellent Sealed Orlik Golden Slice 50g. Tin": "orlik|goldensliced",
     "Esoterica Dorchester": "esoterica|dorchester",
     "Dunhill bb 1938": "dunhill|mymixturebb1938",
     "Dunhill Nightcap 2017": "dunhill|nightcap",
@@ -184055,7 +184064,6 @@
     "Gawith & Hoggarth Bosun Cut Plug Sealed 2014 2.4 ounce": "gawithhoggarthco|bosuncutplug",
     "Gawith & Hoggarth Coniston Cut Plug Sealed 2014 2.4 ounce": "gawithhoggarthco|conistoncutplug",
     "2018 Smokers’ Haven Cognac Mixture": "smokershaven|cognacblend",
-    "2018 Smokers’ Haven In-B-Tween Mixture": "smokershaven|inbtweenmixture",
     "2019 Esoterica Blackpool": "esoterica|blackpool",
     "Amphora, Original Blend, full jar and 9 oz tobacco weight approx": "amphora|originalblend",
     "Charlemagne by Sutliff, full jar and approx 4.5 oz weight": "sutliff|privatestockcharlemagne",
