@@ -1,9 +1,24 @@
 {
   "products": [
     {
+      "name": "SpEZ member only price of",
+      "price": "$67",
+      "url": "https://speak-easy.club/threads/palmetto-bob-cob.45694/unread",
+      "source": "Speak-Easy.Club",
+      "first_seen": "2026-12-23T22:16:05-05:00",
+      "last_updated": "2026-12-24T07:38:35.073844+00:00",
+      "price_history": [
+        {
+          "price": "$67",
+          "date": "2026-12-23T22:16:05-05:00"
+        }
+      ],
+      "tag": "WTS"
+    },
+    {
       "name": "Martin Romijn Prince",
       "price": "$600",
-      "url": "https://speak-easy.club/threads/artisan-pipes-treat-yourself.45681/unread",
+      "url": "https://speak-easy.club/threads/price-drop-artisan-pipes-treat-yourself.45681/unread",
       "source": "Speak-Easy.Club",
       "first_seen": "2026-12-19T15:56:16-05:00",
       "last_updated": "2026-12-20T07:38:22.233245+00:00",
@@ -13,12 +28,12 @@
           "date": "2026-12-19T15:56:16-05:00"
         }
       ],
-      "tag": "WTS"
+      "tag": "SOLD"
     },
     {
       "name": "Nate King Dublin",
       "price": "$500",
-      "url": "https://speak-easy.club/threads/artisan-pipes-treat-yourself.45681/unread",
+      "url": "https://speak-easy.club/threads/price-drop-artisan-pipes-treat-yourself.45681/unread",
       "source": "Speak-Easy.Club",
       "first_seen": "2026-12-19T15:56:16-05:00",
       "last_updated": "2026-12-20T07:38:22.233245+00:00",
@@ -28,7 +43,7 @@
           "date": "2026-12-19T15:56:16-05:00"
         }
       ],
-      "tag": "WTS"
+      "tag": "SOLD"
     },
     {
       "name": "Peretti Yuletide 2026",
@@ -56630,34 +56645,19 @@
       "tag": "WTS"
     }
   ],
-  "last_scraped": "2026-12-23T07:38:19.338941+00:00",
+  "last_scraped": "2026-12-24T07:38:35.073844+00:00",
   "latest_scrape": [
     {
-      "name": "Martin Romijn Prince",
-      "price": "$600",
-      "url": "https://speak-easy.club/threads/artisan-pipes-treat-yourself.45681/unread",
+      "name": "SpEZ member only price of",
+      "price": "$67",
+      "url": "https://speak-easy.club/threads/palmetto-bob-cob.45694/unread",
       "source": "Speak-Easy.Club",
-      "first_seen": "2026-12-19T15:56:16-05:00",
-      "last_updated": "2026-12-20T07:38:22.233245+00:00",
+      "first_seen": "2026-12-23T22:16:05-05:00",
+      "last_updated": "2026-12-24T07:38:35.073844+00:00",
       "price_history": [
         {
-          "price": "$600",
-          "date": "2026-12-19T15:56:16-05:00"
-        }
-      ],
-      "tag": "WTS"
-    },
-    {
-      "name": "Nate King Dublin",
-      "price": "$500",
-      "url": "https://speak-easy.club/threads/artisan-pipes-treat-yourself.45681/unread",
-      "source": "Speak-Easy.Club",
-      "first_seen": "2026-12-19T15:56:16-05:00",
-      "last_updated": "2026-12-20T07:38:22.233245+00:00",
-      "price_history": [
-        {
-          "price": "$500",
-          "date": "2026-12-19T15:56:16-05:00"
+          "price": "$67",
+          "date": "2026-12-23T22:16:05-05:00"
         }
       ],
       "tag": "WTS"
@@ -56860,7 +56860,7 @@
     {
       "name": "Martin Romijn Prince",
       "price": "$600",
-      "url": "https://speak-easy.club/threads/artisan-pipes-treat-yourself.45681/unread",
+      "url": "https://speak-easy.club/threads/price-drop-artisan-pipes-treat-yourself.45681/unread",
       "source": "Speak-Easy.Club",
       "first_seen": "2026-12-19T15:56:16-05:00",
       "last_updated": "2026-12-20T07:38:22.233245+00:00",
@@ -56870,12 +56870,12 @@
           "date": "2026-12-19T15:56:16-05:00"
         }
       ],
-      "tag": "WTS"
+      "tag": "SOLD"
     },
     {
       "name": "Nate King Dublin",
       "price": "$500",
-      "url": "https://speak-easy.club/threads/artisan-pipes-treat-yourself.45681/unread",
+      "url": "https://speak-easy.club/threads/price-drop-artisan-pipes-treat-yourself.45681/unread",
       "source": "Speak-Easy.Club",
       "first_seen": "2026-12-19T15:56:16-05:00",
       "last_updated": "2026-12-20T07:38:22.233245+00:00",
@@ -56885,7 +56885,37 @@
           "date": "2026-12-19T15:56:16-05:00"
         }
       ],
-      "tag": "WTS"
+      "tag": "SOLD"
+    },
+    {
+      "name": "Martin Romijn Prince",
+      "price": "$600",
+      "url": "https://speak-easy.club/threads/price-drop-artisan-pipes-treat-yourself.45681/unread",
+      "source": "Speak-Easy.Club",
+      "first_seen": "2026-12-19T15:56:16-05:00",
+      "last_updated": "2026-12-20T07:38:22.233245+00:00",
+      "price_history": [
+        {
+          "price": "$600",
+          "date": "2026-12-19T15:56:16-05:00"
+        }
+      ],
+      "tag": "SOLD"
+    },
+    {
+      "name": "Nate King Dublin",
+      "price": "$500",
+      "url": "https://speak-easy.club/threads/price-drop-artisan-pipes-treat-yourself.45681/unread",
+      "source": "Speak-Easy.Club",
+      "first_seen": "2026-12-19T15:56:16-05:00",
+      "last_updated": "2026-12-20T07:38:22.233245+00:00",
+      "price_history": [
+        {
+          "price": "$500",
+          "date": "2026-12-19T15:56:16-05:00"
+        }
+      ],
+      "tag": "SOLD"
     }
   ],
   "scrape_history": [
@@ -58183,6 +58213,13 @@
       "added": 0,
       "price_changed": 0,
       "total": 2928
+    },
+    {
+      "date": "2026-12-24T07:38:35.073844+00:00",
+      "found": 18,
+      "added": 1,
+      "price_changed": 0,
+      "total": 2929
     }
   ],
   "thread_recheck": {
@@ -58194,7 +58231,8 @@
     "https://speak-easy.club/threads/1d20-25-anniversary-kake-1-2.45678/unread": "2027-01-03T07:38:22.233245+00:00",
     "https://speak-easy.club/threads/artisan-pipes-treat-yourself.45681/unread": "2027-01-03T07:38:22.233245+00:00",
     "https://speak-easy.club/threads/4th-gen-005.45685/unread": "2027-01-05T07:38:20.323699+00:00",
-    "https://speak-easy.club/threads/price-drop-artisan-pipes-treat-yourself.45681/unread": "2027-01-06T07:38:19.338941+00:00"
+    "https://speak-easy.club/threads/price-drop-artisan-pipes-treat-yourself.45681/unread": "2027-01-06T07:38:19.338941+00:00",
+    "https://speak-easy.club/threads/palmetto-bob-cob.45694/unread": "2027-01-07T07:38:35.073844+00:00"
   },
   "thread_recheck_tags": {
     "https://speak-easy.club/threads/brigham-and-peterson.44723/unread": "WTS",
@@ -59162,6 +59200,7 @@
     "https://speak-easy.club/threads/1d20-25-anniversary-kake-1-2.45678/unread": "CLOSED",
     "https://speak-easy.club/threads/artisan-pipes-treat-yourself.45681/unread": "WTS",
     "https://speak-easy.club/threads/4th-gen-005.45685/unread": "WTS",
-    "https://speak-easy.club/threads/price-drop-artisan-pipes-treat-yourself.45681/unread": "SOLD"
+    "https://speak-easy.club/threads/price-drop-artisan-pipes-treat-yourself.45681/unread": "SOLD",
+    "https://speak-easy.club/threads/palmetto-bob-cob.45694/unread": "WTS"
   }
 }
