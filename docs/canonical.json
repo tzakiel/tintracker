@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-24T07:38:51.551795+00:00",
+  "generated": "2026-12-24T17:07:57.158408+00:00",
   "stats": {
-    "total_listings": 11747,
-    "excluded_multipacks": 3556,
+    "total_listings": 11758,
+    "excluded_multipacks": 3559,
     "total_tins": 1764,
     "multi_member_tins": 1031,
     "listings_in_groups": 6979,
@@ -113869,26 +113869,11 @@
               ]
             },
             {
-              "name": "2005 McClelland’s Frog Morton Across the Pond Syrian Latakia - 1 Tin NR BIN $300",
-              "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/244048/",
-              "price": "$340.00",
-              "last_updated": "2026-10-29T16:00:28.041431+00:00",
-              "first_seen": "2026-10-29T13:05:08+00:00",
-              "year": "2005",
-              "price_history": [
-                {
-                  "price": "$340.00",
-                  "date": "2026-10-29T13:05:08+00:00"
-                }
-              ]
-            },
-            {
               "name": "2005 McClelland’s Frog Morton Across the Pond Syrian Latakia - 1 Tin NR BIN $400",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/243320/",
-              "price": "$350.00",
-              "last_updated": "2026-10-28T04:00:26.960310+00:00",
+              "url": "https://tinbids.com/auction/267026/",
+              "price": "$400.00",
+              "last_updated": "2026-12-24T17:00:32.413816+00:00",
               "first_seen": "2026-08-12T12:37:11+00:00",
               "year": "2005",
               "price_history": [
@@ -113903,6 +113888,25 @@
                 {
                   "price": "$350.00",
                   "date": "2026-10-28T04:00:26.960310+00:00"
+                },
+                {
+                  "price": "$400.00",
+                  "date": "2026-12-24T17:00:32.413816+00:00"
+                }
+              ]
+            },
+            {
+              "name": "2005 McClelland’s Frog Morton Across the Pond Syrian Latakia - 1 Tin NR BIN $300",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/244048/",
+              "price": "$340.00",
+              "last_updated": "2026-10-29T16:00:28.041431+00:00",
+              "first_seen": "2026-10-29T13:05:08+00:00",
+              "year": "2005",
+              "price_history": [
+                {
+                  "price": "$340.00",
+                  "date": "2026-10-29T13:05:08+00:00"
                 }
               ]
             },
@@ -128795,7 +128799,7 @@
             {
               "name": "2024 Paladin Black Cherry - 1 Tin NR BIN $30",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/261381/",
+              "url": "https://tinbids.com/auction/266957/",
               "price": "$25.00",
               "last_updated": "2026-10-30T04:00:25.227293+00:00",
               "first_seen": "2026-10-30T01:44:13+00:00",
@@ -183355,6 +183359,7 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "2005 McClelland’s Frog Morton Across the Pond Syrian Latakia - 1 Tin NR BIN $400": "mcclelland|frogmortonacrossthepond",
     "Excellent Sealed Orlik Golden Slice 50g. Tin": "orlik|goldensliced",
     "2018 Smokers’ Haven In-B-Tween Mixture": "smokershaven|inbtweenmixture",
     "Cornell and Diehl: Small Batch - Carolina Red Flake 2026": "cornelldiehl|smallbatchcarolinaredflake",
@@ -184693,7 +184698,6 @@
     "2015 Mac Baren HH Pure Virginia 1.75 - 1 Tin NR BIN $80": "macbaren|hhpurevirginia",
     "---------> PELICAN <-------- no reserve": "butera|pelican",
     "This is the one:  Edgeworth Sliced": "edgeworth|sliced",
-    "2005 McClelland’s Frog Morton Across the Pond Syrian Latakia - 1 Tin NR BIN $400": "mcclelland|frogmortonacrossthepond",
     "2015 MAC BAREN HH BOLD KENTUCKY 1.75 oz. tin": "macbaren|hhboldkentucky",
     "2020 Esoterica Tilbury": "esoterica|tilbury",
     "Erinmore Flake - Sealed 2012 - old style tin - 50G": "erinmore|flake",
