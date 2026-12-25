@@ -56645,7 +56645,7 @@
       "tag": "WTS"
     }
   ],
-  "last_scraped": "2026-12-24T07:38:35.073844+00:00",
+  "last_scraped": "2026-12-25T07:38:19.571815+00:00",
   "latest_scrape": [
     {
       "name": "SpEZ member only price of",
@@ -58218,6 +58218,13 @@
       "date": "2026-12-24T07:38:35.073844+00:00",
       "found": 18,
       "added": 1,
+      "price_changed": 0,
+      "total": 2929
+    },
+    {
+      "date": "2026-12-25T07:38:19.571815+00:00",
+      "found": 18,
+      "added": 0,
       "price_changed": 0,
       "total": 2929
     }
