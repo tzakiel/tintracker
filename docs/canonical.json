@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-24T17:07:57.158408+00:00",
+  "generated": "2026-12-25T05:06:27.698599+00:00",
   "stats": {
-    "total_listings": 11758,
-    "excluded_multipacks": 3559,
+    "total_listings": 11779,
+    "excluded_multipacks": 3562,
     "total_tins": 1764,
     "multi_member_tins": 1031,
     "listings_in_groups": 6979,
@@ -13685,15 +13685,19 @@
             {
               "name": "1 2oz Tin of 2026 Low Country Carolina Christmas Tobacco",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/256794/",
-              "price": "$40.00",
-              "last_updated": "2026-12-03T17:00:32.294113+00:00",
+              "url": "https://tinbids.com/auction/265685/",
+              "price": "$35.00",
+              "last_updated": "2026-12-25T05:00:32.958717+00:00",
               "first_seen": "2026-12-03T13:54:46+00:00",
               "year": "2026",
               "price_history": [
                 {
                   "price": "$40.00",
                   "date": "2026-12-03T13:54:46+00:00"
+                },
+                {
+                  "price": "$35.00",
+                  "date": "2026-12-25T05:00:32.958717+00:00"
                 }
               ]
             }
@@ -183359,6 +183363,7 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "1 2oz Tin of 2026 Low Country Carolina Christmas Tobacco": "cornelldiehl|carolinachristmas",
     "2005 McClelland’s Frog Morton Across the Pond Syrian Latakia - 1 Tin NR BIN $400": "mcclelland|frogmortonacrossthepond",
     "Excellent Sealed Orlik Golden Slice 50g. Tin": "orlik|goldensliced",
     "2018 Smokers’ Haven In-B-Tween Mixture": "smokershaven|inbtweenmixture",
@@ -183707,7 +183712,6 @@
     "50g of Ravenwood SommersEnde - Sold Out Everywhere": "ravenwood|sommersende",
     "Cornell & Diehl Palmetto Balkan - 1 Tin BIN $100": "cornelldiehl|palmettobalkan",
     "Germain's B.K. Flake - 1 Tin NR BIN $85": "jfgermain|bkflake",
-    "1 2oz Tin of 2026 Low Country Carolina Christmas Tobacco": "cornelldiehl|carolinachristmas",
     "Mid 2010's Captain Black Limited Edition Red Sky - 1 Tin NR BIN $35": "captainblack|redsky",
     "Circa 1980 London Dock | 7 Oz Factory Sealed | An American Tobacco Legend with a Taste of Old England": "londondock|londondock",
     "McClelland Wilderness 2016": "mcclelland|wilderness",
