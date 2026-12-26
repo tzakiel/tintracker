@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-26T17:05:50.063639+00:00",
+  "generated": "2026-12-26T18:13:20.305319+00:00",
   "stats": {
-    "total_listings": 11806,
-    "excluded_multipacks": 3563,
+    "total_listings": 11875,
+    "excluded_multipacks": 3579,
     "total_tins": 1764,
     "multi_member_tins": 1031,
     "listings_in_groups": 6979,
@@ -5148,7 +5148,7 @@
             {
               "name": "Brebbia Fugue 50g tin – Year 1993 & Made by McClelland’s",
               "source": "pipestud.com",
-              "url": "https://www.pipestud.com/product/tobacco-tins/brebbia-fugue-50g-tin-year-1993-made-by-mcclellands/",
+              "url": "https://www.pipestud.com/product/tobacco-tins/brebbia-fugue-50g-tin-year-1993-made-by-mcclellands-2/",
               "price": "$75.00",
               "last_updated": "2026-11-07T18:13:33.441945+00:00",
               "first_seen": "2026-11-07T18:13:33.441945+00:00",
@@ -51591,14 +51591,18 @@
               "name": "Ferndown Mild Brown 50g tins – Year 2010",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/ferndown-mild-brown-50g-tins-year-2010/",
-              "price": "$50.00",
-              "last_updated": "2026-12-12T18:29:14.013888+00:00",
+              "price": "$40.00",
+              "last_updated": "2026-12-26T18:13:18.503774+00:00",
               "first_seen": "2026-12-12T18:29:14.013888+00:00",
               "year": "2010",
               "price_history": [
                 {
                   "price": "$50.00",
                   "date": "2026-12-12T18:29:14.013888+00:00"
+                },
+                {
+                  "price": "$40.00",
+                  "date": "2026-12-26T18:13:18.503774+00:00"
                 }
               ]
             }
@@ -55127,7 +55131,7 @@
             {
               "name": "G.L. Pease Cairo 2oz tins – First Year 2000 Production",
               "source": "pipestud.com",
-              "url": "https://www.pipestud.com/product/tobacco-tins/g-l-pease-cairo-2oz-tins-first-year-2000-production/",
+              "url": "https://www.pipestud.com/product/tobacco-tins/g-l-pease-cairo-2oz-tins-first-year-2000-production-2/",
               "price": "$60.00",
               "last_updated": "2026-12-12T18:29:14.013888+00:00",
               "first_seen": "2026-12-12T18:29:14.013888+00:00",
@@ -55930,6 +55934,25 @@
           "quantity": "2oz",
           "members": [
             {
+              "name": "G.L. Pease Original Cumberland W/ The 20-year old Kentucky 2oz tin – Year 2002",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/g-l-pease-original-cumberland-w-the-20-year-old-kentucky-2oz-tin-year-2002/",
+              "price": "$65.00",
+              "last_updated": "2026-12-26T18:13:18.503774+00:00",
+              "first_seen": "2026-10-31T17:13:39.398675+00:00",
+              "year": "2002",
+              "price_history": [
+                {
+                  "price": "$60.00",
+                  "date": "2026-10-31T17:13:39.398675+00:00"
+                },
+                {
+                  "price": "$65.00",
+                  "date": "2026-12-26T18:13:18.503774+00:00"
+                }
+              ]
+            },
+            {
               "name": "G.L. Pease Original Cumberland W/ The 20-year old Kentucky 2oz tins – Years 2002 & 2003",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/g-l-pease-original-cumberland-w-the-20-year-old-kentucky-2oz-tins-years-2002-2003/",
@@ -55956,21 +55979,6 @@
                 {
                   "price": "$60.00",
                   "date": "2026-11-07T18:13:33.441945+00:00"
-                }
-              ]
-            },
-            {
-              "name": "G.L. Pease Original Cumberland W/ The 20-year old Kentucky 2oz tin – Year 2002",
-              "source": "pipestud.com",
-              "url": "https://www.pipestud.com/product/tobacco-tins/g-l-pease-original-cumberland-w-the-20-year-old-kentucky-2oz-tin-year-2002/",
-              "price": "$60.00",
-              "last_updated": "2026-10-31T17:13:39.398675+00:00",
-              "first_seen": "2026-10-31T17:13:39.398675+00:00",
-              "year": "2002",
-              "price_history": [
-                {
-                  "price": "$60.00",
-                  "date": "2026-10-31T17:13:39.398675+00:00"
                 }
               ]
             },
@@ -62791,7 +62799,7 @@
             {
               "name": "G.L. Pease Classic Collection Stratford 2oz tin – First Year 2003 Production",
               "source": "pipestud.com",
-              "url": "https://www.pipestud.com/product/tobacco-tins/g-l-pease-classic-collection-stratford-2oz-tin-first-year-2003-production/",
+              "url": "https://www.pipestud.com/product/tobacco-tins/g-l-pease-classic-collection-stratford-2oz-tin-first-year-2003-production-2/",
               "price": "$60.00",
               "last_updated": "2026-11-07T18:13:33.441945+00:00",
               "first_seen": "2026-07-18T17:13:38.985666+00:00",
@@ -106688,14 +106696,18 @@
               "name": "McClelland’s Personal Reserve Series Blackwoods Flake 100g tin – Year 2011",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-personal-reserve-series-blackwoods-flake-100g-tin-year-2011/",
-              "price": "$135.00",
-              "last_updated": "2026-09-05T17:14:09.712238+00:00",
+              "price": "$140.00",
+              "last_updated": "2026-12-26T18:13:18.503774+00:00",
               "first_seen": "2026-09-05T17:14:09.712238+00:00",
               "year": "2011",
               "price_history": [
                 {
                   "price": "$135.00",
                   "date": "2026-09-05T17:14:09.712238+00:00"
+                },
+                {
+                  "price": "$140.00",
+                  "date": "2026-12-26T18:13:18.503774+00:00"
                 }
               ]
             },
@@ -107192,7 +107204,7 @@
             {
               "name": "McClelland’s Blakeney’s Best Bayou Slice 50g tin – First Year 2005 Production",
               "source": "pipestud.com",
-              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-blakeneys-best-bayou-slice-50g-tin-first-year-2005-production/",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-blakeneys-best-bayou-slice-50g-tin-first-year-2005-production-2/",
               "price": "$75.00",
               "last_updated": "2026-10-10T17:13:34.526548+00:00",
               "first_seen": "2026-10-10T17:13:34.526548+00:00",
@@ -109195,6 +109207,29 @@
               ]
             },
             {
+              "name": "McClelland’s Christmas Cheer 100g tins – Year 2010",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-christmas-cheer-100g-tins-year-2010-4/",
+              "price": "$135.00",
+              "last_updated": "2026-12-26T18:13:18.503774+00:00",
+              "first_seen": "2026-06-20T16:28:47.877864+00:00",
+              "year": "2010",
+              "price_history": [
+                {
+                  "price": "$135.00",
+                  "date": "2026-06-20T16:28:47.877864+00:00"
+                },
+                {
+                  "price": "$130.00",
+                  "date": "2026-07-04T17:13:42.317217+00:00"
+                },
+                {
+                  "price": "$135.00",
+                  "date": "2026-12-26T18:13:18.503774+00:00"
+                }
+              ]
+            },
+            {
               "name": "McClelland’s Christmas Cheer 100g tin – Year 2010",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-christmas-cheer-100g-tin-year-2010/",
@@ -109225,25 +109260,6 @@
                 {
                   "price": "$125.00",
                   "date": "2026-07-18T17:13:38.985666+00:00"
-                }
-              ]
-            },
-            {
-              "name": "McClelland’s Christmas Cheer 100g tins – Year 2010",
-              "source": "pipestud.com",
-              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-christmas-cheer-100g-tins-year-2010-4/",
-              "price": "$130.00",
-              "last_updated": "2026-07-04T17:13:42.317217+00:00",
-              "first_seen": "2026-06-20T16:28:47.877864+00:00",
-              "year": "2010",
-              "price_history": [
-                {
-                  "price": "$135.00",
-                  "date": "2026-06-20T16:28:47.877864+00:00"
-                },
-                {
-                  "price": "$130.00",
-                  "date": "2026-07-04T17:13:42.317217+00:00"
                 }
               ]
             },
@@ -112959,6 +112975,25 @@
               ]
             },
             {
+              "name": "McClelland’s Original Frog Morton 100g tin – Year 2005",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-original-frog-morton-100g-tin-year-2005/",
+              "price": "$140.00",
+              "last_updated": "2026-12-26T18:13:18.503774+00:00",
+              "first_seen": "2026-11-14T18:13:30.731190+00:00",
+              "year": "2005",
+              "price_history": [
+                {
+                  "price": "$135.00",
+                  "date": "2026-11-14T18:13:30.731190+00:00"
+                },
+                {
+                  "price": "$140.00",
+                  "date": "2026-12-26T18:13:18.503774+00:00"
+                }
+              ]
+            },
+            {
               "name": "McClelland’s Original Frog Morton 100g tins – Year 2005",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-original-frog-morton-100g-tins-year-2005/",
@@ -112970,21 +113005,6 @@
                 {
                   "price": "$135.00",
                   "date": "2026-11-28T18:13:32.588253+00:00"
-                }
-              ]
-            },
-            {
-              "name": "McClelland’s Original Frog Morton 100g tin – Year 2005",
-              "source": "pipestud.com",
-              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-original-frog-morton-100g-tin-year-2005/",
-              "price": "$135.00",
-              "last_updated": "2026-11-14T18:13:30.731190+00:00",
-              "first_seen": "2026-11-14T18:13:30.731190+00:00",
-              "year": "2005",
-              "price_history": [
-                {
-                  "price": "$135.00",
-                  "date": "2026-11-14T18:13:30.731190+00:00"
                 }
               ]
             },
@@ -115496,6 +115516,25 @@
               ]
             },
             {
+              "name": "McClelland’s Frog Morton Cellar 100g tins – First Year 2012 Production",
+              "source": "pipestud.com",
+              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-frog-morton-cellar-100g-tins-first-year-2012-production/",
+              "price": "$140.00",
+              "last_updated": "2026-12-26T18:13:18.503774+00:00",
+              "first_seen": "2026-07-04T17:13:42.317217+00:00",
+              "year": "2012",
+              "price_history": [
+                {
+                  "price": "$135.00",
+                  "date": "2026-07-04T17:13:42.317217+00:00"
+                },
+                {
+                  "price": "$140.00",
+                  "date": "2026-12-26T18:13:18.503774+00:00"
+                }
+              ]
+            },
+            {
               "name": "McClelland’s Frog Morton Cellar 100g tin – First Year 2012 Production",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-frog-morton-cellar-100g-tin-first-year-2012-production/",
@@ -115507,21 +115546,6 @@
                 {
                   "price": "$135.00",
                   "date": "2026-07-18T17:13:38.985666+00:00"
-                }
-              ]
-            },
-            {
-              "name": "McClelland’s Frog Morton Cellar 100g tins – First Year 2012 Production",
-              "source": "pipestud.com",
-              "url": "https://www.pipestud.com/product/tobacco-tins/mcclellands-frog-morton-cellar-100g-tins-first-year-2012-production/",
-              "price": "$135.00",
-              "last_updated": "2026-07-04T17:13:42.317217+00:00",
-              "first_seen": "2026-07-04T17:13:42.317217+00:00",
-              "year": "2012",
-              "price_history": [
-                {
-                  "price": "$135.00",
-                  "date": "2026-07-04T17:13:42.317217+00:00"
                 }
               ]
             },
@@ -129448,7 +129472,7 @@
             {
               "name": "PCCA JAZZ 50g tin – Year 1995 & Made by McClelland’s",
               "source": "pipestud.com",
-              "url": "https://www.pipestud.com/product/tobacco-tins/pcca-jazz-50g-tin-year-1995-made-by-mcclellands-2/",
+              "url": "https://www.pipestud.com/product/tobacco-tins/pcca-jazz-50g-tin-year-1995-made-by-mcclellands-3/",
               "price": "$85.00",
               "last_updated": "2026-11-07T18:13:33.441945+00:00",
               "first_seen": "2026-10-17T17:13:45.373780+00:00",
@@ -146915,14 +146939,18 @@
               "name": "Samuel Gawith Cabbie’s Mixture 50g tins – Year 2016",
               "source": "pipestud.com",
               "url": "https://www.pipestud.com/product/tobacco-tins/samuel-gawith-cabbies-mixture-50g-tins-year-2016/",
-              "price": "$50.00",
-              "last_updated": "2026-08-29T17:13:41.194929+00:00",
+              "price": "$40.00",
+              "last_updated": "2026-12-26T18:13:18.503774+00:00",
               "first_seen": "2026-08-29T17:13:41.194929+00:00",
               "year": "2016",
               "price_history": [
                 {
                   "price": "$50.00",
                   "date": "2026-08-29T17:13:41.194929+00:00"
+                },
+                {
+                  "price": "$40.00",
+                  "date": "2026-12-26T18:13:18.503774+00:00"
                 }
               ]
             },
@@ -150549,7 +150577,7 @@
             {
               "name": "Samuel Gawith Limited Edition Hansom Flake 50g tins – Year 2020",
               "source": "pipestud.com",
-              "url": "https://www.pipestud.com/product/tobacco-tins/samuel-gawith-limited-edition-hansom-flake-50g-tins-year-2020/",
+              "url": "https://www.pipestud.com/product/tobacco-tins/samuel-gawith-limited-edition-hansom-flake-50g-tins-year-2020-2/",
               "price": "$45.00",
               "last_updated": "2026-08-15T17:13:34.289812+00:00",
               "first_seen": "2026-08-15T17:13:34.289812+00:00",
@@ -181891,6 +181919,13 @@
     }
   ],
   "name_to_id": {
+    "Ferndown Mild Brown 50g tins – Year 2010": "ferndown|mildbrown",
+    "McClelland’s Original Frog Morton 100g tin – Year 2005": "mcclelland|frogmorton",
+    "G.L. Pease Original Cumberland W/ The 20-year old Kentucky 2oz tin – Year 2002": "glpease|cumberland",
+    "McClelland’s Personal Reserve Series Blackwoods Flake 100g tin – Year 2011": "mcclelland|blackwoodsflake",
+    "Samuel Gawith Cabbie’s Mixture 50g tins – Year 2016": "samuelgawith|cabbiesmixture",
+    "McClelland’s Christmas Cheer 100g tins – Year 2010": "mcclelland|christmascheer",
+    "McClelland’s Frog Morton Cellar 100g tins – First Year 2012 Production": "mcclelland|frogmortonscellar",
     "Balkan by Brebbia Syr. Latakia 50g tin – Year 2007": "brebbia|balkan",
     "Dunhill Nightcap 50g tins – First Year 2005 Orlik Production": "dunhill|nightcap",
     "Von Eicken’s Black & Gold English Blend 2oz tins – 1990’s era": "voneicken|blackgoldmixture",
@@ -181927,7 +181962,6 @@
     "Dan Tobacco’s Syr. Latakia Bill Bailey’s Best Blend – Year 2004": "dantobacco|billbaileysbestblend",
     "Robert McConnell’s Original Red Virginia 50g tin – Year 2001": "robertmcconnell|redvirginia",
     "A&C Petersen Escudo Navy De Luxe 50g tins – Years 2007 & 2008": "stg|escudonavydeluxe",
-    "Ferndown Mild Brown 50g tins – Year 2010": "ferndown|mildbrown",
     "Rattray’s Marlin Flake 50g tin – Year 2005": "rattrays|marlinflake",
     "Dunhill My Mixture 965 in a 50g tin – Year 2006": "dunhill|mymixtureno965",
     "McClelland’s Syr. Latakia Full Balkan 50g tins With Dents – Year 2016": "mcclelland|syrianfullbalkan",
@@ -182059,7 +182093,6 @@
     "Samuel Gawith 1792 Flake 50g tins – Year 2007": "samuelgawith|1792flake",
     "McClelland’s Frog Morton On the Town 100g tins – Year 2003": "mcclelland|frogmortononthetown",
     "McClelland’s Frog Morton On the Town 50g tins – Year 2003": "mcclelland|frogmortononthetown",
-    "McClelland’s Original Frog Morton 100g tin – Year 2005": "mcclelland|frogmorton",
     "McClelland’s Personal Reserve Series Dark Star 100g tin – Year 2005": "mcclelland|darkstar",
     "Rattray’s Marlin Flake 50g tins – Year 2010": "rattrays|marlinflake",
     "Rattray’s Old Gowrie 100g tin – Year 2007": "rattrays|oldgowrie",
@@ -182172,7 +182205,6 @@
     "G.L. Pease Robusto 2oz tin – Year 2002": "glpease|robusto",
     "G.L. Pease & Gawith Hoggarth Original Stonehenge Flake 2oz tin – Year 2001": "glpease|stonehengeflake",
     "McClelland’s Original Red Wax Anniversary 100g tin – Year 2002": "mcclelland|redwaxanniversary",
-    "G.L. Pease Original Cumberland W/ The 20-year old Kentucky 2oz tin – Year 2002": "glpease|cumberland",
     "Germain’s Esoterica And So To Bed 2oz tins – Year 2024": "esoterica|andsotobed",
     "Sobranie of London Balkan Sobranie Original Smoking Mixture 2oz tin – Year 1954": "sobranieoflondon|balkansobranieoriginalsmokingmixture",
     "Sutliff Cringle Flake Holiday Edition 50g tin – Year 2021": "sutliff|cringleflakeholidayedition",
@@ -182666,7 +182698,6 @@
     "McClelland’s CPCC Rich Virginia Ribbon 50g tins – Year 2008": "mcclelland|cpccrichvirginiaribbon",
     "McClelland’s Blakeney’s Best Latakia Flake 50g tin – First Year 2005 Production": "mcclelland|blakeneysbestlatakiaflake",
     "McClelland’s CPCC Rich Virginia Ribbon 50g tins – Year 2012": "mcclelland|cpccrichvirginiaribbon",
-    "McClelland’s Personal Reserve Series Blackwoods Flake 100g tin – Year 2011": "mcclelland|blackwoodsflake",
     "McClelland’s No. 25 Matured Virginia 100g tin – Year 2012": "mcclelland|no25maturedvirginia",
     "Fribourg & Treyer Cut Virginia Plug 50g tins – Year 2013": "fribourgtreyer|cutvirginiaplug",
     "Reiner’s Blend No. 71, Long Golden Flake 100g tin – Year 2009": "reiner|longgoldenflake",
@@ -182731,7 +182762,6 @@
     "Germain’s King Charles Smoking Mixture 50g tin – Year 2015": "jfgermain|kingcharlesmixture",
     "Germain’s Royal Jersey Cavendish & Virginia 50g tin – Year 2018": "jfgermain|royaljerseycavendishvirginia",
     "Germain’s Esoterica Tilbury 2oz tin – Year 2013": "esoterica|tilbury",
-    "Samuel Gawith Cabbie’s Mixture 50g tins – Year 2016": "samuelgawith|cabbiesmixture",
     "Reiner’s Blend No. 71, Long Golden Flake 100g tin – Year 2016": "reiner|longgoldenflake",
     "Mac Baren HH Vintage Syr. Latakia 3-1/2oz tins – Year 2017": "macbaren|hhvintagesyrian",
     "Rattray’s Hal O’ The Wynd 100g tin – Year 2015": "rattrays|halothewynd",
@@ -183204,7 +183234,6 @@
     "Savinelli Mr. G Black Cavendish 50g tins – 1980’s era and Made by Mac Baren": "savinelli|mrgblackcavendish",
     "Robert McConnell’s Original Oriental 50g tins – Year 1992": "robertmcconnell|oriental",
     "Samuel Gawith Black XX 50g tins – Year 2017": "samuelgawith|blackxx",
-    "McClelland’s Christmas Cheer 100g tins – Year 2010": "mcclelland|christmascheer",
     "Wessex Curley Cut Virginia & Perique 50g tin – Year 2012": "wessex|curlycutvirginiaperique",
     "Mac Baren’s Stockton Spun Cut 100g  tins – Year 2023": "macbaren|stocktonspuncut",
     "G.L. Pease Classic Collection Stratford 2oz tin – Year 2004": "glpease|stratford",
@@ -183223,7 +183252,6 @@
     "Peterson’s Murray’s era University Flake 50g tin – Year 2002": "peterson|universityflake",
     "Peterson’s Irish Flake 50g tins – Year 2016": "peterson|irishflake",
     "Peterson’s University Flake 50g tin – Year 2014": "peterson|universityflake",
-    "McClelland’s Frog Morton Cellar 100g tins – First Year 2012 Production": "mcclelland|frogmortonscellar",
     "G.L. Pease Old London Series Temple Bar 2oz tin – First Year 2016 Production": "glpease|templebar",
     "McClelland’s Frog Morton Cellar 50g tin – First Year 2012 Production": "mcclelland|frogmortonscellar",
     "McClelland’s Original Frog Morton 100g tins – Years 2007 & 2009": "mcclelland|frogmorton",
