@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-25T17:06:46.737259+00:00",
+  "generated": "2026-12-26T05:06:42.973579+00:00",
   "stats": {
-    "total_listings": 11784,
-    "excluded_multipacks": 3562,
+    "total_listings": 11803,
+    "excluded_multipacks": 3563,
     "total_tins": 1764,
     "multi_member_tins": 1031,
     "listings_in_groups": 6979,
@@ -25111,7 +25111,7 @@
             {
               "name": "2026 Sun Bear Bourbon Cask",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/217036/",
+              "url": "https://tinbids.com/auction/265967/",
               "price": "$39.00",
               "last_updated": "2026-08-14T16:00:26.096558+00:00",
               "first_seen": "2026-08-14T12:45:28+00:00",
@@ -45065,9 +45065,9 @@
             {
               "name": "Esoterica Dorchester",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/261800/",
-              "price": "$485.00",
-              "last_updated": "2026-12-14T05:00:31.423014+00:00",
+              "url": "https://tinbids.com/auction/267418/",
+              "price": "$125.00",
+              "last_updated": "2026-12-26T05:00:30.833445+00:00",
               "first_seen": "2026-07-31T18:51:54+00:00",
               "year": "",
               "price_history": [
@@ -45094,6 +45094,10 @@
                 {
                   "price": "$485.00",
                   "date": "2026-12-14T05:00:31.423014+00:00"
+                },
+                {
+                  "price": "$125.00",
+                  "date": "2026-12-26T05:00:30.833445+00:00"
                 }
               ]
             },
@@ -183367,6 +183371,7 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Esoterica Dorchester": "esoterica|dorchester",
     "Ravenwood Frog Morton's Chalet - 50g": "ravenwood|frogmortonschalet",
     "1 2oz Tin of 2026 Low Country Carolina Christmas Tobacco": "cornelldiehl|carolinachristmas",
     "2005 McClelland’s Frog Morton Across the Pond Syrian Latakia - 1 Tin NR BIN $400": "mcclelland|frogmortonacrossthepond",
@@ -183404,7 +183409,6 @@
     "Dunhill Ye Olde Signe 50 g 2017 *Discontinued*": "dunhill|yeoldesigne",
     "Dunhill Three Year Matured Virginia 50 gm 2017 *Discontinued*": "dunhill|threeyearsmaturedvirginia",
     "McClelland Blackwoods Flake 100g (2014)": "mcclelland|blackwoodsflake",
-    "Esoterica Dorchester": "esoterica|dorchester",
     "Dunhill bb 1938": "dunhill|mymixturebb1938",
     "Dunhill Nightcap 2017": "dunhill|nightcap",
     "McClelland St. James Woods 100g unopened tin": "mcclelland|stjameswoods",
