@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-27T07:38:44.264074+00:00",
+  "generated": "2026-12-27T17:08:15.686337+00:00",
   "stats": {
-    "total_listings": 11894,
-    "excluded_multipacks": 3580,
+    "total_listings": 11902,
+    "excluded_multipacks": 3581,
     "total_tins": 1764,
     "multi_member_tins": 1031,
     "listings_in_groups": 6979,
@@ -20420,7 +20420,7 @@
             {
               "name": "Cornell & Diehl Palmetto Balkan - 1 Tin BIN $100",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/265038/",
+              "url": "https://tinbids.com/auction/267638/",
               "price": "$100.00",
               "last_updated": "2026-12-03T17:00:32.294113+00:00",
               "first_seen": "2026-06-28T13:55:26+00:00",
@@ -137597,15 +137597,19 @@
             {
               "name": "2018 Rattray's Old Gowrie - 1.75 ounces NR BIN $35",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/259755/",
-              "price": "$30.00",
-              "last_updated": "2026-11-30T17:00:28.816248+00:00",
+              "url": "https://tinbids.com/auction/267603/",
+              "price": "$35.00",
+              "last_updated": "2026-12-27T17:00:49.655728+00:00",
               "first_seen": "2026-11-30T14:47:46+00:00",
               "year": "2018",
               "price_history": [
                 {
                   "price": "$30.00",
                   "date": "2026-11-30T14:47:46+00:00"
+                },
+                {
+                  "price": "$35.00",
+                  "date": "2026-12-27T17:00:49.655728+00:00"
                 }
               ]
             }
@@ -183447,6 +183451,7 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "2018 Rattray's Old Gowrie - 1.75 ounces NR BIN $35": "rattrays|oldgowrie",
     "Salty Dogs : A VaPer 50g": "dantobacco|saltydogs",
     "Very Nice Sealed 2018 Dunhill My Mixture 965 50g. Tin": "dunhill|mymixtureno965",
     "Proper English by Peter Stokkebye, full jar and 11 oz tobacco weight approx": "peterstokkebye|properenglish",
@@ -183863,7 +183868,6 @@
     "Samuel Gawith Full Virginia": "samuelgawith|fullvirginiaflake",
     "Sun Bear Bourbon Cask": "cornelldiehl|sunbearbourboncask",
     "G. L. Pease Haddo’s Delight 2001 NR": "glpease|haddosdelight",
-    "2018 Rattray's Old Gowrie - 1.75 ounces NR BIN $35": "rattrays|oldgowrie",
     "2009 McClelland’s Christmas Cheer - 1 Tin NR BIN $225": "mcclelland|christmascheer",
     "2008 Dunhill Light Flake": "dunhill|lightflake",
     "2008 Dunhill Early Morning Pipe": "dunhill|earlymorningpipe",
