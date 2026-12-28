@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-28T07:38:44.332554+00:00",
+  "generated": "2026-12-28T17:07:27.915724+00:00",
   "stats": {
-    "total_listings": 11947,
-    "excluded_multipacks": 3585,
+    "total_listings": 11953,
+    "excluded_multipacks": 3587,
     "total_tins": 1764,
     "multi_member_tins": 1031,
     "listings_in_groups": 6979,
@@ -39944,9 +39944,9 @@
             {
               "name": "1980's Dunhill Standard Mixture Medium 100 Gram Tin",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/266438/",
-              "price": "$225.00",
-              "last_updated": "2026-10-04T16:00:24.568071+00:00",
+              "url": "https://tinbids.com/auction/267045/",
+              "price": "$250.00",
+              "last_updated": "2026-12-28T17:00:38.141874+00:00",
               "first_seen": "2026-07-01T13:47:24+00:00",
               "year": "1980",
               "price_history": [
@@ -39957,6 +39957,10 @@
                 {
                   "price": "$225.00",
                   "date": "2026-10-04T16:00:24.568071+00:00"
+                },
+                {
+                  "price": "$250.00",
+                  "date": "2026-12-28T17:00:38.141874+00:00"
                 }
               ]
             }
@@ -183463,6 +183467,7 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "1980's Dunhill Standard Mixture Medium 100 Gram Tin": "dunhill|standardmixturemedium",
     "Salty Dogs : A VaPer 50g": "dantobacco|saltydogs",
     "2007 Escudo Navy De Luxe": "stg|escudonavydeluxe",
     "HU - Haymaker - 50g": "hutobacco|haymaker",
@@ -185370,7 +185375,6 @@
     "Cornell & Diehl Sun Bear Navy Cask (2025)": "cornelldiehl|sunbearnavycask",
     "Cornell & Diehl Sun Bear Tupelo (2023)": "cornelldiehl|sunbeartupelo",
     "Cornell & Diehl Sun Bear Black Locust (2024)": "cornelldiehl|sunbearblacklocust",
-    "1980's Dunhill Standard Mixture Medium 100 Gram Tin": "dunhill|standardmixturemedium",
     "Presbyterian Mixture": "macbaren|presbyterianmixture",
     "2014 Peter Heinrich's Dark Strong 7 Ounce Tin- The Original!": "peterheinrichs|darkstrong",
     "2020 Mac Baren's HH Rustica Flake- 3-1/2 Ounce Tin": "macbaren|hhrustica",
