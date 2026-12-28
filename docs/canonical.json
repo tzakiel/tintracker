@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-27T17:08:15.686337+00:00",
+  "generated": "2026-12-28T05:16:14.118998+00:00",
   "stats": {
-    "total_listings": 11902,
-    "excluded_multipacks": 3581,
+    "total_listings": 11947,
+    "excluded_multipacks": 3585,
     "total_tins": 1764,
     "multi_member_tins": 1031,
     "listings_in_groups": 6979,
@@ -29759,9 +29759,9 @@
             {
               "name": "Salty Dogs : A VaPer 50g",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/266255/",
-              "price": "$45.00",
-              "last_updated": "2026-12-27T05:00:48.046726+00:00",
+              "url": "https://tinbids.com/auction/266446/",
+              "price": "$50.00",
+              "last_updated": "2026-12-28T05:00:45.753637+00:00",
               "first_seen": "2026-10-21T12:10:27+00:00",
               "year": "",
               "price_history": [
@@ -29776,6 +29776,10 @@
                 {
                   "price": "$45.00",
                   "date": "2026-12-27T05:00:48.046726+00:00"
+                },
+                {
+                  "price": "$50.00",
+                  "date": "2026-12-28T05:00:45.753637+00:00"
                 }
               ]
             }
@@ -35340,7 +35344,7 @@
             {
               "name": "2008 Dunhill Early Morning Pipe",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/255462/",
+              "url": "https://tinbids.com/auction/266545/",
               "price": "$75.00",
               "last_updated": "2026-11-30T05:00:31.907686+00:00",
               "first_seen": "2026-11-22T23:31:02+00:00",
@@ -71482,7 +71486,7 @@
             {
               "name": "El Nino by Hearth and Home 2016 Sealed 1.5 Ounce 42 gram Tin",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/252712/",
+              "url": "https://tinbids.com/auction/266780/",
               "price": "$25.00",
               "last_updated": "2026-11-22T05:00:24.171383+00:00",
               "first_seen": "2026-11-22T01:23:59+00:00",
@@ -75451,6 +75455,29 @@
           "quantity": "50g",
           "members": [
             {
+              "name": "HU - Haymaker - 50g",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/266873/",
+              "price": "$45.00",
+              "last_updated": "2026-12-28T05:00:45.753637+00:00",
+              "first_seen": "2026-08-24T01:38:17+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$64.00",
+                  "date": "2026-08-24T01:38:17+00:00"
+                },
+                {
+                  "price": "$70.00",
+                  "date": "2026-09-06T16:00:23.036865+00:00"
+                },
+                {
+                  "price": "$45.00",
+                  "date": "2026-12-28T05:00:45.753637+00:00"
+                }
+              ]
+            },
+            {
               "name": "HU - Haymaker - 50g - (German Market) - RARE FIND",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/248193/",
@@ -75462,25 +75489,6 @@
                 {
                   "price": "$50.00",
                   "date": "2026-10-28T21:47:39+00:00"
-                }
-              ]
-            },
-            {
-              "name": "HU - Haymaker - 50g",
-              "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/225180/",
-              "price": "$70.00",
-              "last_updated": "2026-09-06T16:00:23.036865+00:00",
-              "first_seen": "2026-08-24T01:38:17+00:00",
-              "year": "",
-              "price_history": [
-                {
-                  "price": "$64.00",
-                  "date": "2026-08-24T01:38:17+00:00"
-                },
-                {
-                  "price": "$70.00",
-                  "date": "2026-09-06T16:00:23.036865+00:00"
                 }
               ]
             },
@@ -160715,9 +160723,9 @@
             {
               "name": "2007 Escudo Navy De Luxe",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/264393/",
-              "price": "$121.00",
-              "last_updated": "2026-12-21T05:00:34.727483+00:00",
+              "url": "https://tinbids.com/auction/266549/",
+              "price": "$106.00",
+              "last_updated": "2026-12-28T05:00:45.753637+00:00",
               "first_seen": "2026-11-22T23:37:04+00:00",
               "year": "2007",
               "price_history": [
@@ -160740,6 +160748,10 @@
                 {
                   "price": "$121.00",
                   "date": "2026-12-21T05:00:34.727483+00:00"
+                },
+                {
+                  "price": "$106.00",
+                  "date": "2026-12-28T05:00:45.753637+00:00"
                 }
               ]
             },
@@ -183451,8 +183463,10 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
-    "2018 Rattray's Old Gowrie - 1.75 ounces NR BIN $35": "rattrays|oldgowrie",
     "Salty Dogs : A VaPer 50g": "dantobacco|saltydogs",
+    "2007 Escudo Navy De Luxe": "stg|escudonavydeluxe",
+    "HU - Haymaker - 50g": "hutobacco|haymaker",
+    "2018 Rattray's Old Gowrie - 1.75 ounces NR BIN $35": "rattrays|oldgowrie",
     "Very Nice Sealed 2018 Dunhill My Mixture 965 50g. Tin": "dunhill|mymixtureno965",
     "Proper English by Peter Stokkebye, full jar and 11 oz tobacco weight approx": "peterstokkebye|properenglish",
     "Smoker’s Haven, Exotique (from 2013), 50 gr sealed tin": "smokershaven|exotiquemixture",
@@ -183474,7 +183488,6 @@
     "Early 2020's Sutliff Rum Raisin - 1lb Bag NR BIN $40": "sutliff|rumraisin",
     "GL Pease 25th Anniversary Silver Jubilee": "glpease|25thanniversary",
     "2008 Crop McCranie’s Red Ribbon 2012 Tin Date": "mccranies|redribbon",
-    "2007 Escudo Navy De Luxe": "stg|escudonavydeluxe",
     "2008 Dunhill The \"Royal Yacht\" Mixture": "dunhill|royalyacht",
     "DUNHILL   THE APERITIF": "dunhill|aperitif",
     "2008 Mac Baren HH Acadian Perique": "macbaren|hhacadianperique",
@@ -186021,7 +186034,6 @@
     "72 Hour Auction - 2013 Capstan Yellow – Gold Navy Cut Ready Rubbed – Vintage Aged Pipe Tobacco": "macbaren|capstanyellow",
     "72 Hour Auction - 2019 Peterson Irish Flake – 50g – Sealed Aged Pipe Tobacco": "peterson|irishflake",
     "2010 Sasieni Balkan Sobranie. Original Formula.": "jfgermain|balkansobranie",
-    "HU - Haymaker - 50g": "hutobacco|haymaker",
     "SYRIAN! 2017 Ashton Artisan's Blend 50g": "ashton|artisansblend",
     "2014 Samuel Gawith Squadron Leader 50g": "samuelgawith|squadronleader",
     "2022 Cornell & Diehl Anthology 1992-2022. 30 years 2oz tin": "cornelldiehl|anthology2022",
