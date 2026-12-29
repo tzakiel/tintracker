@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28T17:07:27.915724+00:00",
+  "generated": "2026-12-29T05:07:51.398041+00:00",
   "stats": {
-    "total_listings": 11953,
+    "total_listings": 11976,
     "excluded_multipacks": 3587,
     "total_tins": 1764,
     "multi_member_tins": 1031,
@@ -45085,9 +45085,9 @@
             {
               "name": "Esoterica Dorchester",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/267418/",
-              "price": "$125.00",
-              "last_updated": "2026-12-26T05:00:30.833445+00:00",
+              "url": "https://tinbids.com/auction/267232/",
+              "price": "$460.00",
+              "last_updated": "2026-12-29T05:00:47.359576+00:00",
               "first_seen": "2026-07-31T18:51:54+00:00",
               "year": "",
               "price_history": [
@@ -45118,6 +45118,10 @@
                 {
                   "price": "$125.00",
                   "date": "2026-12-26T05:00:30.833445+00:00"
+                },
+                {
+                  "price": "$460.00",
+                  "date": "2026-12-29T05:00:47.359576+00:00"
                 }
               ]
             },
@@ -87223,15 +87227,19 @@
             {
               "name": "2015 Lane Limited Medal of Valor",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/213751/",
-              "price": "$35.00",
-              "last_updated": "2026-08-10T16:00:29.779954+00:00",
+              "url": "https://tinbids.com/auction/267053/",
+              "price": "$36.00",
+              "last_updated": "2026-12-29T05:00:47.359576+00:00",
               "first_seen": "2026-08-10T15:05:40+00:00",
               "year": "2015",
               "price_history": [
                 {
                   "price": "$35.00",
                   "date": "2026-08-10T15:05:40+00:00"
+                },
+                {
+                  "price": "$36.00",
+                  "date": "2026-12-29T05:00:47.359576+00:00"
                 }
               ]
             }
@@ -183467,6 +183475,8 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Esoterica Dorchester": "esoterica|dorchester",
+    "2015 Lane Limited Medal of Valor": "lanelimited|medalofhonor",
     "1980's Dunhill Standard Mixture Medium 100 Gram Tin": "dunhill|standardmixturemedium",
     "Salty Dogs : A VaPer 50g": "dantobacco|saltydogs",
     "2007 Escudo Navy De Luxe": "stg|escudonavydeluxe",
@@ -183482,7 +183492,6 @@
     "Golden Age, discontinued from Sutliff tobacco co, 1.5 oz sealed tin": "sutliff|goldenage",
     "McClelland, British Woods, 100 gr sealed tin (2002)": "mcclelland|britishwoods",
     "Bosphorous Cruise, discontinued from Sutliff tobacco co, 1.5 oz sealed tin": "sutliff|bosphoruscruise",
-    "Esoterica Dorchester": "esoterica|dorchester",
     "Ravenwood Frog Morton's Chalet - 50g": "ravenwood|frogmortonschalet",
     "1 2oz Tin of 2026 Low Country Carolina Christmas Tobacco": "cornelldiehl|carolinachristmas",
     "2005 McClelland’s Frog Morton Across the Pond Syrian Latakia - 1 Tin NR BIN $400": "mcclelland|frogmortonacrossthepond",
@@ -186802,7 +186811,6 @@
     "2002 McClelland Frog Morton - 1 Tin NR BIN $240": "mcclelland|frogmorton",
     "Maestro Puccini 2oz Pipe Tobacco": "toscano|maestropuccini",
     "Dan Tobacco Hamborger Veermaster 50g Pipe Tobacco": "dantobacco|hamborgerveermaster",
-    "2015 Lane Limited Medal of Valor": "lanelimited|medalofhonor",
     "HU Janneman Flake 100g Pipe Tobacco": "hutobacco|jannemanflake",
     "2016 McClelland's Wilderness": "mcclelland|wilderness",
     "Dunhill Mixture Baby's Bottom 50g Tin": "dunhill|babysbottom",
