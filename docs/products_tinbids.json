@@ -1,6 +1,66 @@
 {
   "products": [
     {
+      "name": "Captain Black Grape 12 Oz. Tin",
+      "price": "$150.00",
+      "url": "https://tinbids.com/auction/268718/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-24T04:19:01+00:00",
+      "last_updated": "2026-12-29T17:00:35.883023+00:00",
+      "price_history": [
+        {
+          "price": "$175.00",
+          "date": "2026-12-24T04:19:01+00:00"
+        },
+        {
+          "price": "$150.00",
+          "date": "2026-12-29T17:00:35.883023+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Astleys No. 109 (2020) x 4",
+      "price": "$200.00",
+      "url": "https://tinbids.com/auction/267309/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-29T05:10:07+00:00",
+      "last_updated": "2026-12-29T17:00:35.883023+00:00",
+      "price_history": [
+        {
+          "price": "$200.00",
+          "date": "2026-12-29T05:10:07+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Balkan Sobranie Vintage 2016 sealed Tins",
+      "price": "$400.00",
+      "url": "https://tinbids.com/auction/267584/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-29T06:18:46+00:00",
+      "last_updated": "2026-12-29T17:00:35.883023+00:00",
+      "price_history": [
+        {
+          "price": "$400.00",
+          "date": "2026-12-29T06:18:46+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Esoterica Sampler",
+      "price": "$505.00",
+      "url": "https://tinbids.com/auction/268732/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-29T15:05:14+00:00",
+      "last_updated": "2026-12-29T17:00:35.883023+00:00",
+      "price_history": [
+        {
+          "price": "$505.00",
+          "date": "2026-12-29T15:05:14+00:00"
+        }
+      ]
+    },
+    {
       "name": "Esoterica Dorchester",
       "price": "$460.00",
       "url": "https://tinbids.com/auction/267232/",
@@ -3442,20 +3502,6 @@
         {
           "price": "$80.00",
           "date": "2026-12-24T03:05:07+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Captain Black Grape 12 Oz. Tin",
-      "price": "$175.00",
-      "url": "https://tinbids.com/auction/267454/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-12-24T04:19:01+00:00",
-      "last_updated": "2026-12-24T05:00:31.233273+00:00",
-      "price_history": [
-        {
-          "price": "$175.00",
-          "date": "2026-12-24T04:19:01+00:00"
         }
       ]
     },
@@ -107888,8 +107934,68 @@
       ]
     }
   ],
-  "last_scraped": "2026-12-29T05:00:47.359576+00:00",
+  "last_scraped": "2026-12-29T17:00:35.883023+00:00",
   "latest_scrape": [
+    {
+      "name": "Captain Black Grape 12 Oz. Tin",
+      "price": "$150.00",
+      "url": "https://tinbids.com/auction/268718/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-24T04:19:01+00:00",
+      "last_updated": "2026-12-29T17:00:35.883023+00:00",
+      "price_history": [
+        {
+          "price": "$175.00",
+          "date": "2026-12-24T04:19:01+00:00"
+        },
+        {
+          "price": "$150.00",
+          "date": "2026-12-29T17:00:35.883023+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Astleys No. 109 (2020) x 4",
+      "price": "$200.00",
+      "url": "https://tinbids.com/auction/267309/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-29T05:10:07+00:00",
+      "last_updated": "2026-12-29T17:00:35.883023+00:00",
+      "price_history": [
+        {
+          "price": "$200.00",
+          "date": "2026-12-29T05:10:07+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Balkan Sobranie Vintage 2016 sealed Tins",
+      "price": "$400.00",
+      "url": "https://tinbids.com/auction/267584/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-29T06:18:46+00:00",
+      "last_updated": "2026-12-29T17:00:35.883023+00:00",
+      "price_history": [
+        {
+          "price": "$400.00",
+          "date": "2026-12-29T06:18:46+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Esoterica Sampler",
+      "price": "$505.00",
+      "url": "https://tinbids.com/auction/268732/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-29T15:05:14+00:00",
+      "last_updated": "2026-12-29T17:00:35.883023+00:00",
+      "price_history": [
+        {
+          "price": "$505.00",
+          "date": "2026-12-29T15:05:14+00:00"
+        }
+      ]
+    },
     {
       "name": "Esoterica Dorchester",
       "price": "$460.00",
@@ -111332,20 +111438,6 @@
         {
           "price": "$80.00",
           "date": "2026-12-24T03:05:07+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Captain Black Grape 12 Oz. Tin",
-      "price": "$175.00",
-      "url": "https://tinbids.com/auction/267454/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-12-24T04:19:01+00:00",
-      "last_updated": "2026-12-24T05:00:31.233273+00:00",
-      "price_history": [
-        {
-          "price": "$175.00",
-          "date": "2026-12-24T04:19:01+00:00"
         }
       ]
     },
@@ -215920,26 +216012,6 @@
       "date_end": "2027-01-01 01:42:37"
     },
     {
-      "url": "https://tinbids.com/auction/267307/",
-      "name": "McClelland PCCA Boston 1776 1993 NR",
-      "date_end": "2026-12-29 05:09:42"
-    },
-    {
-      "url": "https://tinbids.com/auction/267308/",
-      "name": "Dunhill My Mixture: Mr. Alfred’s Own 1990-1995 NR",
-      "date_end": "2026-12-29 05:10:02"
-    },
-    {
-      "url": "https://tinbids.com/auction/267309/",
-      "name": "Astleys No. 109 (2020) x 4",
-      "date_end": "2026-12-29 05:10:07"
-    },
-    {
-      "url": "https://tinbids.com/auction/267311/",
-      "name": "Dunhill My Mixture: #1167 1990-1995 NR",
-      "date_end": "2026-12-29 05:10:19"
-    },
-    {
       "url": "https://tinbids.com/auction/267326/",
       "name": "Mac Baren Latakia Flake",
       "date_end": "2026-12-29 17:47:47"
@@ -216358,11 +216430,6 @@
       "url": "https://tinbids.com/auction/267580/",
       "name": "Watch City The Nutcracker 2026 – 8oz",
       "date_end": "2026-12-31 01:15:23"
-    },
-    {
-      "url": "https://tinbids.com/auction/267584/",
-      "name": "Balkan Sobranie Vintage 2016 sealed Tins",
-      "date_end": "2026-12-29 06:18:46"
     },
     {
       "url": "https://tinbids.com/auction/267586/",
@@ -217015,21 +217082,6 @@
       "date_end": "2027-01-01 16:03:01"
     },
     {
-      "url": "https://tinbids.com/auction/267903/",
-      "name": "2016 McClelland’s Frog Morton Across the Pond Syrian Latakia - 1 Tin NR BIN $400",
-      "date_end": "2026-12-29 03:00:47"
-    },
-    {
-      "url": "https://tinbids.com/auction/267904/",
-      "name": "2014 McClelland Frog Morton Original 50g - 1 Tin NR BIN $175",
-      "date_end": "2026-12-29 03:01:35"
-    },
-    {
-      "url": "https://tinbids.com/auction/267907/",
-      "name": "1998 Butera's Royal Vintage Latakia No. 1 - 1 Tin NR BIN $125",
-      "date_end": "2026-12-29 03:03:54"
-    },
-    {
       "url": "https://tinbids.com/auction/267875/",
       "name": "Esoterica Tobacciana Margate 2oz tin",
       "date_end": "2026-12-30 21:48:31"
@@ -217113,11 +217165,6 @@
       "url": "https://tinbids.com/auction/267897/",
       "name": "2024 ROBERT McCONNELL SCOTTISH FLAKE 50g tin",
       "date_end": "2027-01-02 01:12:30"
-    },
-    {
-      "url": "https://tinbids.com/auction/267912/",
-      "name": "GL Pease Union Square 2011",
-      "date_end": "2026-12-29 06:48:11"
     },
     {
       "url": "https://tinbids.com/auction/267932/",
@@ -218860,16 +218907,6 @@
       "date_end": "2027-01-04 04:41:25"
     },
     {
-      "url": "https://tinbids.com/auction/268718/",
-      "name": "Captain Black Grape 12 Oz. Tin",
-      "date_end": "2026-12-29 14:35:49"
-    },
-    {
-      "url": "https://tinbids.com/auction/268732/",
-      "name": "Esoterica Sampler",
-      "date_end": "2026-12-29 15:05:14"
-    },
-    {
       "url": "https://tinbids.com/auction/268482/",
       "name": "2 Tins of 2026 Cornell & Diehl Carolina Red Flake tobacco 2oz/ea.",
       "date_end": "2027-01-03 21:08:53"
@@ -219508,6 +219545,111 @@
       "url": "https://tinbids.com/auction/268993/",
       "name": "2025 Rattray's Black Mallory 1 Pound",
       "date_end": "2027-01-08 02:22:25"
+    },
+    {
+      "url": "https://tinbids.com/auction/269032/",
+      "name": "Mac Baren Burley London ‘24 Full Sleeve",
+      "date_end": "2026-12-30 05:55:59"
+    },
+    {
+      "url": "https://tinbids.com/auction/269102/",
+      "name": "2016 McClelland’s Frog Morton Across the Pond Syrian Latakia - 1 Tin NR BIN $400",
+      "date_end": "2027-01-01 15:44:56"
+    },
+    {
+      "url": "https://tinbids.com/auction/269103/",
+      "name": "GL Pease Union Square 2011",
+      "date_end": "2027-01-01 16:52:56"
+    },
+    {
+      "url": "https://tinbids.com/auction/269041/",
+      "name": "2022 KBV Ken Byron Ventures Mr. Christian's Scare O'Matic",
+      "date_end": "2027-01-03 14:00:52"
+    },
+    {
+      "url": "https://tinbids.com/auction/269096/",
+      "name": "2018 Dunhill Elizabethan Mixture",
+      "date_end": "2027-01-03 14:34:45"
+    },
+    {
+      "url": "https://tinbids.com/auction/269042/",
+      "name": "Sutliff Pipe Force Episode II",
+      "date_end": "2027-01-05 14:12:42"
+    },
+    {
+      "url": "https://tinbids.com/auction/269045/",
+      "name": "Wessex Brigade Classic Virginia with Perique",
+      "date_end": "2027-01-05 14:14:13"
+    },
+    {
+      "url": "https://tinbids.com/auction/269048/",
+      "name": "Fribourg & Treyer Vintage",
+      "date_end": "2027-01-05 14:15:09"
+    },
+    {
+      "url": "https://tinbids.com/auction/269052/",
+      "name": "1980's Robert McConnell Red Virginia",
+      "date_end": "2027-01-05 14:16:00"
+    },
+    {
+      "url": "https://tinbids.com/auction/269061/",
+      "name": "Mac Baren HH Latakia Flake",
+      "date_end": "2027-01-05 14:24:01"
+    },
+    {
+      "url": "https://tinbids.com/auction/269064/",
+      "name": "Capstan Gold Navy Cut",
+      "date_end": "2027-01-05 14:25:06"
+    },
+    {
+      "url": "https://tinbids.com/auction/269067/",
+      "name": "Capstan Gold Navy Cut",
+      "date_end": "2027-01-05 14:26:44"
+    },
+    {
+      "url": "https://tinbids.com/auction/269070/",
+      "name": "Cornell & Diehl Small Batch: Midnight Orchard",
+      "date_end": "2027-01-05 14:28:35"
+    },
+    {
+      "url": "https://tinbids.com/auction/269075/",
+      "name": "Toscano Maestro Puccini Limited Edition",
+      "date_end": "2027-01-05 14:29:41"
+    },
+    {
+      "url": "https://tinbids.com/auction/269079/",
+      "name": "Cornell & Diehl Small Batch: Sun Bear Bourbon Cask",
+      "date_end": "2027-01-05 14:31:10"
+    },
+    {
+      "url": "https://tinbids.com/auction/269084/",
+      "name": "Cornell & Diehl Small Batch: Fires on the Levee 2026",
+      "date_end": "2027-01-05 14:33:04"
+    },
+    {
+      "url": "https://tinbids.com/auction/269092/",
+      "name": "Cornell & Diehl Small Batch: Firebird Flake",
+      "date_end": "2027-01-05 14:34:01"
+    },
+    {
+      "url": "https://tinbids.com/auction/269097/",
+      "name": "Cornell & Diehl Small Batch: Eight State Burley",
+      "date_end": "2027-01-05 14:35:21"
+    },
+    {
+      "url": "https://tinbids.com/auction/269104/",
+      "name": "Mac Baren Royal Twist Deluxe Roll Cake 2021 - 3.5oz",
+      "date_end": "2027-01-05 16:55:00"
+    },
+    {
+      "url": "https://tinbids.com/auction/269036/",
+      "name": "Sutliff - Seattle Pipe Club Plum Pudding Bourbon Barrel Aged - 2 Tin Lot",
+      "date_end": "2027-01-08 10:22:59"
+    },
+    {
+      "url": "https://tinbids.com/auction/269037/",
+      "name": "Sutliff - John Cotton's Double Pressed Kentucky - 2 Tin Lot",
+      "date_end": "2027-01-08 10:23:19"
     }
   ],
   "scrape_history": [
@@ -222163,6 +222305,13 @@
       "added": 23,
       "price_changed": 8,
       "total": 7294
+    },
+    {
+      "date": "2026-12-29T17:00:35.883023+00:00",
+      "found": 4,
+      "added": 3,
+      "price_changed": 1,
+      "total": 7297
     }
   ]
 }
