@@ -56649,8 +56649,98 @@
       "tag": "WTS"
     }
   ],
-  "last_scraped": "2026-12-29T07:38:24.785638+00:00",
+  "last_scraped": "2026-12-30T07:38:35.341890+00:00",
   "latest_scrape": [
+    {
+      "name": "Evening Flake x1",
+      "price": "$80",
+      "url": "https://speak-easy.club/threads/not-baba%E2%80%99s-tobaccos-4-sale.45570/unread",
+      "source": "Speak-Easy.Club",
+      "first_seen": "2026-11-24T22:14:30-05:00",
+      "last_updated": "2026-11-25T07:38:14.404427+00:00",
+      "price_history": [
+        {
+          "price": "$80",
+          "date": "2026-11-24T22:14:30-05:00"
+        }
+      ],
+      "tag": "CLOSED"
+    },
+    {
+      "name": "Sutliff 507s 1b Bag",
+      "price": "$55",
+      "url": "https://speak-easy.club/threads/not-baba%E2%80%99s-tobaccos-4-sale.45570/unread",
+      "source": "Speak-Easy.Club",
+      "first_seen": "2026-11-24T22:14:30-05:00",
+      "last_updated": "2026-11-25T07:38:14.404427+00:00",
+      "price_history": [
+        {
+          "price": "$55",
+          "date": "2026-11-24T22:14:30-05:00"
+        }
+      ],
+      "tag": "CLOSED"
+    },
+    {
+      "name": "SG Brown #4 6.2oz x1",
+      "price": "$50",
+      "url": "https://speak-easy.club/threads/not-baba%E2%80%99s-tobaccos-4-sale.45570/unread",
+      "source": "Speak-Easy.Club",
+      "first_seen": "2026-11-24T22:14:30-05:00",
+      "last_updated": "2026-11-25T07:38:14.404427+00:00",
+      "price_history": [
+        {
+          "price": "$50",
+          "date": "2026-11-24T22:14:30-05:00"
+        }
+      ],
+      "tag": "CLOSED"
+    },
+    {
+      "name": "Evening Flake x1",
+      "price": "$80",
+      "url": "https://speak-easy.club/threads/not-baba%E2%80%99s-tobaccos-4-sale.45570/unread",
+      "source": "Speak-Easy.Club",
+      "first_seen": "2026-11-24T22:14:30-05:00",
+      "last_updated": "2026-11-25T07:38:14.404427+00:00",
+      "price_history": [
+        {
+          "price": "$80",
+          "date": "2026-11-24T22:14:30-05:00"
+        }
+      ],
+      "tag": "CLOSED"
+    },
+    {
+      "name": "SG Brown #4 6.2oz x1",
+      "price": "$50",
+      "url": "https://speak-easy.club/threads/not-baba%E2%80%99s-tobaccos-4-sale.45570/unread",
+      "source": "Speak-Easy.Club",
+      "first_seen": "2026-11-24T22:14:30-05:00",
+      "last_updated": "2026-11-25T07:38:14.404427+00:00",
+      "price_history": [
+        {
+          "price": "$50",
+          "date": "2026-11-24T22:14:30-05:00"
+        }
+      ],
+      "tag": "CLOSED"
+    },
+    {
+      "name": "GH Brown Irish Twist 5.7oz & 5.9oz",
+      "price": "$50",
+      "url": "https://speak-easy.club/threads/not-baba%E2%80%99s-tobaccos-4-sale.45570/unread",
+      "source": "Speak-Easy.Club",
+      "first_seen": "2026-11-24T22:14:30-05:00",
+      "last_updated": "2026-11-25T07:38:14.404427+00:00",
+      "price_history": [
+        {
+          "price": "$50",
+          "date": "2026-11-24T22:14:30-05:00"
+        }
+      ],
+      "tag": "CLOSED"
+    },
     {
       "name": "Pipe rests with no stamping =",
       "price": "$10",
@@ -59562,6 +59652,13 @@
       "added": 0,
       "price_changed": 0,
       "total": 2929
+    },
+    {
+      "date": "2026-12-30T07:38:35.341890+00:00",
+      "found": 25,
+      "added": 0,
+      "price_changed": 0,
+      "total": 2929
     }
   ],
   "thread_recheck": {
@@ -59577,7 +59674,8 @@
     "https://speak-easy.club/threads/1d20-%E2%98%83%EF%B8%8F-pick-one-2-2.45704/unread": "2027-01-09T07:38:24.733202+00:00",
     "https://speak-easy.club/threads/1d20-%F0%9F%A4%AFpick-one-day-1-2.45696/unread": "2027-01-09T07:38:24.733202+00:00",
     "https://speak-easy.club/threads/peterson-christmas-pipe-2020.45709/unread": "2027-01-10T07:38:21.873020+00:00",
-    "https://speak-easy.club/threads/leftovers.45717/unread": "2027-01-12T07:38:24.785638+00:00"
+    "https://speak-easy.club/threads/leftovers.45717/unread": "2027-01-12T07:38:24.785638+00:00",
+    "https://speak-easy.club/threads/not-baba%E2%80%99s-tobaccos-4-sale.45570/unread": "2027-01-13T07:38:35.341890+00:00"
   },
   "thread_recheck_tags": {
     "https://speak-easy.club/threads/brigham-and-peterson.44723/unread": "WTS",
