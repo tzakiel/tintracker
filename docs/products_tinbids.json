@@ -1,6 +1,52 @@
 {
   "products": [
     {
+      "name": "Watch City Crumble Bee 1lb",
+      "price": "$149.99",
+      "url": "https://tinbids.com/auction/267687/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-09-27T04:16:51+00:00",
+      "last_updated": "2026-12-31T17:00:33.474365+00:00",
+      "price_history": [
+        {
+          "price": "$179.99",
+          "date": "2026-09-27T04:16:51+00:00"
+        },
+        {
+          "price": "$149.99",
+          "date": "2026-12-31T17:00:33.474365+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Ravenwood The Idol – 50g",
+      "price": "$74.00",
+      "url": "https://tinbids.com/auction/268339/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-31T13:20:49+00:00",
+      "last_updated": "2026-12-31T17:00:33.474365+00:00",
+      "price_history": [
+        {
+          "price": "$74.00",
+          "date": "2026-12-31T13:20:49+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Ravenwood – Yippee-Ki-Yay (50g)",
+      "price": "$60.00",
+      "url": "https://tinbids.com/auction/267686/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-31T15:25:10+00:00",
+      "last_updated": "2026-12-31T17:00:33.474365+00:00",
+      "price_history": [
+        {
+          "price": "$60.00",
+          "date": "2026-12-31T15:25:10+00:00"
+        }
+      ]
+    },
+    {
       "name": "1x Navy Cavendish McClelland",
       "price": "$158.00",
       "url": "https://tinbids.com/auction/266781/",
@@ -55169,20 +55215,6 @@
         {
           "price": "$64.99",
           "date": "2026-09-27T16:00:27.412053+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Watch City Crumble Bee 1lb",
-      "price": "$179.99",
-      "url": "https://tinbids.com/auction/233385/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-09-27T04:16:51+00:00",
-      "last_updated": "2026-09-27T16:00:27.412053+00:00",
-      "price_history": [
-        {
-          "price": "$179.99",
-          "date": "2026-09-27T04:16:51+00:00"
         }
       ]
     },
@@ -108632,8 +108664,54 @@
       ]
     }
   ],
-  "last_scraped": "2026-12-31T05:00:32.850585+00:00",
+  "last_scraped": "2026-12-31T17:00:33.474365+00:00",
   "latest_scrape": [
+    {
+      "name": "Watch City Crumble Bee 1lb",
+      "price": "$149.99",
+      "url": "https://tinbids.com/auction/267687/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-09-27T04:16:51+00:00",
+      "last_updated": "2026-12-31T17:00:33.474365+00:00",
+      "price_history": [
+        {
+          "price": "$179.99",
+          "date": "2026-09-27T04:16:51+00:00"
+        },
+        {
+          "price": "$149.99",
+          "date": "2026-12-31T17:00:33.474365+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Ravenwood The Idol – 50g",
+      "price": "$74.00",
+      "url": "https://tinbids.com/auction/268339/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-31T13:20:49+00:00",
+      "last_updated": "2026-12-31T17:00:33.474365+00:00",
+      "price_history": [
+        {
+          "price": "$74.00",
+          "date": "2026-12-31T13:20:49+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Ravenwood – Yippee-Ki-Yay (50g)",
+      "price": "$60.00",
+      "url": "https://tinbids.com/auction/267686/",
+      "source": "Tinbids Auction (Sold)",
+      "first_seen": "2026-12-31T15:25:10+00:00",
+      "last_updated": "2026-12-31T17:00:33.474365+00:00",
+      "price_history": [
+        {
+          "price": "$60.00",
+          "date": "2026-12-31T15:25:10+00:00"
+        }
+      ]
+    },
     {
       "name": "1x Navy Cavendish McClelland",
       "price": "$158.00",
@@ -163803,20 +163881,6 @@
         {
           "price": "$64.99",
           "date": "2026-09-27T16:00:27.412053+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Watch City Crumble Bee 1lb",
-      "price": "$179.99",
-      "url": "https://tinbids.com/auction/233385/",
-      "source": "Tinbids Auction (Sold)",
-      "first_seen": "2026-09-27T04:16:51+00:00",
-      "last_updated": "2026-09-27T16:00:27.412053+00:00",
-      "price_history": [
-        {
-          "price": "$179.99",
-          "date": "2026-09-27T04:16:51+00:00"
         }
       ]
     },
@@ -217308,41 +217372,6 @@
       "date_end": "2027-01-01 01:42:37"
     },
     {
-      "url": "https://tinbids.com/auction/267586/",
-      "name": "Cornell & Diehl 2022 Small Batch Eight State Burley",
-      "date_end": "2026-12-31 07:55:05"
-    },
-    {
-      "url": "https://tinbids.com/auction/267683/",
-      "name": "Ravenwood – Mosaic \"Bohemian\" Mixture (50g)",
-      "date_end": "2026-12-31 15:23:21"
-    },
-    {
-      "url": "https://tinbids.com/auction/267684/",
-      "name": "Ravenwood – PipeStud \"Five Yachts\" (50g) | One-Time Run of 200 Tins",
-      "date_end": "2026-12-31 15:23:55"
-    },
-    {
-      "url": "https://tinbids.com/auction/267685/",
-      "name": "Ravenwood – Twilight Reverie (50g)",
-      "date_end": "2026-12-31 15:24:36"
-    },
-    {
-      "url": "https://tinbids.com/auction/267686/",
-      "name": "Ravenwood – Yippee-Ki-Yay (50g)",
-      "date_end": "2026-12-31 15:25:10"
-    },
-    {
-      "url": "https://tinbids.com/auction/267687/",
-      "name": "Watch City Crumble Bee 1lb",
-      "date_end": "2026-12-31 15:33:11"
-    },
-    {
-      "url": "https://tinbids.com/auction/267688/",
-      "name": "Lot of 2 - Low Country Carolina Christmas 2026",
-      "date_end": "2026-12-31 16:15:21"
-    },
-    {
       "url": "https://tinbids.com/auction/267694/",
       "name": "Lot of 2 - Cornell & Diehl Small Batch Carolina Red Flake 2026 (2-50g)",
       "date_end": "2026-12-31 18:36:41"
@@ -217938,21 +217967,6 @@
       "date_end": "2027-01-02 01:12:30"
     },
     {
-      "url": "https://tinbids.com/auction/267932/",
-      "name": "Lot of 2 - Chacom No. 2, 50g factory sealed tins - rare",
-      "date_end": "2026-12-31 14:35:54"
-    },
-    {
-      "url": "https://tinbids.com/auction/267953/",
-      "name": "1 x 50g tin of Bell’s Three Nuns",
-      "date_end": "2026-12-31 15:57:48"
-    },
-    {
-      "url": "https://tinbids.com/auction/267956/",
-      "name": "Solani Aged Burley x 5",
-      "date_end": "2026-12-31 15:58:44"
-    },
-    {
       "url": "https://tinbids.com/auction/267933/",
       "name": "Cornell & Diehl Small Batch Sun Bear Tupelo 2 X 2 oz. 2023 BIN $140",
       "date_end": "2027-01-02 14:59:57"
@@ -218426,11 +218440,6 @@
       "url": "https://tinbids.com/auction/268336/",
       "name": "Wessex Burley Slice – 50g – Rare Find",
       "date_end": "2027-01-03 19:12:00"
-    },
-    {
-      "url": "https://tinbids.com/auction/268339/",
-      "name": "Ravenwood The Idol – 50g",
-      "date_end": "2026-12-31 13:20:49"
     },
     {
       "url": "https://tinbids.com/auction/268348/",
@@ -221051,6 +221060,111 @@
       "url": "https://tinbids.com/auction/269640/",
       "name": "2x Mellow Mixture Benson & Hedges",
       "date_end": "2027-01-10 03:42:20"
+    },
+    {
+      "url": "https://tinbids.com/auction/269656/",
+      "name": "Lot of 2 – Cornell & Diehl Small Batch: Fires on the Levee 2026 (2 x 50g)",
+      "date_end": "2027-01-07 16:33:01"
+    },
+    {
+      "url": "https://tinbids.com/auction/269657/",
+      "name": "Ravenwood Mosaic – 50g",
+      "date_end": "2027-01-07 16:33:28"
+    },
+    {
+      "url": "https://tinbids.com/auction/269658/",
+      "name": "Ravenwood Yippee-Ki-Yay N.I.H.A.M.G. – 50g",
+      "date_end": "2027-01-07 16:33:54"
+    },
+    {
+      "url": "https://tinbids.com/auction/269659/",
+      "name": "Ravenwood Frog Morton's Chalet – 50g",
+      "date_end": "2027-01-07 16:34:21"
+    },
+    {
+      "url": "https://tinbids.com/auction/269660/",
+      "name": "Lot of 2 – Toscano Maestro Puccini 2026 (2 x 50g)",
+      "date_end": "2027-01-07 16:34:45"
+    },
+    {
+      "url": "https://tinbids.com/auction/269661/",
+      "name": "Watch City The Nutcracker 2026 – 8oz",
+      "date_end": "2027-01-07 16:35:15"
+    },
+    {
+      "url": "https://tinbids.com/auction/269662/",
+      "name": "Ravenwood – Mosaic \"Bohemian\" Mixture (50g)",
+      "date_end": "2027-01-07 16:35:41"
+    },
+    {
+      "url": "https://tinbids.com/auction/269663/",
+      "name": "Ravenwood – PipeStud \"Five Yachts\" (50g) | One-Time Run of 200 Tins",
+      "date_end": "2027-01-07 16:36:04"
+    },
+    {
+      "url": "https://tinbids.com/auction/269664/",
+      "name": "Ravenwood – Twilight Reverie (50g)",
+      "date_end": "2027-01-07 16:36:34"
+    },
+    {
+      "url": "https://tinbids.com/auction/269666/",
+      "name": "8oz - Ravenwood Frog Morton's Chalet Smaug's Breath",
+      "date_end": "2027-01-07 16:54:03"
+    },
+    {
+      "url": "https://tinbids.com/auction/269668/",
+      "name": "8oz - Ravenwood Bison Burley",
+      "date_end": "2027-01-07 16:54:47"
+    },
+    {
+      "url": "https://tinbids.com/auction/269670/",
+      "name": "8oz - Ravenwood Frog Morton's Chalet",
+      "date_end": "2027-01-07 16:55:33"
+    },
+    {
+      "url": "https://tinbids.com/auction/269672/",
+      "name": "Lot of 2 - Cornell & Diehl - Small Batch Fires on the Levee (2025 and 2026) - (2x50g)",
+      "date_end": "2027-01-07 16:56:40"
+    },
+    {
+      "url": "https://tinbids.com/auction/269677/",
+      "name": "2026 Cornell & Diehl Small Batch Fires on the Levee - 50g",
+      "date_end": "2027-01-07 16:57:50"
+    },
+    {
+      "url": "https://tinbids.com/auction/269682/",
+      "name": "Sutliff The Old Boss - 50g",
+      "date_end": "2027-01-07 16:58:31"
+    },
+    {
+      "url": "https://tinbids.com/auction/269685/",
+      "name": "Sutliff 1849 - 50g",
+      "date_end": "2027-01-07 16:59:14"
+    },
+    {
+      "url": "https://tinbids.com/auction/269688/",
+      "name": "Cobblestone Outdoors - Camping - 50g",
+      "date_end": "2027-01-07 17:00:11"
+    },
+    {
+      "url": "https://tinbids.com/auction/269691/",
+      "name": "Hearth & Home Cerberus - 50g",
+      "date_end": "2027-01-07 17:01:41"
+    },
+    {
+      "url": "https://tinbids.com/auction/269695/",
+      "name": "2016 Ogden's of Liverpool GOLD BLOCK",
+      "date_end": "2027-01-07 17:05:20"
+    },
+    {
+      "url": "https://tinbids.com/auction/269653/",
+      "name": "1.8 Ounces of J. F. Germain's Rich Dark Flake 2022",
+      "date_end": "2027-01-10 16:06:50"
+    },
+    {
+      "url": "https://tinbids.com/auction/269654/",
+      "name": "Perfectly Stored Mc Clelland  #24 Flake from 2017 2.5 Ounces",
+      "date_end": "2027-01-10 16:07:11"
     }
   ],
   "scrape_history": [
@@ -223734,6 +223848,13 @@
       "added": 25,
       "price_changed": 13,
       "total": 7342
+    },
+    {
+      "date": "2026-12-31T17:00:33.474365+00:00",
+      "found": 3,
+      "added": 2,
+      "price_changed": 1,
+      "total": 7344
     }
   ]
 }
