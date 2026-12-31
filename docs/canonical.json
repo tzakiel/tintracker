@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-31T07:38:55.961208+00:00",
+  "generated": "2026-12-31T17:06:03.462530+00:00",
   "stats": {
-    "total_listings": 12037,
+    "total_listings": 12039,
     "excluded_multipacks": 3600,
     "total_tins": 1764,
     "multi_member_tins": 1031,
@@ -177859,6 +177859,25 @@
           "quantity": "",
           "members": [
             {
+              "name": "Watch City Crumble Bee 1lb",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/267687/",
+              "price": "$149.99",
+              "last_updated": "2026-12-31T17:00:33.474365+00:00",
+              "first_seen": "2026-09-27T04:16:51+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$179.99",
+                  "date": "2026-09-27T04:16:51+00:00"
+                },
+                {
+                  "price": "$149.99",
+                  "date": "2026-12-31T17:00:33.474365+00:00"
+                }
+              ]
+            },
+            {
               "name": "1lb - Watch City Crumble Bee",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/256668/",
@@ -177885,21 +177904,6 @@
                 {
                   "price": "$260.00",
                   "date": "2026-11-28T22:40:42+00:00"
-                }
-              ]
-            },
-            {
-              "name": "Watch City Crumble Bee 1lb",
-              "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/233385/",
-              "price": "$179.99",
-              "last_updated": "2026-09-27T16:00:27.412053+00:00",
-              "first_seen": "2026-09-27T04:16:51+00:00",
-              "year": "",
-              "price_history": [
-                {
-                  "price": "$179.99",
-                  "date": "2026-09-27T04:16:51+00:00"
                 }
               ]
             },
@@ -183483,6 +183487,7 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Watch City Crumble Bee 1lb": "watchcity|crumblebee",
     "Cornell & Diehl Palmetto Balkan": "cornelldiehl|palmettobalkan",
     "Vintage 2014 - Orlik Golden Mixture - 50g": "orlik|goldenmixture",
     "Esoterica Dorchester": "esoterica|dorchester",
@@ -185565,7 +185570,6 @@
     "Hearth and Home Viprati 50 g tin": "hearthhome|viprati",
     "Cringle Flake 2022": "sutliff|cringleflake",
     "Cornell & Diehl Small Batch Sun Bear Navy Cask": "cornelldiehl|sunbearnavycask",
-    "Watch City Crumble Bee 1lb": "watchcity|crumblebee",
     "Dunhill My mixture ALFREDS OWN": "dunhill|mymixturealfredsown",
     "Robert Lewis 123 Mixture 5/05": "robertlewis|123mixture",
     "Cornell & Diehl 2020 Wintertime Reserve Dancer": "cornelldiehl|wintertimereservedancer",
