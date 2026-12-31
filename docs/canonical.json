@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-30T19:48:01.626755+00:00",
+  "generated": "2026-12-31T05:06:09.826559+00:00",
   "stats": {
-    "total_listings": 11999,
-    "excluded_multipacks": 3592,
+    "total_listings": 12024,
+    "excluded_multipacks": 3600,
     "total_tins": 1764,
     "multi_member_tins": 1031,
     "listings_in_groups": 6979,
@@ -20399,6 +20399,25 @@
           "quantity": "",
           "members": [
             {
+              "name": "Cornell & Diehl Palmetto Balkan",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/267525/",
+              "price": "$103.00",
+              "last_updated": "2026-12-31T05:00:32.850585+00:00",
+              "first_seen": "2026-11-25T04:30:02+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$90.00",
+                  "date": "2026-11-25T04:30:02+00:00"
+                },
+                {
+                  "price": "$103.00",
+                  "date": "2026-12-31T05:00:32.850585+00:00"
+                }
+              ]
+            },
+            {
               "name": "C&D Palmetto Balkan",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/259474/",
@@ -20453,21 +20472,6 @@
                 {
                   "price": "$100.00",
                   "date": "2026-12-03T17:00:32.294113+00:00"
-                }
-              ]
-            },
-            {
-              "name": "Cornell & Diehl Palmetto Balkan",
-              "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/254046/",
-              "price": "$90.00",
-              "last_updated": "2026-11-25T05:00:31.391895+00:00",
-              "first_seen": "2026-11-25T04:30:02+00:00",
-              "year": "",
-              "price_history": [
-                {
-                  "price": "$90.00",
-                  "date": "2026-11-25T04:30:02+00:00"
                 }
               ]
             },
@@ -127898,15 +127902,19 @@
             {
               "name": "Vintage 2014 - Orlik Golden Mixture - 50g",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/203521/",
-              "price": "$65.00",
-              "last_updated": "2026-07-14T04:00:50.482103+00:00",
+              "url": "https://tinbids.com/auction/267559/",
+              "price": "$50.00",
+              "last_updated": "2026-12-31T05:00:32.850585+00:00",
               "first_seen": "2026-07-13T20:16:51+00:00",
               "year": "2014",
               "price_history": [
                 {
                   "price": "$65.00",
                   "date": "2026-07-13T20:16:51+00:00"
+                },
+                {
+                  "price": "$50.00",
+                  "date": "2026-12-31T05:00:32.850585+00:00"
                 }
               ]
             }
@@ -183475,6 +183483,8 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Cornell & Diehl Palmetto Balkan": "cornelldiehl|palmettobalkan",
+    "Vintage 2014 - Orlik Golden Mixture - 50g": "orlik|goldenmixture",
     "Esoterica Dorchester": "esoterica|dorchester",
     "2015 Lane Limited Medal of Valor": "lanelimited|medalofhonor",
     "1980's Dunhill Standard Mixture Medium 100 Gram Tin": "dunhill|standardmixturemedium",
@@ -184054,7 +184064,6 @@
     "L398 Samuel Gawith Kendel Plug 250gr 2019": "samuelgawith|kendalplug",
     "Plum Pudding Bourbon Barrel Aged - Sutliff 2024": "sutliff|spcplumpuddingbourbonbarrelaged",
     "2024 Plum Pudding Special Reserve - Sutliff  4 OZ": "sutliff|spcplumpuddingspecialreserve",
-    "Cornell & Diehl Palmetto Balkan": "cornelldiehl|palmettobalkan",
     "2023 G. L. Pease Gaslight 8 oz tin": "glpease|gaslight",
     "Plum Pudding - Seattle Pipe Club - 2 oz (2022)": "sutliff|spcplumpudding",
     "Wilke 524 6 oz 22 years aged": "wilke|524",
@@ -187565,7 +187574,6 @@
     "C&D HighRoller": "cornelldiehl|highroller",
     "Cornell and Diehl Nutty Irishman": "cornelldiehl|nuttyirishman",
     "Esoterica - Stonehaven - 2oz": "esoterica|stonehaven",
-    "Vintage 2014 - Orlik Golden Mixture - 50g": "orlik|goldenmixture",
     "Vintage 2014 - Orlik Club Mixture - 50g": "orlik|clubmixture",
     "Rare CORPS 15th Anniversary by McCLELLAND 50g Sealed Tin": "mcclelland|corps15thanniversary",
     "2006  Dunhill De Luxe Navy Rolls 20 years of aging!": "dunhill|deluxenavyrolls",
