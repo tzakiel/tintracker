@@ -1,8 +1,8 @@
 {
-  "generated": "2027-01-01T07:38:41.171153+00:00",
+  "generated": "2027-01-01T17:05:34.371492+00:00",
   "stats": {
-    "total_listings": 12055,
-    "excluded_multipacks": 3602,
+    "total_listings": 12058,
+    "excluded_multipacks": 3603,
     "total_tins": 1764,
     "multi_member_tins": 1031,
     "listings_in_groups": 6979,
@@ -45252,15 +45252,19 @@
             {
               "name": "Esoterica Dorchester 2019",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/211642/",
-              "price": "$103.00",
-              "last_updated": "2026-08-03T04:00:33.191532+00:00",
+              "url": "https://tinbids.com/auction/267828/",
+              "price": "$100.00",
+              "last_updated": "2027-01-01T17:00:28.621982+00:00",
               "first_seen": "2026-08-02T22:15:21+00:00",
               "year": "2019",
               "price_history": [
                 {
                   "price": "$103.00",
                   "date": "2026-08-02T22:15:21+00:00"
+                },
+                {
+                  "price": "$100.00",
+                  "date": "2027-01-01T17:00:28.621982+00:00"
                 }
               ]
             },
@@ -183491,6 +183495,7 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Esoterica Dorchester 2019": "esoterica|dorchester",
     "Fresh 2026 Straus Sleepy Hollow Aromatic Tobacco 2oz": "strauss|sleepyhollow",
     "Watch City Crumble Bee 1lb": "watchcity|crumblebee",
     "Cornell & Diehl Palmetto Balkan": "cornelldiehl|palmettobalkan",
@@ -187043,7 +187048,6 @@
     "McClelland 40th Anniversary '17 BIN $230": "mcclelland|40thanniversary",
     "2012 MAC BAREN LOOSE CUT VANILLA CREAM approx. 3 oz jarred": "macbaren|vanillacreamflake",
     "McCrannie's Red Flake - by McClelland BIN $125": "mccranies|redflake",
-    "Esoterica Dorchester 2019": "esoterica|dorchester",
     "'03 McClelland Black Woods Flake": "mcclelland|blackwoodsflake",
     "Esoterica Dorchester 8 oz bag 2020": "esoterica|dorchester",
     "Esoterica Tilbury 2019     2 oz tin": "esoterica|tilbury",
