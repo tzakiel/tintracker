@@ -1,11 +1,11 @@
 {
-  "generated": "2027-01-01T17:05:34.371492+00:00",
+  "generated": "2027-01-02T05:05:41.963474+00:00",
   "stats": {
-    "total_listings": 12058,
+    "total_listings": 12075,
     "excluded_multipacks": 3603,
     "total_tins": 1764,
     "multi_member_tins": 1031,
-    "listings_in_groups": 6979,
+    "listings_in_groups": 6980,
     "cross_source_tins": 703
   },
   "tins": [
@@ -92772,6 +92772,21 @@
           "quantity": "",
           "members": [
             {
+              "name": "HH Bold Kentucky",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/268637/",
+              "price": "$60.00",
+              "last_updated": "2027-01-02T05:00:28.203481+00:00",
+              "first_seen": "2027-01-02T01:30:25+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$60.00",
+                  "date": "2027-01-02T01:30:25+00:00"
+                }
+              ]
+            },
+            {
               "name": "tin of mac baren hh bold Kentucky",
               "source": "Speak-Easy.Club",
               "url": "https://speak-easy.club/threads/trade-tobacco-for-a-horn-stem.45071/unread",
@@ -140558,7 +140573,7 @@
             {
               "name": "RAVENWOOD - The Grail ~ 50g sealed tin",
               "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/269605/",
+              "url": "https://tinbids.com/auction/269703/",
               "price": "$150.00",
               "last_updated": "2026-12-08T05:00:32.778552+00:00",
               "first_seen": "2026-12-08T03:11:57+00:00",
@@ -180982,6 +180997,29 @@
           "quantity": "100g",
           "members": [
             {
+              "name": "Wessex Gold Brick Virginia Plug - 100g",
+              "source": "Tinbids Auction (Sold)",
+              "url": "https://tinbids.com/auction/267873/",
+              "price": "$39.00",
+              "last_updated": "2027-01-02T05:00:28.203481+00:00",
+              "first_seen": "2026-09-12T23:28:33+00:00",
+              "year": "",
+              "price_history": [
+                {
+                  "price": "$50.00",
+                  "date": "2026-09-12T23:28:33+00:00"
+                },
+                {
+                  "price": "$45.00",
+                  "date": "2026-10-11T04:00:26.157125+00:00"
+                },
+                {
+                  "price": "$39.00",
+                  "date": "2027-01-02T05:00:28.203481+00:00"
+                }
+              ]
+            },
+            {
               "name": "100g Wessex Gold Brick Virginia Plug Tobacco",
               "source": "Tinbids Auction (Sold)",
               "url": "https://tinbids.com/auction/256812/",
@@ -181012,25 +181050,6 @@
                 {
                   "price": "$41.00",
                   "date": "2026-11-16T05:00:40.860583+00:00"
-                }
-              ]
-            },
-            {
-              "name": "Wessex Gold Brick Virginia Plug - 100g",
-              "source": "Tinbids Auction (Sold)",
-              "url": "https://tinbids.com/auction/253107/",
-              "price": "$45.00",
-              "last_updated": "2026-10-11T04:00:26.157125+00:00",
-              "first_seen": "2026-09-12T23:28:33+00:00",
-              "year": "",
-              "price_history": [
-                {
-                  "price": "$50.00",
-                  "date": "2026-09-12T23:28:33+00:00"
-                },
-                {
-                  "price": "$45.00",
-                  "date": "2026-10-11T04:00:26.157125+00:00"
                 }
               ]
             }
@@ -183495,6 +183514,8 @@
     "Wessex Dark Flake 50g tins – Year 2012": "wessex|brigadecampaigndarkflake",
     "Lane Limited’s Original Crown Achievement 2oz tins – 1980’s era": "lanelimited|crownachievement",
     "Robert Lewis Tree Mixture 50g tins – Year 2005": "robertlewis|treemixture",
+    "Wessex Gold Brick Virginia Plug - 100g": "wessex|goldbrick",
+    "HH Bold Kentucky": "macbaren|hhboldkentucky",
     "Esoterica Dorchester 2019": "esoterica|dorchester",
     "Fresh 2026 Straus Sleepy Hollow Aromatic Tobacco 2oz": "strauss|sleepyhollow",
     "Watch City Crumble Bee 1lb": "watchcity|crumblebee",
@@ -185262,7 +185283,6 @@
     "CARTER HALL Pipe Tobacco Middleton - 14oz Sealed Can": "johnmiddleton|carterhall",
     "Excellent Sealed 2020 Reiner Golden Flake Gold Blend 71 100g. Tin": "reiner|longgoldenflake",
     "Very Nice Sealed 2024 Orlik Golden Slice 100g. Tin": "orlik|goldensliced",
-    "Wessex Gold Brick Virginia Plug - 100g": "wessex|goldbrick",
     "Dunhill Standard Mixture": "dunhill|standardmixture",
     "MIXTURE No. 79 CHERRY BOURBON FLAVOR Smoking Tobacco (1970s?) 1.5 OZ. Sealed Box": "sutliff|mixtureno79",
     "2020 SEATTLE PIPE CLUB PLUM PUDDING BOURBON BARREL AGED": "sutliff|spcplumpuddingbourbonbarrelaged",
@@ -188653,7 +188673,6 @@
     "Hearth & HomeMagnum Opus": "hearthhome|magnumopus",
     "Seas Regular": "macbaren|7seasregular",
     "HH Balkan Blend": "macbaren|hhbalkanblend",
-    "HH Bold Kentucky": "macbaren|hhboldkentucky",
     "HH Burley Flake": "macbaren|hhburleyflake",
     "HH Old Dark Fired": "macbaren|hholddarkfired",
     "HH Pure Virginia": "macbaren|hhpurevirginia",
